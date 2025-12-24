@@ -1,28 +1,52 @@
-import { Newspaper, Calendar, ExternalLink } from 'lucide-react';
+import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube } from 'lucide-react';
 
 const newsArticles = [
   {
-    title: 'Sample News Article Title',
-    source: 'Publication Name',
-    date: 'Dec 2024',
-    description: 'Brief description of the news article or media coverage.',
-    link: '#',
+    title: 'Driving Global Innovation in AI, Cybersecurity, and Cloud Infrastructure',
+    source: 'Tech Times News',
+    date: 'Sep 2025',
+    description: 'Featured article highlighting pioneering work in AI data governance, secure cloud architectures, and cybersecurity infrastructure.',
+    link: 'https://techtimesnews.org/news/chaitanya-gunupudi-driving-global-innovation-in-ai-cybersecurity-and-cloud-infrastructure',
+    type: 'news',
   },
   {
-    title: 'Another News Feature',
-    source: 'Industry Magazine',
-    date: 'Nov 2024',
-    description: 'Description of the feature or interview highlighting achievements.',
-    link: '#',
+    title: 'Expert Judge - Israeli-Indian Healthcare Hackathon 2025',
+    source: 'Israeli-Indian Hackathon',
+    date: '2025',
+    description: 'Served as Expert Judge for international healthcare technology hackathon with Thapar Institute, Tel Aviv University, and University of Haifa.',
+    link: 'https://www.israeli-indian-hackathon.org/#judges',
+    type: 'award',
   },
   {
-    title: 'Research Breakthrough Coverage',
-    source: 'Tech News',
-    date: 'Oct 2024',
-    description: 'Coverage of research work or project achievements.',
-    link: '#',
+    title: 'AI and Data Science in Autonomous Systems: Campus Shuttle Optimization',
+    source: 'AIC 2025 Conference',
+    date: '2025',
+    description: 'Presented research on multi-agent deep reinforcement learning framework achieving 34% reduction in passenger wait times.',
+    link: 'https://scrs.in/conference/AIC2025/speaker/talk/1385',
+    type: 'talk',
+  },
+  {
+    title: 'Cloud Engineering being the core of AI',
+    source: 'Thapar Summer School 2025',
+    date: 'Jul 2025',
+    description: 'Expert podcast discussing balancing engineering with research, identity management in AI applications, and trustworthy LLMs.',
+    link: 'https://www.youtube.com/watch?v=QGyQfLeZ16Y&t=1s',
+    type: 'podcast',
   },
 ];
+
+const getIcon = (type: string) => {
+  switch (type) {
+    case 'podcast':
+      return <Youtube className="w-7 h-7 text-primary" />;
+    case 'talk':
+      return <Mic className="w-7 h-7 text-primary" />;
+    case 'award':
+      return <Award className="w-7 h-7 text-primary" />;
+    default:
+      return <Newspaper className="w-7 h-7 text-primary" />;
+  }
+};
 
 export const News = () => {
   return (
@@ -46,7 +70,7 @@ export const News = () => {
             >
               <div className="flex flex-col md:flex-row md:items-center gap-4">
                 <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center shrink-0">
-                  <Newspaper className="w-7 h-7 text-primary" />
+                  {getIcon(article.type)}
                 </div>
                 <div className="flex-1">
                   <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-2">
