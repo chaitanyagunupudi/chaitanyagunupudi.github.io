@@ -1,19 +1,38 @@
-import { ExternalLink, Calendar, FileText, BookOpen } from 'lucide-react';
+import { ExternalLink, Calendar, FileText, BookOpen, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'A Hybrid Zero-Trust–Driven Cloud Architecture for Securing Distributed Electronic Health Records in AI-Enabled Healthcare Ecosystems',
+    journal: 'International Journal of Advanced Research in Engineering and Technology (IJARET)',
+    type: 'Research Paper',
+    description: 'Proposes a hybrid cloud architecture guided by Zero-Trust Security principles to safeguard EHRs in AI-enabled healthcare ecosystems. Combines federated data access, continuous authentication, and micro-segmentation with AI-powered threat detection.',
+    year: '2018',
+    volume: 'Volume 9, Issue 2',
+    pages: 'pp. 116-131',
+    doi: '10.34218/IJARET_09_02_015',
+    authors: 'Kalyana Krishna Kondapalli, Chaitanya Gunupudi',
+    issn: 'Print: 0976-6480, Online: 0976-6499',
+    keywords: ['Zero-Trust Security', 'EHR', 'Cloud', 'AI', 'HIPAA', 'Privacy'],
+    url: 'https://iaeme.com/Home/issue/IJARET?Volume=9&Issue=2',
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'Enhancing Highway Traffic Safety Using Wireless Communication',
+    journal: 'Research Publication',
     type: 'Research Paper',
     description: 'A comprehensive study on leveraging wireless communication technologies to improve traffic safety systems on highways, focusing on real-time data transmission and vehicle-to-infrastructure communication.',
     year: '2023',
+    authors: 'Chaitanya Gunupudi',
     orcid: '0009-0008-7931-9896',
   },
   {
     title: 'System Design Using RF',
+    journal: 'Technical Publication',
     type: 'Technical Paper',
     description: 'Detailed analysis and implementation strategies for radio frequency-based system design, covering signal processing, antenna design, and communication protocols.',
     year: '2022',
+    authors: 'Chaitanya Gunupudi',
     orcid: '0009-0008-7931-9896',
   },
 ];
@@ -27,7 +46,7 @@ export const Publications = () => {
             <span className="gradient-text">Publications</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Research articles and technical papers contributing to the fields of wireless communication and system design
+            Peer-reviewed research articles and technical papers in cloud security, AI, and wireless communication
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
           
@@ -49,42 +68,101 @@ export const Publications = () => {
               key={index}
               className="p-6 bg-card rounded-xl border border-border card-hover group"
             >
-              <div className="flex flex-col md:flex-row md:items-start justify-between gap-4">
-                <div className="flex-1">
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
-                      <FileText className="w-5 h-5 text-primary" />
-                    </div>
-                    <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
-                      {pub.type}
-                    </span>
+              <div className="flex flex-col gap-4">
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center shrink-0">
+                    <FileText className="w-6 h-6 text-primary" />
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2">
-                    {pub.title}
-                  </h3>
-                  <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
-                    {pub.description}
-                  </p>
-                  <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
-                    <span className="flex items-center gap-1">
-                      <Calendar className="w-4 h-4" />
-                      {pub.year}
-                    </span>
-                    <span className="px-2 py-0.5 bg-green-500/10 text-green-400 rounded text-xs">
-                      ORCID Verified
-                    </span>
+                  <div className="flex-1">
+                    <div className="flex flex-wrap items-center gap-2 mb-2">
+                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
+                        {pub.type}
+                      </span>
+                      {pub.doi && (
+                        <span className="px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs font-medium">
+                          DOI Available
+                        </span>
+                      )}
+                      <span className="px-2 py-0.5 bg-green-500/10 text-green-400 rounded text-xs">
+                        ORCID Verified
+                      </span>
+                    </div>
+                    <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2 leading-tight">
+                      {pub.title}
+                    </h3>
+                    <p className="text-primary font-medium text-sm mb-2">{pub.journal}</p>
+                    <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
+                      {pub.description}
+                    </p>
+                    
+                    {/* Meta Info */}
+                    <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground mb-3">
+                      <span className="flex items-center gap-1">
+                        <Calendar className="w-4 h-4" />
+                        {pub.year}
+                      </span>
+                      <span className="flex items-center gap-1">
+                        <Users className="w-4 h-4" />
+                        {pub.authors}
+                      </span>
+                    </div>
+
+                    {/* Additional Details for Journal Papers */}
+                    {pub.volume && (
+                      <div className="flex flex-wrap gap-2 mb-3">
+                        <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
+                          {pub.volume}
+                        </span>
+                        {pub.pages && (
+                          <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
+                            {pub.pages}
+                          </span>
+                        )}
+                        {pub.issn && (
+                          <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
+                            ISSN: {pub.issn}
+                          </span>
+                        )}
+                      </div>
+                    )}
+
+                    {/* Keywords */}
+                    {pub.keywords && (
+                      <div className="flex flex-wrap gap-2 mb-3">
+                        {pub.keywords.map((keyword, idx) => (
+                          <span key={idx} className="text-xs text-muted-foreground border border-border px-2 py-1 rounded">
+                            {keyword}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    {/* DOI Link */}
+                    {pub.doi && (
+                      <div className="text-xs text-muted-foreground font-mono mb-3">
+                        DOI: <a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{pub.doi}</a>
+                      </div>
+                    )}
                   </div>
                 </div>
-                <Button variant="outline" size="sm" className="shrink-0" asChild>
-                  <a 
-                    href={`https://orcid.org/${pub.orcid}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    View on ORCID
-                  </a>
-                </Button>
+
+                {/* Action Buttons */}
+                <div className="flex flex-wrap gap-3 pl-16">
+                  {pub.url && (
+                    <Button variant="outline" size="sm" asChild>
+                      <a href={pub.url} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="w-4 h-4 mr-2" />
+                        View Paper
+                      </a>
+                    </Button>
+                  )}
+                  <Button variant="ghost" size="sm" asChild>
+                    <a href={`https://orcid.org/${pub.orcid}`} target="_blank" rel="noopener noreferrer">
+                      <BookOpen className="w-4 h-4 mr-2" />
+                      ORCID
+                    </a>
+                  </Button>
+                </div>
               </div>
             </article>
           ))}
