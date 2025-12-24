@@ -3,6 +3,17 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'The Double-Edged Sword of Connectivity: A Comprehensive Review of IoT\'s Promise, Peril, and the Unseen Vulnerabilities Fueling a Global Security Crisis',
+    journal: 'IEEE Access',
+    type: 'Peer Review',
+    description: 'Comprehensive review examining how IoT innovations improve convenience, healthcare, and sustainability while creating major security risks. Analyzes vulnerabilities in connectivity and data collection, discussing security measures including strong passwords, multi-factor authentication, secure designs, and global standards. Explores emerging technologies like quantum-resistant encryption, blockchain, and AI-driven threat detection.',
+    year: '2025',
+    authors: 'Yusuf Usman, Chaitanya Gunupudi, Taskin Kocak, Robert Akl, Robin Chataut',
+    keywords: ['Internet of Things', 'Cybersecurity', 'Smart Devices', 'Security Vulnerabilities', 'AI Threat Detection'],
+    ieeeMember: true,
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'Cybersecurity Challenges in the Offshore Oil and Gas Industry',
     journal: 'IEEE Access',
     type: 'Peer Review',
