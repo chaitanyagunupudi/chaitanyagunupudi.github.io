@@ -68,7 +68,7 @@ export const OpenSource = () => {
 
         <div className="text-center mt-10">
           <Button variant="outline" size="lg" asChild>
-            <a href="https://github.com/harung1993" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/chaitanyagunupudi?tab=repositories" target="_blank" rel="noopener noreferrer">
               <Github className="w-4 h-4 mr-2" />
               View GitHub Profile
             </a>
