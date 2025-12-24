@@ -9,7 +9,7 @@ const navLinks = [
   { name: 'Publications', href: '#publications' },
   { name: 'Patents', href: '#patents' },
   { name: 'Open Source', href: '#opensource' },
-  { name: 'News', href: '#news' },
+  { name: 'Certifications', href: '#certifications' },
   { name: 'Contact', href: '#contact' },
 ];
 
