@@ -8,6 +8,7 @@ const newsArticles = [
     country: 'USA',
     date: 'Dec 2025',
     description: 'Presented on intersection of automation, institutional culture, and human connection. Examined AI-enabled tools while preserving community values and trust.',
+    link: 'https://terrapinstrong.umd.edu/overview/ts-symposium',
     type: 'lecture',
   },
   {
