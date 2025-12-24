@@ -3,10 +3,21 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'Artificial Intelligence in Identity and Access Management: A Systematic Review and Framework for Fraud-Proof Authentication',
+    journal: 'IEEE Access',
+    type: 'Peer Review',
+    description: 'Comprehensive systematic review of AI/ML integration in IAM systems. Demonstrates fraud reductions exceeding 70% and 95%+ authentication accuracy through behavioral biometrics, anomaly detection, and contextual risk scoring. Covers Zero Trust Architecture, passwordless authentication, and quantum-resistant cryptography.',
+    year: '2025',
+    authors: 'Yusuf Usman, Santosh Kumar, Chaitanya Gunupudi, Jayasree Rangu, Stephen Nonye Offor, Robert Akl, Robin Chataut',
+    keywords: ['Identity and Access Management', 'Artificial Intelligence', 'Fraud Detection', 'Behavioral Biometrics', 'Zero Trust Architecture'],
+    ieeeMember: true,
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'AI-Powered Fraud Analytics For Cybersecurity Enhancement',
     journal: 'United International Journal of Multidisciplinary Research (UIJMR)',
     type: 'Research Paper',
-    description: 'Investigates machine learning algorithms in fraud analytics, focusing on multi-modal behavioral pattern recognition for proactive fraud prevention. Achieved 98.5-99.2% classification accuracy with 1-2% false positive rates using Enhanced Logistic Regression and Isolation Forest algorithms.',
+    description: 'Investigates machine learning algorithms in fraud analytics, focusing on multi-modal behavioral pattern recognition for proactive fraud prevention. Achieved 98.5-99.2% classification accuracy with 1-2% false positive rates.',
     year: '2025',
     volume: 'Vol-2, Issue 2',
     pages: 'pp. 301-308',
@@ -14,7 +25,7 @@ const publications = [
     authors: 'Chaitanya Gunupudi, Prem Suhas Tamanna',
     issn: '3048-6726',
     impactFactor: '5.446 (SJIF)',
-    keywords: ['Fraud Analytics', 'Artificial Intelligence', 'Machine Learning', 'Cybersecurity', 'Behavioral Analytics'],
+    keywords: ['Fraud Analytics', 'AI', 'Machine Learning', 'Cybersecurity', 'Behavioral Analytics'],
     url: 'https://www.uijmr.in',
     orcid: '0009-0008-7931-9896',
   },
@@ -22,14 +33,14 @@ const publications = [
     title: 'A Hybrid Zero-Trust–Driven Cloud Architecture for Securing Distributed Electronic Health Records in AI-Enabled Healthcare Ecosystems',
     journal: 'International Journal of Advanced Research in Engineering and Technology (IJARET)',
     type: 'Research Paper',
-    description: 'Proposes a hybrid cloud architecture guided by Zero-Trust Security principles to safeguard EHRs in AI-enabled healthcare ecosystems. Combines federated data access, continuous authentication, and micro-segmentation with AI-powered threat detection.',
+    description: 'Proposes a hybrid cloud architecture guided by Zero-Trust Security principles to safeguard EHRs in AI-enabled healthcare ecosystems. Combines federated data access, continuous authentication, and micro-segmentation.',
     year: '2018',
     volume: 'Volume 9, Issue 2',
     pages: 'pp. 116-131',
     doi: '10.34218/IJARET_09_02_015',
     authors: 'Kalyana Krishna Kondapalli, Chaitanya Gunupudi',
     issn: 'Print: 0976-6480, Online: 0976-6499',
-    keywords: ['Zero-Trust Security', 'EHR', 'Cloud', 'AI', 'HIPAA', 'Privacy'],
+    keywords: ['Zero-Trust Security', 'EHR', 'Cloud', 'AI', 'HIPAA'],
     url: 'https://iaeme.com/Home/issue/IJARET?Volume=9&Issue=2',
     orcid: '0009-0008-7931-9896',
   },
@@ -66,7 +77,6 @@ export const Publications = () => {
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
           
-          {/* ORCID Link */}
           <a 
             href="https://orcid.org/0009-0008-7931-9896"
             target="_blank"
@@ -94,9 +104,14 @@ export const Publications = () => {
                       <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
                         {pub.type}
                       </span>
+                      {pub.ieeeMember && (
+                        <span className="px-3 py-1 bg-blue-600/20 text-blue-400 rounded-full text-xs font-medium">
+                          IEEE
+                        </span>
+                      )}
                       {pub.doi && (
                         <span className="px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs font-medium">
-                          DOI Available
+                          DOI
                         </span>
                       )}
                       {pub.impactFactor && (
@@ -105,7 +120,7 @@ export const Publications = () => {
                         </span>
                       )}
                       <span className="px-2 py-0.5 bg-green-500/10 text-green-400 rounded text-xs">
-                        ORCID Verified
+                        ORCID
                       </span>
                     </div>
                     <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2 leading-tight">
@@ -116,7 +131,6 @@ export const Publications = () => {
                       {pub.description}
                     </p>
                     
-                    {/* Meta Info */}
                     <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground mb-3">
                       <span className="flex items-center gap-1">
                         <Calendar className="w-4 h-4" />
@@ -128,7 +142,6 @@ export const Publications = () => {
                       </span>
                     </div>
 
-                    {/* Additional Details for Journal Papers */}
                     {pub.volume && (
                       <div className="flex flex-wrap gap-2 mb-3">
                         <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
@@ -147,7 +160,6 @@ export const Publications = () => {
                       </div>
                     )}
 
-                    {/* Keywords */}
                     {pub.keywords && (
                       <div className="flex flex-wrap gap-2 mb-3">
                         {pub.keywords.map((keyword, idx) => (
@@ -158,7 +170,6 @@ export const Publications = () => {
                       </div>
                     )}
 
-                    {/* DOI Link */}
                     {pub.doi && (
                       <div className="text-xs text-muted-foreground font-mono mb-3">
                         DOI: <a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{pub.doi}</a>
@@ -167,7 +178,6 @@ export const Publications = () => {
                   </div>
                 </div>
 
-                {/* Action Buttons */}
                 <div className="flex flex-wrap gap-3 pl-16">
                   {pub.url && (
                     <Button variant="outline" size="sm" asChild>
