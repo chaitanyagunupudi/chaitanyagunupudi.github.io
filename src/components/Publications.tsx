@@ -3,6 +3,17 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'AI-Driven Secure Bed Allocation Ecosystem for Multi-Hospital Networks',
+    journal: 'IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)',
+    type: 'Conference',
+    description: 'Presented at IEEE GCWCN 2025 in Bombay, this paper proposes an AI-driven secure ecosystem for optimizing hospital bed allocation across multi-hospital networks, enhancing healthcare resource management and patient care coordination.',
+    year: '2025',
+    authors: 'Chaitanya Gunupudi',
+    keywords: ['AI', 'Healthcare', 'Hospital Networks', 'Bed Allocation', 'Wireless Computing'],
+    ieeeMember: true,
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'The Double-Edged Sword of Connectivity: A Comprehensive Review of IoT\'s Promise, Peril, and the Unseen Vulnerabilities Fueling a Global Security Crisis',
     journal: 'IEEE Access',
     type: 'Peer Review',
