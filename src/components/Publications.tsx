@@ -3,6 +3,17 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'Cybersecurity Challenges in the Offshore Oil and Gas Industry',
+    journal: 'IEEE Access',
+    type: 'Peer Review',
+    description: 'Comprehensive review examining the interplay between conventional control systems (SCADA, DCS, PLCs) and emerging technologies (AI, ML, LLM) in fortifying oil and gas security. Analyzes evolving threat landscape including nation-state actors and ransomware attacks like Colonial Pipeline, while exploring AI/ML-powered threat detection, blockchain for data integrity, and quantum computing implications.',
+    year: '2025',
+    authors: 'Yusuf Usman, Chaitanya Gunupudi, Robert Akl, Robin Chataut',
+    keywords: ['Cybersecurity', 'Oil and Gas Industry', 'SCADA Systems', 'Critical Infrastructure', 'AI/ML Security'],
+    ieeeMember: true,
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'Artificial Intelligence in Identity and Access Management: A Systematic Review and Framework for Fraud-Proof Authentication',
     journal: 'IEEE Access',
     type: 'Peer Review',
