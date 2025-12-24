@@ -1,15 +1,24 @@
 import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube, GraduationCap, Users } from 'lucide-react';
 
 const newsArticles = [
+  // USA
   {
-    title: 'Driving Global Innovation in AI, Cybersecurity, and Cloud Infrastructure',
-    source: 'Tech Times News',
-    country: 'India',
-    date: 'Sep 2025',
-    description: 'Featured article highlighting pioneering work in AI data governance, secure cloud architectures, and cybersecurity infrastructure.',
-    link: 'https://techtimesnews.org/news/chaitanya-gunupudi-driving-global-innovation-in-ai-cybersecurity-and-cloud-infrastructure',
-    type: 'news',
+    title: 'Responsible AI Adoption in Academic Institutions',
+    source: 'Terrapin STRONG - University of Maryland',
+    country: 'USA',
+    date: 'Dec 2025',
+    description: 'Presented on intersection of automation, institutional culture, and human connection. Examined AI-enabled tools while preserving community values and trust.',
+    type: 'lecture',
   },
+  {
+    title: 'STEM Mentor for Gifted & Talented Students',
+    source: 'Warren G. Harding Elementary School, Kenilworth',
+    country: 'USA',
+    date: '2025',
+    description: 'Mentorship program supporting gifted 5th-grade students with project-based learning, critical thinking, and advanced skill development.',
+    type: 'mentor',
+  },
+  // Israel / India
   {
     title: 'Expert Judge - Israeli-Indian Healthcare Hackathon 2025',
     source: 'Israeli-Indian Hackathon',
@@ -18,6 +27,16 @@ const newsArticles = [
     description: 'Served as Expert Judge for international healthcare technology hackathon with Thapar Institute, Tel Aviv University, and University of Haifa.',
     link: 'https://www.israeli-indian-hackathon.org/#judges',
     type: 'award',
+  },
+  // India
+  {
+    title: 'Driving Global Innovation in AI, Cybersecurity, and Cloud Infrastructure',
+    source: 'Tech Times News',
+    country: 'India',
+    date: 'Sep 2025',
+    description: 'Featured article highlighting pioneering work in AI data governance, secure cloud architectures, and cybersecurity infrastructure.',
+    link: 'https://techtimesnews.org/news/chaitanya-gunupudi-driving-global-innovation-in-ai-cybersecurity-and-cloud-infrastructure',
+    type: 'news',
   },
   {
     title: 'AI and Data Science in Autonomous Systems: Campus Shuttle Optimization',
@@ -46,22 +65,6 @@ const newsArticles = [
     type: 'lecture',
   },
   {
-    title: 'Responsible AI Adoption in Academic Institutions',
-    source: 'Terrapin STRONG - University of Maryland',
-    country: 'USA',
-    date: 'Dec 2025',
-    description: 'Presented on intersection of automation, institutional culture, and human connection. Examined AI-enabled tools while preserving community values and trust.',
-    type: 'lecture',
-  },
-  {
-    title: 'Introducing AI in Higher Education: Practical Models for Campus-Wide Integration',
-    source: 'Ramachandra College of Engineering',
-    country: 'India',
-    date: 'Jun 2024',
-    description: 'Guest lecture on Gen AI tools for student empowerment, administrative optimization, and faculty support through intelligent chatbots and adaptive learning systems.',
-    type: 'lecture',
-  },
-  {
     title: 'Introduction to AI and Leveraging AI Models Across Campus Departments',
     source: 'Andhra Engineering College',
     country: 'India',
@@ -78,20 +81,20 @@ const newsArticles = [
     type: 'lecture',
   },
   {
+    title: 'Introducing AI in Higher Education: Practical Models for Campus-Wide Integration',
+    source: 'Ramachandra College of Engineering',
+    country: 'India',
+    date: 'Jun 2024',
+    description: 'Guest lecture on Gen AI tools for student empowerment, administrative optimization, and faculty support through intelligent chatbots and adaptive learning systems.',
+    type: 'lecture',
+  },
+  {
     title: 'Foundations of Cloud Computing and Core Cybersecurity Principles',
     source: 'Saanv Info',
     country: 'India',
     date: 'Dec 2022',
     description: 'Guest lecture to 100+ students on cloud architectures, security-by-design, and responsible technology use in enterprise environments.',
     type: 'lecture',
-  },
-  {
-    title: 'STEM Mentor for Gifted & Talented Students',
-    source: 'Warren G. Harding Elementary School, Kenilworth',
-    country: 'USA',
-    date: '2025',
-    description: 'Mentorship program supporting gifted 5th-grade students with project-based learning, critical thinking, and advanced skill development.',
-    type: 'mentor',
   },
 ];
 
