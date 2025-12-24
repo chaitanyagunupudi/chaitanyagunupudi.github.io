@@ -1,4 +1,4 @@
-import { Briefcase, MapPin, Calendar } from 'lucide-react';
+import { Briefcase, MapPin, Calendar, Heart } from 'lucide-react';
 
 const experiences = [
   {
@@ -45,10 +45,27 @@ const experiences = [
   },
 ];
 
+const volunteerExperiences = [
+  {
+    title: 'Volunteer',
+    company: 'Ayuda',
+    location: 'Washington, DC',
+    period: 'October 2025 - Present',
+    duration: '3 months',
+    responsibilities: [
+      'Actively participate in community events and outreach initiatives, contributing technical and strategic insights within the Washington, DC region',
+      'Build and sustain relationships with key stakeholders, including community leaders, nonprofit executives, and policy-influencing partners, to advance collaborative, high-impact initiatives',
+      'Support advocacy and public-awareness efforts, helping amplify Ayuda\'s mission through professional networks, technology communities, and civic channels directly contributing to stronger community engagement and service accessibility',
+      'Engage with community leaders, program directors, and partner organizations to assess emerging needs, identify systemic challenges, and propose technology-enabled solutions that improve service delivery, efficiency, and outreach capacity',
+    ],
+  },
+];
+
 export const Experience = () => {
   return (
     <section id="experience" className="py-24">
       <div className="container mx-auto px-6">
+        {/* Professional Experience */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
             Professional <span className="gradient-text">Experience</span>
@@ -93,6 +110,61 @@ export const Experience = () => {
                     {exp.responsibilities.map((resp, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
                         <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 shrink-0" />
+                        {resp}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Volunteer Experience */}
+        <div className="text-center mb-16 mt-24">
+          <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
+            Volunteer <span className="gradient-text">Experience</span>
+          </h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            Giving back to the community through service and advocacy
+          </p>
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+        </div>
+
+        <div className="max-w-4xl mx-auto space-y-8">
+          {volunteerExperiences.map((exp, index) => (
+            <div
+              key={index}
+              className="p-6 bg-card rounded-xl border border-border card-hover"
+            >
+              <div className="flex flex-col md:flex-row md:items-start gap-6">
+                <div className="w-16 h-16 bg-accent/20 rounded-xl flex items-center justify-center shrink-0">
+                  <Heart className="w-8 h-8 text-accent" />
+                </div>
+                <div className="flex-1">
+                  <div className="flex flex-wrap items-center gap-3 mb-2">
+                    <h3 className="text-xl font-display font-semibold text-foreground">
+                      {exp.title}
+                    </h3>
+                    <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-xs font-medium">
+                      {exp.duration}
+                    </span>
+                  </div>
+                  <p className="text-lg text-primary font-medium mb-2">{exp.company}</p>
+                  <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-4">
+                    <span className="flex items-center gap-1">
+                      <MapPin className="w-4 h-4" />
+                      {exp.location}
+                    </span>
+                    <span className="flex items-center gap-1">
+                      <Calendar className="w-4 h-4" />
+                      {exp.period}
+                    </span>
+                  </div>
+                  <ul className="space-y-2">
+                    {exp.responsibilities.map((resp, idx) => (
+                      <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
+                        <span className="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0" />
                         {resp}
                       </li>
                     ))}
