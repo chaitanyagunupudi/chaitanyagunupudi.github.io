@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Mail, Linkedin, BookOpen, MapPin, Download } from 'lucide-react';
+import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const Hero = () => {
   return (
@@ -15,9 +16,11 @@ export const Hero = () => {
           <div className="flex justify-center lg:justify-start order-1 lg:order-2">
             <div className="relative">
               <div className="w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden gradient-border animate-pulse-glow">
-                <div className="w-full h-full bg-gradient-to-br from-secondary to-muted flex items-center justify-center">
-                  <span className="text-8xl font-display gradient-text">YU</span>
-                </div>
+                <img 
+                  src={profilePhoto} 
+                  alt="Chaitanya Gunupudi" 
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
               <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-primary rounded-full flex items-center justify-center shadow-lg animate-float">
                 <BookOpen className="w-10 h-10 text-primary-foreground" />
@@ -29,45 +32,51 @@ export const Hero = () => {
           <div className="order-2 lg:order-1 text-center lg:text-left">
             <div className="space-y-6">
               <div className="inline-block px-4 py-2 bg-secondary rounded-full text-sm text-muted-foreground animate-fade-in">
-                Researcher • Inventor • Author
+                Researcher • Cloud Engineer • AI Specialist
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold leading-tight animate-fade-in" style={{ animationDelay: '0.1s' }}>
-                Dr. <span className="gradient-text">Your Name</span>
+                <span className="gradient-text">Chaitanya Gunupudi</span>
               </h1>
               
               <p className="text-xl text-muted-foreground animate-fade-in" style={{ animationDelay: '0.2s' }}>
-                Ph.D. in Computer Science
+                IT Platform Senior Cloud Engineer & Independent Researcher
               </p>
               
               <div className="flex items-center justify-center lg:justify-start gap-2 text-muted-foreground animate-fade-in" style={{ animationDelay: '0.3s' }}>
                 <MapPin className="w-4 h-4 text-primary" />
-                <span>University Name, City, Country</span>
+                <span>University of Maryland Research Center, College Park, MD</span>
               </div>
 
               <p className="text-lg text-foreground/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.4s' }}>
-                Leading researcher in Artificial Intelligence and Machine Learning with expertise in 
-                cybersecurity, deep learning, and autonomous systems. Published author with multiple 
-                patents and significant contributions to open-source communities.
+                Expert in Cloud Infrastructure, AI Solutions, and Cybersecurity. Specializing in AWS, Azure, 
+                and hybrid cloud environments with a focus on AI/ML deployment pipelines and enterprise-grade solutions.
               </p>
 
               {/* Social Links */}
               <div className="flex items-center justify-center lg:justify-start gap-4 pt-4 animate-fade-in" style={{ animationDelay: '0.5s' }}>
                 <a
-                  href="mailto:email@university.edu"
+                  href="mailto:chaitanya.gunupudi970@gmail.com"
                   className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
+                  aria-label="Email"
                 >
                   <Mail className="w-5 h-5" />
                 </a>
                 <a
-                  href="#"
+                  href="https://www.linkedin.com/in/chaitanyagunupudi"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
+                  aria-label="LinkedIn"
                 >
                   <Linkedin className="w-5 h-5" />
                 </a>
                 <a
-                  href="#"
+                  href="https://topmate.io/chaitanya_gunupudi/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
+                  aria-label="Topmate"
                 >
                   <BookOpen className="w-5 h-5" />
                 </a>
@@ -79,8 +88,8 @@ export const Hero = () => {
                   <Download className="w-4 h-4 mr-2" />
                   Download CV
                 </Button>
-                <Button variant="outline" size="lg">
-                  View Publications
+                <Button variant="outline" size="lg" asChild>
+                  <a href="#publications">View Publications</a>
                 </Button>
               </div>
             </div>

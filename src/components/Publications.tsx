@@ -1,38 +1,18 @@
-import { ExternalLink, Calendar, Users } from 'lucide-react';
+import { ExternalLink, Calendar, FileText } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const publications = [
   {
-    title: 'Deep Learning Approaches for Autonomous Vehicle Navigation Systems',
-    journal: 'IEEE Transactions on Intelligent Transportation Systems',
-    year: '2024',
-    authors: 'Your Name, A. Researcher, B. Scientist',
-    doi: '10.1109/TITS.2024.xxxxx',
-    citations: 45,
-  },
-  {
-    title: 'Adversarial Robustness in Neural Network Architectures: A Comprehensive Study',
-    journal: 'Nature Machine Intelligence',
+    title: 'Enhancing Highway Traffic Safety Using Wireless Communication',
+    type: 'Research Paper',
+    description: 'A comprehensive study on leveraging wireless communication technologies to improve traffic safety systems on highways, focusing on real-time data transmission and vehicle-to-infrastructure communication.',
     year: '2023',
-    authors: 'Your Name, C. Expert, D. Professor',
-    doi: '10.1038/s42256-023-xxxxx',
-    citations: 128,
   },
   {
-    title: 'Federated Learning for Privacy-Preserving Medical Diagnosis',
-    journal: 'Journal of Artificial Intelligence in Medicine',
-    year: '2023',
-    authors: 'Your Name, E. Doctor, F. Researcher',
-    doi: '10.1016/j.artmed.2023.xxxxx',
-    citations: 67,
-  },
-  {
-    title: 'Transformer Models for Real-Time Cybersecurity Threat Detection',
-    journal: 'ACM Computing Surveys',
+    title: 'System Design Using RF',
+    type: 'Technical Paper',
+    description: 'Detailed analysis and implementation strategies for radio frequency-based system design, covering signal processing, antenna design, and communication protocols.',
     year: '2022',
-    authors: 'Your Name, G. Analyst, H. Engineer',
-    doi: '10.1145/3xxxxx',
-    citations: 234,
   },
 ];
 
@@ -45,7 +25,7 @@ export const Publications = () => {
             <span className="gradient-text">Publications</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Peer-reviewed research articles published in top-tier journals and conferences
+            Research articles and technical papers contributing to the fields of wireless communication and system design
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
         </div>
@@ -58,40 +38,32 @@ export const Publications = () => {
             >
               <div className="flex flex-col md:flex-row md:items-start justify-between gap-4">
                 <div className="flex-1">
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+                      <FileText className="w-5 h-5 text-primary" />
+                    </div>
+                    <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
+                      {pub.type}
+                    </span>
+                  </div>
                   <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2">
                     {pub.title}
                   </h3>
-                  <p className="text-primary font-medium text-sm mb-2">{pub.journal}</p>
-                  <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-                    <span className="flex items-center gap-1">
-                      <Calendar className="w-4 h-4" />
-                      {pub.year}
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Users className="w-4 h-4" />
-                      {pub.authors}
-                    </span>
+                  <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
+                    {pub.description}
+                  </p>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <Calendar className="w-4 h-4" />
+                    {pub.year}
                   </div>
                 </div>
-                <div className="flex items-center gap-3">
-                  <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
-                    {pub.citations} citations
-                  </span>
-                  <Button variant="outline" size="sm" asChild>
-                    <a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener noreferrer">
-                      <ExternalLink className="w-4 h-4" />
-                    </a>
-                  </Button>
-                </div>
+                <Button variant="outline" size="sm" className="shrink-0">
+                  <ExternalLink className="w-4 h-4 mr-2" />
+                  View Paper
+                </Button>
               </div>
             </article>
           ))}
-        </div>
-
-        <div className="text-center mt-10">
-          <Button variant="outline" size="lg">
-            View All Publications
-          </Button>
         </div>
       </div>
     </section>

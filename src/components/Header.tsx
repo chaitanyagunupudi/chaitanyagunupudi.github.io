@@ -5,11 +5,10 @@ import { Menu, X } from 'lucide-react';
 const navLinks = [
   { name: 'Home', href: '#home' },
   { name: 'About', href: '#about' },
+  { name: 'Experience', href: '#experience' },
   { name: 'Publications', href: '#publications' },
   { name: 'Patents', href: '#patents' },
-  { name: 'Conference', href: '#conference' },
   { name: 'Open Source', href: '#opensource' },
-  { name: 'Books', href: '#books' },
   { name: 'News', href: '#news' },
   { name: 'Contact', href: '#contact' },
 ];
@@ -37,7 +36,7 @@ export const Header = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-20">
           <a href="#home" className="font-display text-2xl font-bold">
-            <span className="gradient-text">Portfolio</span>
+            <span className="gradient-text">CG</span>
           </a>
 
           {/* Desktop Navigation */}

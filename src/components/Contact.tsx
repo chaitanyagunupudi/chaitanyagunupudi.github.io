@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, MapPin, Phone, Send, Linkedin, Github, BookOpen } from 'lucide-react';
+import { Mail, MapPin, Send, Linkedin, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -33,7 +33,7 @@ export const Contact = () => {
             Get In <span className="gradient-text">Touch</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Interested in collaboration, speaking engagements, or research opportunities?
+            Interested in collaboration, consulting, or cloud infrastructure solutions?
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
         </div>
@@ -46,24 +46,27 @@ export const Contact = () => {
                 Let's Connect
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                I'm always open to discussing new research collaborations, consulting 
-                opportunities, speaking engagements, or just having a conversation 
-                about the latest developments in AI and machine learning.
+                I'm always open to discussing cloud infrastructure projects, AI solutions, 
+                cybersecurity consulting, or exploring new collaboration opportunities. 
+                Feel free to reach out!
               </p>
             </div>
 
             <div className="space-y-4">
-              <div className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border">
+              <a 
+                href="mailto:chaitanya.gunupudi970@gmail.com"
+                className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border hover:border-primary transition-colors"
+              >
                 <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
                   <Mail className="w-5 h-5 text-primary" />
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
-                  <a href="mailto:email@university.edu" className="text-foreground hover:text-primary transition-colors">
-                    email@university.edu
-                  </a>
+                  <p className="text-foreground hover:text-primary transition-colors">
+                    chaitanya.gunupudi970@gmail.com
+                  </p>
                 </div>
-              </div>
+              </a>
 
               <div className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border">
                 <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
@@ -72,21 +75,9 @@ export const Contact = () => {
                 <div>
                   <p className="text-sm text-muted-foreground">Location</p>
                   <p className="text-foreground">
-                    Department of Computer Science<br />
-                    University Name, City, Country
+                    University of Maryland Research Center<br />
+                    College Park, Maryland, United States
                   </p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
-                  <Phone className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground">Phone</p>
-                  <a href="tel:+1234567890" className="text-foreground hover:text-primary transition-colors">
-                    +1 (234) 567-890
-                  </a>
                 </div>
               </div>
             </div>
@@ -94,22 +85,22 @@ export const Contact = () => {
             {/* Social Links */}
             <div className="flex items-center gap-4">
               <a
-                href="#"
+                href="https://www.linkedin.com/in/chaitanyagunupudi"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300"
+                aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://topmate.io/chaitanya_gunupudi/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300"
+                aria-label="Topmate"
               >
-                <Github className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300"
-              >
-                <BookOpen className="w-5 h-5" />
+                <Globe className="w-5 h-5" />
               </a>
             </div>
           </div>
