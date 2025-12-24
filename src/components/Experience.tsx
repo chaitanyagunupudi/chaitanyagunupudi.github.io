@@ -1,4 +1,4 @@
-import { Briefcase, MapPin, Calendar, Heart } from 'lucide-react';
+import { Briefcase, MapPin, Calendar, Heart, ExternalLink } from 'lucide-react';
 
 const experiences = [
   {
@@ -48,10 +48,24 @@ const experiences = [
 const volunteerExperiences = [
   {
     title: 'Volunteer',
+    company: 'Gen AI Global',
+    location: 'United States',
+    period: '2025 - Present',
+    duration: 'Current',
+    link: 'https://genglobal.ai/',
+    responsibilities: [
+      'Designed and deployed production-quality web pages, content layouts, and automation workflows that expanded Gen AI Global\'s digital reach and improved access to AI education resources for an international audience',
+      'Helped plan and deliver technically focused workshops and learning tracks on generative AI and emerging technologies, supporting the organization\'s mission to democratize AI knowledge across industries',
+      'Collaborated with cross-functional volunteer teams (engineers, educators, and program managers) to build scalable, technology-driven learning experiences and community programs that aligned with U.S. priorities in AI innovation, workforce upskilling, and global digital inclusion',
+    ],
+  },
+  {
+    title: 'Volunteer',
     company: 'Ayuda',
     location: 'Washington, DC',
     period: 'October 2025 - Present',
     duration: '3 months',
+    link: 'https://ayuda.com/',
     responsibilities: [
       'Actively participate in community events and outreach initiatives, contributing technical and strategic insights within the Washington, DC region',
       'Build and sustain relationships with key stakeholders, including community leaders, nonprofit executives, and policy-influencing partners, to advance collaborative, high-impact initiatives',
@@ -150,7 +164,19 @@ export const Experience = () => {
                       {exp.duration}
                     </span>
                   </div>
-                  <p className="text-lg text-primary font-medium mb-2">{exp.company}</p>
+                  <div className="flex items-center gap-2 mb-2">
+                    <p className="text-lg text-primary font-medium">{exp.company}</p>
+                    {exp.link && (
+                      <a
+                        href={exp.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-primary hover:text-accent transition-colors"
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                      </a>
+                    )}
+                  </div>
                   <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-4">
                     <span className="flex items-center gap-1">
                       <MapPin className="w-4 h-4" />
