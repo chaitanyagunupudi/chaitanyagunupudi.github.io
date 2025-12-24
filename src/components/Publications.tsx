@@ -3,6 +3,22 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'AI-Powered Fraud Analytics For Cybersecurity Enhancement',
+    journal: 'United International Journal of Multidisciplinary Research (UIJMR)',
+    type: 'Research Paper',
+    description: 'Investigates machine learning algorithms in fraud analytics, focusing on multi-modal behavioral pattern recognition for proactive fraud prevention. Achieved 98.5-99.2% classification accuracy with 1-2% false positive rates using Enhanced Logistic Regression and Isolation Forest algorithms.',
+    year: '2025',
+    volume: 'Vol-2, Issue 2',
+    pages: 'pp. 301-308',
+    doi: '10.37854/UIJMR.2025.2.2.308',
+    authors: 'Chaitanya Gunupudi, Prem Suhas Tamanna',
+    issn: '3048-6726',
+    impactFactor: '5.446 (SJIF)',
+    keywords: ['Fraud Analytics', 'Artificial Intelligence', 'Machine Learning', 'Cybersecurity', 'Behavioral Analytics'],
+    url: 'https://www.uijmr.in',
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'A Hybrid Zero-Trust–Driven Cloud Architecture for Securing Distributed Electronic Health Records in AI-Enabled Healthcare Ecosystems',
     journal: 'International Journal of Advanced Research in Engineering and Technology (IJARET)',
     type: 'Research Paper',
@@ -46,7 +62,7 @@ export const Publications = () => {
             <span className="gradient-text">Publications</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Peer-reviewed research articles and technical papers in cloud security, AI, and wireless communication
+            Peer-reviewed research articles in AI, cybersecurity, cloud architecture, and wireless communication
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
           
@@ -81,6 +97,11 @@ export const Publications = () => {
                       {pub.doi && (
                         <span className="px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs font-medium">
                           DOI Available
+                        </span>
+                      )}
+                      {pub.impactFactor && (
+                        <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-medium">
+                          IF: {pub.impactFactor}
                         </span>
                       )}
                       <span className="px-2 py-0.5 bg-green-500/10 text-green-400 rounded text-xs">
