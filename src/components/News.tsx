@@ -30,10 +30,10 @@ export const News = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
-            <span className="gradient-text">News</span>
+            <span className="gradient-text">News / Talks</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Media coverage and announcements
+            Media coverage, announcements, and speaking engagements
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
         </div>
