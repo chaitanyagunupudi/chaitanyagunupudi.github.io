@@ -10,6 +10,7 @@ const navLinks = [
   { name: 'Patents', href: '#patents' },
   { name: 'Open Source', href: '#opensource' },
   { name: 'Certifications', href: '#certifications' },
+  { name: 'News', href: '#news' },
   { name: 'Contact', href: '#contact' },
 ];
 
