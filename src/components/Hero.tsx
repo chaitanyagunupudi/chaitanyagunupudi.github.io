@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { Mail, Linkedin, BookOpen, MapPin, Download } from 'lucide-react';
+import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap } from 'lucide-react';
 import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const Hero = () => {
@@ -72,6 +72,15 @@ export const Hero = () => {
                   <Linkedin className="w-5 h-5" />
                 </a>
                 <a
+                  href="https://orcid.org/0009-0008-7931-9896"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
+                  aria-label="ORCID"
+                >
+                  <GraduationCap className="w-5 h-5" />
+                </a>
+                <a
                   href="https://topmate.io/chaitanya_gunupudi/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -80,6 +89,13 @@ export const Hero = () => {
                 >
                   <BookOpen className="w-5 h-5" />
                 </a>
+              </div>
+
+              {/* ORCID Badge */}
+              <div className="flex items-center justify-center lg:justify-start gap-2 text-sm text-muted-foreground animate-fade-in" style={{ animationDelay: '0.55s' }}>
+                <span className="px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-xs font-medium">
+                  ORCID: 0009-0008-7931-9896
+                </span>
               </div>
 
               {/* CTA Buttons */}

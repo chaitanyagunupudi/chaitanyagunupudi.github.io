@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, MapPin, Send, Linkedin, Globe } from 'lucide-react';
+import { Mail, MapPin, Send, Linkedin, Globe, GraduationCap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -80,6 +80,23 @@ export const Contact = () => {
                   </p>
                 </div>
               </div>
+
+              <a 
+                href="https://orcid.org/0009-0008-7931-9896"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 p-4 bg-card rounded-xl border border-border hover:border-green-500 transition-colors"
+              >
+                <div className="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center">
+                  <GraduationCap className="w-5 h-5 text-green-400" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">ORCID</p>
+                  <p className="text-green-400 font-mono text-sm">
+                    0009-0008-7931-9896
+                  </p>
+                </div>
+              </a>
             </div>
 
             {/* Social Links */}
@@ -101,6 +118,15 @@ export const Contact = () => {
                 aria-label="Topmate"
               >
                 <Globe className="w-5 h-5" />
+              </a>
+              <a
+                href="https://orcid.org/0009-0008-7931-9896"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 bg-secondary hover:bg-green-500 hover:text-primary-foreground rounded-full transition-all duration-300"
+                aria-label="ORCID"
+              >
+                <GraduationCap className="w-5 h-5" />
               </a>
             </div>
           </div>
