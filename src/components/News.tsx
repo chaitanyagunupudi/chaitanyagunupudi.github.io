@@ -1,4 +1,4 @@
-import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube, GraduationCap, Users } from 'lucide-react';
+import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube, GraduationCap, Users, Megaphone } from 'lucide-react';
 
 const newsArticles = [
   // USA
@@ -101,67 +101,105 @@ const newsArticles = [
 const getIcon = (type: string) => {
   switch (type) {
     case 'podcast':
-      return <Youtube className="w-7 h-7 text-primary" />;
+      return <Youtube className="w-6 h-6 text-primary-foreground" />;
     case 'talk':
-      return <Mic className="w-7 h-7 text-primary" />;
+      return <Mic className="w-6 h-6 text-primary-foreground" />;
     case 'award':
-      return <Award className="w-7 h-7 text-primary" />;
+      return <Award className="w-6 h-6 text-primary-foreground" />;
     case 'lecture':
-      return <GraduationCap className="w-7 h-7 text-primary" />;
+      return <GraduationCap className="w-6 h-6 text-primary-foreground" />;
     case 'mentor':
-      return <Users className="w-7 h-7 text-primary" />;
+      return <Users className="w-6 h-6 text-primary-foreground" />;
     default:
-      return <Newspaper className="w-7 h-7 text-primary" />;
+      return <Newspaper className="w-6 h-6 text-primary-foreground" />;
+  }
+};
+
+const getTypeLabel = (type: string) => {
+  switch (type) {
+    case 'podcast': return 'Podcast';
+    case 'talk': return 'Talk';
+    case 'award': return 'Award';
+    case 'lecture': return 'Lecture';
+    case 'mentor': return 'Mentorship';
+    default: return 'News';
   }
 };
 
 export const News = () => {
   return (
-    <section id="news" className="py-24 bg-background">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
-            <span className="gradient-text">News / Talks</span>
+    <section id="news" className="py-28 relative overflow-hidden">
+      {/* Background decorations */}
+      <div className="absolute top-40 left-10 w-48 h-48 bg-accent/10 organic-shape blur-2xl" />
+      <div className="absolute bottom-40 right-10 w-56 h-56 bg-primary/10 organic-shape-alt blur-2xl" />
+      
+      <div className="container mx-auto px-6 relative z-10">
+        {/* Section Header */}
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-6">
+            <Megaphone className="w-4 h-4 text-primary" />
+            <span className="text-sm font-medium text-primary">Recent highlights</span>
+          </div>
+          <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">
+            <span className="gradient-text">News & Talks</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
             Media coverage, announcements, and speaking engagements
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-24 h-1 bg-gradient-to-r from-primary via-accent to-primary mx-auto rounded-full mt-6" />
         </div>
 
-        <div className="max-w-4xl mx-auto grid gap-6">
+        <div className="max-w-4xl mx-auto space-y-5">
           {newsArticles.map((article, index) => (
             <article
               key={index}
-              className="p-6 bg-card rounded-xl border border-border card-hover group"
+              className="card-organic p-6 group"
             >
-              <div className="flex flex-col md:flex-row md:items-center gap-4">
-                <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center shrink-0">
+              <div className="flex flex-col md:flex-row md:items-start gap-5">
+                {/* Icon */}
+                <div className="w-14 h-14 icon-organic rounded-2xl flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                   {getIcon(article.type)}
                 </div>
-                <div className="flex-1">
-                  <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-2">
-                    <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
-                      {article.title}
-                    </h3>
-                    <span className="flex items-center gap-1 text-sm text-muted-foreground shrink-0">
-                      <Calendar className="w-4 h-4" />
+                
+                {/* Content */}
+                <div className="flex-1 min-w-0">
+                  {/* Tags row */}
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    <span className="tag-organic">{getTypeLabel(article.type)}</span>
+                    <span className="tag-accent">{article.country}</span>
+                    <span className="flex items-center gap-1 text-xs text-muted-foreground ml-auto">
+                      <Calendar className="w-3.5 h-3.5" />
                       {article.date}
                     </span>
                   </div>
-                  <p className="text-sm text-primary/80 font-medium mb-2">{article.source} <span className="text-muted-foreground">• {article.country}</span></p>
+                  
+                  {/* Title */}
+                  <h3 className="text-lg font-display font-semibold text-foreground group-hover:text-primary transition-colors mb-2 leading-snug">
+                    {article.title}
+                  </h3>
+                  
+                  {/* Source */}
+                  <p className="text-sm text-primary/80 font-medium mb-3">
+                    {article.source}
+                  </p>
+                  
+                  {/* Description */}
                   <p className="text-sm text-muted-foreground leading-relaxed">
                     {article.description}
                   </p>
                 </div>
-                <a
-                  href={article.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="shrink-0 w-10 h-10 rounded-full bg-secondary flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <ExternalLink className="w-5 h-5" />
-                </a>
+                
+                {/* Link button */}
+                {article.link && (
+                  <a
+                    href={article.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="shrink-0 w-12 h-12 rounded-xl bg-card border border-border flex items-center justify-center hover:bg-primary hover:text-primary-foreground hover:border-primary hover:shadow-warm transition-all duration-300 hover:-translate-y-1"
+                  >
+                    <ExternalLink className="w-5 h-5" />
+                  </a>
+                )}
               </div>
             </article>
           ))}
