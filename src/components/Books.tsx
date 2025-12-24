@@ -1,30 +1,26 @@
-import { BookOpen, ShoppingCart, Calendar } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { BookOpen, Calendar, Clock } from 'lucide-react';
 
-const books = [
+const bookChapters = [
   {
-    title: 'Deep Learning for Cybersecurity: A Practical Guide',
-    publisher: 'O\'Reilly Media',
-    year: '2024',
-    description: 'Comprehensive guide to applying deep learning techniques for threat detection, malware analysis, and network security.',
-    isbn: '978-1-XXXXXX-XX-X',
+    title: 'Chapter 3: Cloud Computing Foundations for Next-Gen Healthcare Systems',
+    publisher: 'Cambridge Scholars Publishing',
+    status: 'Yet to be Published',
+    description: 'Exploring cloud computing architectures and their applications in modern healthcare systems.',
     coverColor: 'from-blue-600 to-indigo-600',
   },
   {
-    title: 'Federated Learning: Algorithms and Applications',
-    publisher: 'Springer',
-    year: '2023',
-    description: 'In-depth exploration of federated learning paradigms, optimization strategies, and real-world deployment scenarios.',
-    isbn: '978-3-XXXXXX-XX-X',
+    title: 'Chapter 1: Sintering Technologies in Materials Design and Processing',
+    publisher: 'IntechOpen Journal',
+    status: 'Under Review',
+    description: 'Comprehensive analysis of sintering technologies and their role in advanced materials engineering.',
     coverColor: 'from-emerald-600 to-teal-600',
   },
   {
-    title: 'Explainable AI: From Theory to Practice',
-    publisher: 'MIT Press',
-    year: '2022',
-    description: 'Essential techniques for building interpretable machine learning models and understanding neural network decisions.',
-    isbn: '978-0-XXXXXX-XX-X',
-    coverColor: 'from-orange-500 to-red-500',
+    title: 'Chapter 6: Managing AI Hallucinations in Enterprise Metaverse Platforms',
+    publisher: 'IGI Global Scientific Publishing',
+    status: 'Yet to be Published',
+    description: 'Strategies for detecting and mitigating AI hallucinations in enterprise metaverse environments.',
+    coverColor: 'from-purple-600 to-pink-600',
   },
 ];
 
@@ -37,13 +33,13 @@ export const Books = () => {
             <span className="gradient-text">Books</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Published textbooks and practical guides for researchers and practitioners
+            Book chapters in progress with leading academic publishers
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
         </div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {books.map((book, index) => (
+          {bookChapters.map((book, index) => (
             <div
               key={index}
               className="group"
@@ -64,6 +60,11 @@ export const Books = () => {
                     </span>
                   </div>
                 </div>
+                {/* Status Badge */}
+                <div className="absolute -top-2 -right-2 px-3 py-1 bg-amber-500/90 text-white rounded-full text-xs font-medium flex items-center gap-1 shadow-lg">
+                  <Clock className="w-3 h-3" />
+                  {book.status}
+                </div>
               </div>
 
               {/* Book Info */}
@@ -73,22 +74,14 @@ export const Books = () => {
                 </h3>
                 <div className="flex items-center gap-3 text-sm text-muted-foreground">
                   <span>{book.publisher}</span>
-                  <span className="w-1 h-1 bg-muted-foreground rounded-full" />
-                  <span className="flex items-center gap-1">
-                    <Calendar className="w-3 h-3" />
-                    {book.year}
-                  </span>
                 </div>
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   {book.description}
                 </p>
-                <p className="text-xs text-muted-foreground font-mono">
-                  ISBN: {book.isbn}
-                </p>
-                <Button variant="outline" size="sm" className="mt-4">
-                  <ShoppingCart className="w-4 h-4 mr-2" />
-                  Purchase
-                </Button>
+                <div className="flex items-center gap-2 text-xs text-amber-500 font-medium">
+                  <Clock className="w-3 h-3" />
+                  {book.status}
+                </div>
               </div>
             </div>
           ))}
