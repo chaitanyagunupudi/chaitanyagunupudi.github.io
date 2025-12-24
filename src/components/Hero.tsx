@@ -1,106 +1,117 @@
 import { Button } from '@/components/ui/button';
-import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap } from 'lucide-react';
+import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf } from 'lucide-react';
 import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const Hero = () => {
   return (
     <section id="home" className="min-h-screen flex items-center pt-20 relative overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-secondary/20" />
-      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl animate-float" />
-      <div className="absolute bottom-1/4 left-1/4 w-64 h-64 bg-primary/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }} />
+      {/* Warm Organic Background */}
+      <div className="absolute inset-0" style={{ background: 'var(--gradient-hero)' }} />
+      
+      {/* Organic floating shapes */}
+      <div className="absolute top-20 right-10 w-64 h-64 bg-primary/10 organic-shape blur-2xl animate-float-soft" />
+      <div className="absolute bottom-32 left-10 w-48 h-48 bg-accent/15 organic-shape-alt blur-2xl animate-float-soft" style={{ animationDelay: '3s' }} />
+      <div className="absolute top-1/2 left-1/3 w-32 h-32 bg-primary/5 rounded-full blur-xl animate-float-soft" style={{ animationDelay: '1.5s' }} />
+      
+      {/* Subtle decorative lines */}
+      <div className="absolute top-40 left-20 w-px h-32 bg-gradient-to-b from-transparent via-primary/20 to-transparent hidden lg:block" />
+      <div className="absolute bottom-40 right-32 w-24 h-px bg-gradient-to-r from-transparent via-accent/30 to-transparent hidden lg:block" />
       
       <div className="container mx-auto px-6 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Profile Image */}
-          <div className="flex justify-center lg:justify-start order-1 lg:order-2">
+          <div className="flex justify-center lg:justify-end order-1 lg:order-2">
             <div className="relative">
-              <div className="w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden gradient-border animate-pulse-glow">
+              {/* Organic shape background behind image */}
+              <div className="absolute -inset-8 bg-gradient-to-br from-primary/20 via-accent/10 to-primary/5 organic-shape blur-sm" />
+              
+              <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-[2.5rem] overflow-hidden organic-border shadow-elevated animate-pulse-organic">
                 <img 
                   src={profilePhoto} 
                   alt="Chaitanya Gunupudi" 
                   className="w-full h-full object-cover object-top"
                 />
               </div>
-              <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-primary rounded-full flex items-center justify-center shadow-lg animate-float">
-                <BookOpen className="w-10 h-10 text-primary-foreground" />
+              
+              {/* Floating accent element */}
+              <div className="absolute -bottom-6 -left-6 w-20 h-20 icon-accent rounded-2xl flex items-center justify-center shadow-warm animate-float-soft">
+                <Leaf className="w-8 h-8 text-accent-foreground" />
+              </div>
+              
+              {/* Secondary floating element */}
+              <div className="absolute -top-4 -right-4 w-16 h-16 icon-organic rounded-xl flex items-center justify-center shadow-warm animate-float-soft" style={{ animationDelay: '2s' }}>
+                <BookOpen className="w-6 h-6 text-primary-foreground" />
               </div>
             </div>
           </div>
 
           {/* Content */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
-            <div className="space-y-6">
-              <div className="inline-block px-4 py-2 bg-secondary rounded-full text-sm text-muted-foreground animate-fade-in">
-                Researcher • Cloud Engineer • AI Specialist
+            <div className="space-y-8">
+              {/* Role tag */}
+              <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-card/80 backdrop-blur-sm rounded-full border border-border shadow-warm animate-fade-in">
+                <span className="w-2 h-2 bg-accent rounded-full animate-pulse" />
+                <span className="text-sm font-medium text-foreground">Researcher • Cloud Engineer • AI Specialist</span>
               </div>
               
+              {/* Name */}
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold leading-tight animate-fade-in" style={{ animationDelay: '0.1s' }}>
-                <span className="gradient-text">Chaitanya Gunupudi</span>
+                <span className="text-foreground">Chaitanya</span>
+                <br />
+                <span className="gradient-text">Gunupudi</span>
               </h1>
               
-              <p className="text-xl text-muted-foreground animate-fade-in" style={{ animationDelay: '0.2s' }}>
+              {/* Title */}
+              <p className="text-xl md:text-2xl text-muted-foreground font-display italic animate-fade-in" style={{ animationDelay: '0.2s' }}>
                 IT Platform Senior Cloud Engineer & Independent Researcher
               </p>
               
-              <div className="flex items-center justify-center lg:justify-start gap-2 text-muted-foreground animate-fade-in" style={{ animationDelay: '0.3s' }}>
-                <MapPin className="w-4 h-4 text-primary" />
-                <span>University of Maryland Research Center, College Park, MD</span>
+              {/* Location */}
+              <div className="flex items-center justify-center lg:justify-start gap-3 text-muted-foreground animate-fade-in" style={{ animationDelay: '0.3s' }}>
+                <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
+                  <MapPin className="w-4 h-4 text-primary" />
+                </div>
+                <span className="text-sm">University of Maryland Research Center, College Park, MD</span>
               </div>
 
-              <p className="text-lg text-foreground/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.4s' }}>
+              {/* Description */}
+              <p className="text-lg text-foreground/80 max-w-xl leading-relaxed animate-fade-in" style={{ animationDelay: '0.4s' }}>
                 Expert in Cloud Infrastructure, AI Solutions, and Cybersecurity. Specializing in AWS, Azure, 
                 and hybrid cloud environments with a focus on AI/ML deployment pipelines and enterprise-grade solutions.
               </p>
 
               {/* Social Links */}
-              <div className="flex items-center justify-center lg:justify-start gap-4 pt-4 animate-fade-in" style={{ animationDelay: '0.5s' }}>
-                <a
-                  href="mailto:chaitanya.gunupudi970@gmail.com"
-                  className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
-                  aria-label="Email"
-                >
-                  <Mail className="w-5 h-5" />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/chaitanyagunupudi"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
-                  aria-label="LinkedIn"
-                >
-                  <Linkedin className="w-5 h-5" />
-                </a>
-                <a
-                  href="https://orcid.org/0009-0008-7931-9896"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
-                  aria-label="ORCID"
-                >
-                  <GraduationCap className="w-5 h-5" />
-                </a>
-                <a
-                  href="https://topmate.io/chaitanya_gunupudi/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 bg-secondary hover:bg-primary hover:text-primary-foreground rounded-full transition-all duration-300 hover:scale-110"
-                  aria-label="Topmate"
-                >
-                  <BookOpen className="w-5 h-5" />
-                </a>
+              <div className="flex items-center justify-center lg:justify-start gap-3 pt-2 animate-fade-in" style={{ animationDelay: '0.5s' }}>
+                {[
+                  { icon: Mail, href: 'mailto:chaitanya.gunupudi970@gmail.com', label: 'Email' },
+                  { icon: Linkedin, href: 'https://www.linkedin.com/in/chaitanyagunupudi', label: 'LinkedIn' },
+                  { icon: GraduationCap, href: 'https://orcid.org/0009-0008-7931-9896', label: 'ORCID' },
+                  { icon: BookOpen, href: 'https://topmate.io/chaitanya_gunupudi/', label: 'Topmate' },
+                ].map((social, index) => (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target={social.href.startsWith('mailto') ? undefined : '_blank'}
+                    rel={social.href.startsWith('mailto') ? undefined : 'noopener noreferrer'}
+                    className="p-3.5 bg-card hover:bg-primary hover:text-primary-foreground rounded-xl border border-border shadow-warm transition-all duration-300 hover:scale-110 hover:shadow-elevated hover:-translate-y-1"
+                    aria-label={social.label}
+                    style={{ animationDelay: `${0.5 + index * 0.05}s` }}
+                  >
+                    <social.icon className="w-5 h-5" />
+                  </a>
+                ))}
               </div>
 
               {/* ORCID Badge */}
-              <div className="flex items-center justify-center lg:justify-start gap-2 text-sm text-muted-foreground animate-fade-in" style={{ animationDelay: '0.55s' }}>
-                <span className="px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-xs font-medium">
+              <div className="flex items-center justify-center lg:justify-start gap-2 animate-fade-in" style={{ animationDelay: '0.55s' }}>
+                <span className="tag-accent">
                   ORCID: 0009-0008-7931-9896
                 </span>
               </div>
 
               {/* CTA Buttons */}
-              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-6 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-                <Button variant="hero" size="lg">
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4 animate-fade-in" style={{ animationDelay: '0.6s' }}>
+                <Button variant="hero" size="lg" className="shadow-glow">
                   <Download className="w-4 h-4 mr-2" />
                   Download CV
                 </Button>
