@@ -1,0 +1,108 @@
+import { Briefcase, MapPin, Calendar } from 'lucide-react';
+
+const experiences = [
+  {
+    title: 'IT Platform Senior Cloud Engineer AI',
+    company: 'University of Maryland Research Center',
+    location: 'College Park, Maryland, United States',
+    period: 'August 2018 - Present',
+    duration: '7+ years',
+    responsibilities: [
+      'Maintained, deployed, and optimized hybrid infrastructure environments across AWS, Azure, and on-premises systems',
+      'Led cross-functional platform engineering initiatives collaborating with developers, data scientists, and operations teams',
+      'Architected and delivered modular, enterprise-grade solutions featuring reusable APIs and infrastructure components',
+      'Designed and managed AI-ready AWS infrastructure including ML services, App Services, and Functions',
+      'Provisioned and maintained Kubernetes clusters for containerized application deployment',
+      'Developed CI/CD pipelines using Jenkins, Azure/GitLab DevOps, and Puppet',
+    ],
+  },
+  {
+    title: 'Full Stack Software Engineer',
+    company: 'Inovalon',
+    location: 'Bowie, Maryland, United States',
+    period: 'January 2017 - August 2018',
+    duration: '1 year 8 months',
+    responsibilities: [
+      'Designed, developed, and architected enterprise portal framework optimizing for scalability and performance',
+      'Developed and integrated REST APIs using Java, Spring Boot, and AWS services (EC2, S3, ECS, SNS, IAM)',
+      'Implemented secure authentication using SAML and OAuth 2.0 tokens',
+      'Built responsive single-page applications with Angular and React',
+      'Architected and developed microservices components with Spring Boot and Docker on AWS and Kubernetes',
+    ],
+  },
+  {
+    title: 'Software Engineer Intern',
+    company: 'Tech Mahindra',
+    location: 'India',
+    period: 'March 2013 - April 2014',
+    duration: '1 year 2 months',
+    responsibilities: [
+      'Participated in requirements and design meetings ensuring alignment of technical solutions with business objectives',
+      'Configured and customized application settings based on client requirements',
+      'Developed and supported critical components of AWS cloud infrastructure',
+      'Provisioned and managed large-scale deployment of Ubuntu Linux instances using Chef, Ansible, and Terraform',
+    ],
+  },
+];
+
+export const Experience = () => {
+  return (
+    <section id="experience" className="py-24">
+      <div className="container mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
+            Professional <span className="gradient-text">Experience</span>
+          </h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            Building enterprise solutions and cloud infrastructure across leading organizations
+          </p>
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+        </div>
+
+        <div className="max-w-4xl mx-auto space-y-8">
+          {experiences.map((exp, index) => (
+            <div
+              key={index}
+              className="p-6 bg-card rounded-xl border border-border card-hover"
+            >
+              <div className="flex flex-col md:flex-row md:items-start gap-6">
+                <div className="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center shrink-0">
+                  <Briefcase className="w-8 h-8 text-primary" />
+                </div>
+                <div className="flex-1">
+                  <div className="flex flex-wrap items-center gap-3 mb-2">
+                    <h3 className="text-xl font-display font-semibold text-foreground">
+                      {exp.title}
+                    </h3>
+                    <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
+                      {exp.duration}
+                    </span>
+                  </div>
+                  <p className="text-lg text-primary font-medium mb-2">{exp.company}</p>
+                  <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-4">
+                    <span className="flex items-center gap-1">
+                      <MapPin className="w-4 h-4" />
+                      {exp.location}
+                    </span>
+                    <span className="flex items-center gap-1">
+                      <Calendar className="w-4 h-4" />
+                      {exp.period}
+                    </span>
+                  </div>
+                  <ul className="space-y-2">
+                    {exp.responsibilities.map((resp, idx) => (
+                      <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
+                        <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 shrink-0" />
+                        {resp}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
