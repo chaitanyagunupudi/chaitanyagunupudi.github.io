@@ -1,4 +1,4 @@
-import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube } from 'lucide-react';
+import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube, GraduationCap, Users } from 'lucide-react';
 
 const newsArticles = [
   {
@@ -33,6 +33,55 @@ const newsArticles = [
     link: 'https://www.youtube.com/watch?v=QGyQfLeZ16Y&t=1s',
     type: 'podcast',
   },
+  {
+    title: 'AI in Higher Education: Expert Talk at Thapar Summer School',
+    source: 'Thapar Institute of Engineering & Technology',
+    date: 'Jul 2025',
+    description: 'Delivered in-depth lecture on AI-driven personalized learning, intelligent academic analytics, and ethical AI adoption in educational institutions.',
+    type: 'lecture',
+  },
+  {
+    title: 'Responsible AI Adoption in Academic Institutions',
+    source: 'Terrapin STRONG - University of Maryland',
+    date: 'Dec 2025',
+    description: 'Presented on intersection of automation, institutional culture, and human connection. Examined AI-enabled tools while preserving community values and trust.',
+    type: 'lecture',
+  },
+  {
+    title: 'Introducing AI in Higher Education: Practical Models for Campus-Wide Integration',
+    source: 'Ramachandra College of Engineering',
+    date: 'Jun 2024',
+    description: 'Guest lecture on Gen AI tools for student empowerment, administrative optimization, and faculty support through intelligent chatbots and adaptive learning systems.',
+    type: 'lecture',
+  },
+  {
+    title: 'Introduction to AI and Leveraging AI Models Across Campus Departments',
+    source: 'Andhra Engineering College',
+    date: 'Feb 2025',
+    description: 'Comprehensive lecture on ML algorithms and AI implementation in education. 85% attendance with 30+ students expressing interest in AI careers.',
+    type: 'lecture',
+  },
+  {
+    title: 'Introduction to AI and Practical AI Models for Campus Impact',
+    source: 'CSTS Government Kalasala',
+    date: '2025',
+    description: 'Session introducing ChatGPT, Google Gemini, and Claude. Demonstrated how AI tools enhance productivity and learning across disciplines.',
+    type: 'lecture',
+  },
+  {
+    title: 'Foundations of Cloud Computing and Core Cybersecurity Principles',
+    source: 'Saanv Info',
+    date: 'Dec 2022',
+    description: 'Guest lecture to 100+ students on cloud architectures, security-by-design, and responsible technology use in enterprise environments.',
+    type: 'lecture',
+  },
+  {
+    title: 'STEM Mentor for Gifted & Talented Students',
+    source: 'Warren G. Harding Elementary School, Kenilworth',
+    date: '2025',
+    description: 'Mentorship program supporting gifted 5th-grade students with project-based learning, critical thinking, and advanced skill development.',
+    type: 'mentor',
+  },
 ];
 
 const getIcon = (type: string) => {
@@ -43,6 +92,10 @@ const getIcon = (type: string) => {
       return <Mic className="w-7 h-7 text-primary" />;
     case 'award':
       return <Award className="w-7 h-7 text-primary" />;
+    case 'lecture':
+      return <GraduationCap className="w-7 h-7 text-primary" />;
+    case 'mentor':
+      return <Users className="w-7 h-7 text-primary" />;
     default:
       return <Newspaper className="w-7 h-7 text-primary" />;
   }
