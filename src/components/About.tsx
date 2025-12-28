@@ -37,37 +37,19 @@ export const About = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* About Content - 3 Subsections */}
-          <div className="space-y-8">
-            {/* A. National Problem Statement */}
-            <div className="space-y-3">
-              <h3 className="text-lg font-display font-semibold text-primary">
-                A. National Problem Statement
-              </h3>
-              <p className="text-muted-foreground leading-relaxed">
-                The U.S. faces growing challenges in securing cloud-based healthcare systems, scaling AI-enabled research platforms, and ensuring trustworthy digital infrastructure across education and public services.
-              </p>
-            </div>
+          {/* About Content */}
+          <div className="space-y-6">
+            <p className="text-muted-foreground leading-relaxed">
+              The U.S. faces growing challenges in securing cloud-based healthcare systems, scaling AI-enabled research platforms, and ensuring trustworthy digital infrastructure across education and public services.
+            </p>
 
-            {/* B. Your Role in Addressing It */}
-            <div className="space-y-3">
-              <h3 className="text-lg font-display font-semibold text-primary">
-                B. My Role in Addressing It
-              </h3>
-              <p className="text-muted-foreground leading-relaxed">
-                My work focuses on designing and implementing AI-enabled, secure, and scalable cloud architectures that support healthcare data interoperability, cybersecurity resilience, and research-driven innovation.
-              </p>
-            </div>
+            <p className="text-muted-foreground leading-relaxed">
+              My work focuses on designing and implementing AI-enabled, secure, and scalable cloud architectures that support healthcare data interoperability, cybersecurity resilience, and research-driven innovation.
+            </p>
 
-            {/* C. Why You Are Well-Positioned */}
-            <div className="space-y-3">
-              <h3 className="text-lg font-display font-semibold text-primary">
-                C. Why I Am Well-Positioned
-              </h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Through a combination of advanced cloud engineering, applied AI research, peer-reviewed publications, and leadership in international research initiatives, I am well-positioned to advance these efforts at a national scale.
-              </p>
-            </div>
+            <p className="text-muted-foreground leading-relaxed">
+              Through a combination of advanced cloud engineering, applied AI research, peer-reviewed publications, and leadership in international research initiatives, I am well-positioned to advance these efforts at a national scale.
+            </p>
           </div>
 
           {/* Stats Grid */}
