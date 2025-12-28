@@ -7,14 +7,12 @@ const experiences = [
     location: 'College Park, Maryland, United States',
     period: 'August 2018 - Present',
     duration: '7+ years',
-    responsibilities: [
-      'Maintained, deployed, and optimized hybrid infrastructure environments across AWS, Azure, and on-premises systems',
-      'Led cross-functional platform engineering initiatives collaborating with developers, data scientists, and operations teams',
-      'Architected and delivered modular, enterprise-grade solutions featuring reusable APIs and infrastructure components',
-      'Designed and managed AI-ready AWS infrastructure including ML services, App Services, and Functions',
-      'Provisioned and maintained Kubernetes clusters for containerized application deployment',
-      'Developed CI/CD pipelines using Jenkins, Azure/GitLab DevOps, and Puppet',
-    ],
+    details: {
+      problem: 'Research institutions face challenges in maintaining secure, scalable, and AI-ready cloud infrastructure to support cutting-edge academic and healthcare research.',
+      contribution: 'Led cross-functional platform engineering initiatives, architecting hybrid infrastructure across AWS, Azure, and on-premises systems with AI-ready capabilities.',
+      outcome: 'Delivered modular, enterprise-grade solutions with reusable APIs, Kubernetes clusters, and CI/CD pipelines that improved deployment efficiency and research capabilities.',
+      relevance: 'Supports national priorities in secure research infrastructure, AI innovation, and digital transformation in higher education.',
+    },
   },
   {
     title: 'Full Stack Software Engineer',
@@ -120,14 +118,23 @@ export const Experience = () => {
                       {exp.period}
                     </span>
                   </div>
-                  <ul className="space-y-2">
-                    {exp.responsibilities.map((resp, idx) => (
-                      <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
-                        <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 shrink-0" />
-                        {resp}
-                      </li>
-                    ))}
-                  </ul>
+                  {'details' in exp ? (
+                    <div className="space-y-3 text-sm text-muted-foreground">
+                      <p><span className="font-medium text-foreground">Problem:</span> {exp.details.problem}</p>
+                      <p><span className="font-medium text-foreground">Contribution:</span> {exp.details.contribution}</p>
+                      <p><span className="font-medium text-foreground">Outcome:</span> {exp.details.outcome}</p>
+                      <p><span className="font-medium text-foreground">Relevance:</span> {exp.details.relevance}</p>
+                    </div>
+                  ) : (
+                    <ul className="space-y-2">
+                      {exp.responsibilities.map((resp, idx) => (
+                        <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
+                          <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 shrink-0" />
+                          {resp}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </div>
             </div>
