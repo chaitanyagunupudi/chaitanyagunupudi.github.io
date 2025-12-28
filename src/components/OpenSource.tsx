@@ -4,10 +4,15 @@ import { Button } from '@/components/ui/button';
 const projects = [
   {
     name: 'DollarDollar',
-    description: 'A comprehensive personal finance and budgeting application designed to help users track expenses, manage budgets, and achieve their financial goals with intuitive visualizations and smart insights.',
     icon: DollarSign,
     tags: ['Finance', 'Budgeting', 'React', 'Open Source'],
     url: 'https://github.com/harung1993/dollardollar',
+    details: {
+      problem: 'Many individuals struggle with personal finance management due to lack of accessible, intuitive budgeting tools.',
+      contribution: 'Developed an open-source personal finance application with expense tracking, budget management, and smart insights.',
+      outcome: 'Empowers users to achieve financial goals through intuitive visualizations and data-driven recommendations.',
+      relevance: 'Addresses financial literacy gaps and promotes responsible money management across diverse user demographics.',
+    },
   },
 ];
 
@@ -48,9 +53,12 @@ export const OpenSource = () => {
                 </div>
               </div>
 
-              <p className="text-muted-foreground mb-6 leading-relaxed">
-                {project.description}
-              </p>
+              <div className="space-y-3 text-sm text-muted-foreground mb-6">
+                <p><span className="font-medium text-foreground">Problem:</span> {project.details.problem}</p>
+                <p><span className="font-medium text-foreground">Contribution:</span> {project.details.contribution}</p>
+                <p><span className="font-medium text-foreground">Outcome:</span> {project.details.outcome}</p>
+                <p><span className="font-medium text-foreground">Relevance:</span> {project.details.relevance}</p>
+              </div>
 
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag, idx) => (
