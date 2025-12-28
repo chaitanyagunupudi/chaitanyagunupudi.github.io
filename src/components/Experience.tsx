@@ -31,19 +31,6 @@ const experiences = [
       'Contributed to standardized, interoperable data pipelines (FHIR/HL7, Spark/Kafka, MongoDB/PostgreSQL) that support nationwide use by health plans, providers, and research initiatives',
     ],
   },
-  {
-    title: 'Software Engineer Intern',
-    company: 'Tech Mahindra',
-    location: 'India',
-    period: 'March 2013 - April 2014',
-    duration: '1 year 2 months',
-    responsibilities: [
-      'Participated in requirements and design meetings ensuring alignment of technical solutions with business objectives',
-      'Configured and customized application settings based on client requirements',
-      'Developed and supported critical components of AWS cloud infrastructure',
-      'Provisioned and managed large-scale deployment of Ubuntu Linux instances using Chef, Ansible, and Terraform',
-    ],
-  },
 ];
 
 const volunteerExperiences = [
