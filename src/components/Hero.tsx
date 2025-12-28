@@ -66,6 +66,11 @@ export const Hero = () => {
                 Senior Cloud Platform Engineer & AI Research Practitioner
               </p>
               
+              {/* Tagline */}
+              <p className="text-sm md:text-base text-muted-foreground/80 max-w-lg animate-fade-in" style={{ animationDelay: '0.25s' }}>
+                Contributions spanning AI-driven cybersecurity, Education Sector, healthcare cloud systems, and applied research with national and global relevance
+              </p>
+              
               {/* Location */}
               <div className="flex items-center justify-center lg:justify-start gap-3 text-muted-foreground animate-fade-in" style={{ animationDelay: '0.3s' }}>
                 <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
