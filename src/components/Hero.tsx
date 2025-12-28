@@ -63,7 +63,7 @@ export const Hero = () => {
               
               {/* Title */}
               <p className="text-xl md:text-2xl text-muted-foreground font-display italic animate-fade-in" style={{ animationDelay: '0.2s' }}>
-                IT Platform Senior Cloud Engineer & Independent Researcher
+                Senior Cloud Platform Engineer & AI Research Practitioner
               </p>
               
               {/* Location */}
