@@ -7,7 +7,7 @@ const experiences = [
     location: 'College Park, Maryland, United States',
     period: 'August 2018 - Present',
     duration: '7+ years',
-    context: 'Research institutions face challenges in maintaining secure, scalable, and AI-ready cloud infrastructure to support cutting-edge academic and healthcare research.',
+    context: 'Research institutions face challenges in maintaining secure, scalable, and AI-ready cloud infrastructure to support cutting-edge academic research.',
     responsibilities: [
       'Maintained, deployed, and optimized hybrid infrastructure environments across AWS, Azure, and on-premises systems',
       'Led cross-functional platform engineering initiatives collaborating with developers, data scientists, and operations teams',
