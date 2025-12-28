@@ -61,15 +61,15 @@ export const Hero = () => {
                 <span className="gradient-text">Gunupudi</span>
               </h1>
               
-              {/* Title */}
-              <p className="text-xl md:text-2xl text-muted-foreground font-display italic animate-fade-in" style={{ animationDelay: '0.2s' }}>
-                Senior Cloud Platform Engineer & AI Research Practitioner
-              </p>
-              
-              {/* Tagline */}
-              <p className="text-xs md:text-sm text-muted-foreground/70 max-w-lg animate-fade-in" style={{ animationDelay: '0.25s' }}>
-                Contributions spanning AI-driven cybersecurity, Education Sector, healthcare cloud systems, and applied research with national and global relevance
-              </p>
+              {/* Title & Tagline */}
+              <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
+                <p className="text-xl md:text-2xl text-muted-foreground font-display italic">
+                  Senior Cloud Platform Engineer & AI Research Practitioner
+                </p>
+                <p className="text-xs md:text-sm text-muted-foreground/70 max-w-lg">
+                  Contributions spanning AI-driven cybersecurity, Education Sector, healthcare cloud systems, and applied research with national and global relevance
+                </p>
+              </div>
               
               {/* Location */}
               <div className="flex items-center justify-center lg:justify-start gap-3 text-muted-foreground animate-fade-in" style={{ animationDelay: '0.3s' }}>
