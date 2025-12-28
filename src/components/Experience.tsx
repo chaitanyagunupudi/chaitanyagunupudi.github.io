@@ -10,7 +10,7 @@ const experiences = [
     context: 'Research institutions face challenges in maintaining secure, scalable, and AI-ready cloud infrastructure to support cutting-edge academic research.',
     responsibilities: [
       'Managed and optimized hybrid cloud infrastructure spanning AWS, Azure, and on-premises environments, ensuring reliable connectivity, performance, and security across all platforms',
-      'Led cross-functional platform engineering initiatives collaborating with developers, data scientists, and operations teams',
+      'Led cross-functional platform engineering efforts, partnering with developers, data scientists, and operations teams to deliver scalable, reliable AI and infrastructure solutions end to end',
       'Implement cybersecurity-aware infrastructure and real-time threat dashboards across connected systems, improving monitoring and protection for cross-institutional data and AI services',
       'Designed and managed AI-ready AWS cloud infrastructure, including ML services and serverless components (SageMaker-style ML stacks, containerized apps, and Lambda-style functions) to support scalable AI and analytics workloads',
       'Built and maintained end-to-end CI/CD pipelines with Jenkins, Azure DevOps/GitLab CI, and Puppet to automate build, test, and deployment workflows across environments',
