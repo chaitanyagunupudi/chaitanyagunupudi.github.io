@@ -53,12 +53,14 @@ export const OpenSource = () => {
                 </div>
               </div>
 
-              <div className="space-y-3 text-sm text-muted-foreground mb-6">
-                <p><span className="font-medium text-foreground">Problem:</span> {project.details.problem}</p>
-                <p><span className="font-medium text-foreground">Contribution:</span> {project.details.contribution}</p>
-                <p><span className="font-medium text-foreground">Outcome:</span> {project.details.outcome}</p>
-                <p><span className="font-medium text-foreground">Relevance:</span> {project.details.relevance}</p>
-              </div>
+              <ul className="space-y-2 mb-6">
+                {[project.details.problem, project.details.contribution, project.details.outcome, project.details.relevance].map((item, idx) => (
+                  <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
+                    <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 shrink-0" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
 
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag, idx) => (

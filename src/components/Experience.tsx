@@ -119,12 +119,14 @@ export const Experience = () => {
                     </span>
                   </div>
                   {'details' in exp ? (
-                    <div className="space-y-3 text-sm text-muted-foreground">
-                      <p><span className="font-medium text-foreground">Problem:</span> {exp.details.problem}</p>
-                      <p><span className="font-medium text-foreground">Contribution:</span> {exp.details.contribution}</p>
-                      <p><span className="font-medium text-foreground">Outcome:</span> {exp.details.outcome}</p>
-                      <p><span className="font-medium text-foreground">Relevance:</span> {exp.details.relevance}</p>
-                    </div>
+                    <ul className="space-y-2">
+                      {[exp.details.problem, exp.details.contribution, exp.details.outcome, exp.details.relevance].map((item, idx) => (
+                        <li key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
+                          <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 shrink-0" />
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
                   ) : (
                     <ul className="space-y-2">
                       {exp.responsibilities.map((resp, idx) => (
