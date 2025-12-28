@@ -13,8 +13,8 @@ const experiences = [
       'Led cross-functional platform engineering initiatives collaborating with developers, data scientists, and operations teams',
       'Architected and delivered modular, enterprise-grade solutions featuring reusable APIs and infrastructure components',
       'Designed and managed AI-ready AWS infrastructure including ML services, App Services, and Functions',
-      'Provisioned and maintained Kubernetes clusters for containerized application deployment',
       'Developed CI/CD pipelines using Jenkins, Azure/GitLab DevOps, and Puppet',
+      'Contribute to UMD initiatives such as Terp AI and AIM seed-funded projects on multi-platform AI connectors for student success, supported by major federal, state, and philanthropic investments in AI and education research',
     ],
   },
   {
