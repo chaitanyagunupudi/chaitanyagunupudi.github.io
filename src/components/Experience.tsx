@@ -23,13 +23,12 @@ const experiences = [
     location: 'Bowie, Maryland, United States',
     period: 'January 2017 - August 2018',
     duration: '1 year 8 months',
-    context: 'Healthcare technology companies require robust, scalable platforms to process and analyze vast amounts of clinical data while maintaining strict security and compliance standards.',
+    context: 'Engineered parts of the Inovalon ONE cloud platform used by major U.S. payers, providers, labs, and pharmacies to run large-scale clinical and claims analytics.',
     responsibilities: [
-      'Designed, developed, and architected enterprise portal framework optimizing for scalability and performance',
-      'Developed and integrated REST APIs using Java, Spring Boot, and AWS services (EC2, S3, ECS, SNS, IAM)',
-      'Implemented secure authentication using SAML and OAuth 2.0 tokens',
-      'Built responsive single-page applications with Angular and React',
-      'Architected and developed microservices components with Spring Boot and Docker on AWS and Kubernetes',
+      'Designed and built an enterprise portal framework and REST APIs (Java, Spring Boot, AWS) to securely integrate EHR, claims, and pharmacy data into a common analytics platform',
+      'Implemented SAML/OAuth2 single sign-on and HIPAA-aligned access controls, and developed SPA front ends (Angular/React) and microservices (Spring Boot, Docker, Kubernetes) for high-availability healthcare workflows',
+      'Helped scale analytics and NLP services (NLPaaS, real-time dashboards) on AWS, improving performance and reliability for population health, quality, and value-based care programs',
+      'Contributed to standardized, interoperable data pipelines (FHIR/HL7, Spark/Kafka, MongoDB/PostgreSQL) that support nationwide use by health plans, providers, and research initiatives',
     ],
   },
   {
