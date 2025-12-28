@@ -37,28 +37,35 @@ export const About = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* About Content */}
+          {/* About Content - 3 Subsections */}
           <div className="space-y-8">
-            <h3 className="text-2xl md:text-3xl font-display font-semibold text-foreground">
-              Cloud Infrastructure & AI Solutions Expert
-            </h3>
-            
-            <div className="space-y-6 text-muted-foreground leading-relaxed">
-              <p className="text-lg">
-                At University of Maryland, my role as an IT Platform Senior Cloud Engineer is centered 
-                around maintaining and optimizing cloud and dedicated instances to ensure consistent up-time. 
-                With a strong foundation in technical design documentation and integration plans, I am 
-                committed to implementing and managing enterprise solutions that serve as sustainable 
-                frameworks for future technological needs.
+            {/* A. National Problem Statement */}
+            <div className="space-y-3">
+              <h3 className="text-lg font-display font-semibold text-primary">
+                A. National Problem Statement
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                The U.S. faces growing challenges in securing cloud-based healthcare systems, scaling AI-enabled research platforms, and ensuring trustworthy digital infrastructure across education and public services.
               </p>
-              <p>
-                My expertise in Amazon Web Services, paired with experience in consulting and educating 
-                various departments on public cloud infrastructures, positions me to effectively bridge 
-                the gap between complex cloud services and user-friendly solutions.
+            </div>
+
+            {/* B. Your Role in Addressing It */}
+            <div className="space-y-3">
+              <h3 className="text-lg font-display font-semibold text-primary">
+                B. My Role in Addressing It
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                My work focuses on designing and implementing AI-enabled, secure, and scalable cloud architectures that support healthcare data interoperability, cybersecurity resilience, and research-driven innovation.
               </p>
-              <p>
-                I specialize in designing AI-ready infrastructure, developing CI/CD pipelines, and 
-                managing Kubernetes clusters for containerized application deployment.
+            </div>
+
+            {/* C. Why You Are Well-Positioned */}
+            <div className="space-y-3">
+              <h3 className="text-lg font-display font-semibold text-primary">
+                C. Why I Am Well-Positioned
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Through a combination of advanced cloud engineering, applied AI research, peer-reviewed publications, and leadership in international research initiatives, I am well-positioned to advance these efforts at a national scale.
               </p>
             </div>
           </div>
