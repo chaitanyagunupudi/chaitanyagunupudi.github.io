@@ -23,6 +23,7 @@ const experiences = [
     location: 'Bowie, Maryland, United States',
     period: 'January 2017 - August 2018',
     duration: '1 year 8 months',
+    context: 'Healthcare technology companies require robust, scalable platforms to process and analyze vast amounts of clinical data while maintaining strict security and compliance standards.',
     responsibilities: [
       'Designed, developed, and architected enterprise portal framework optimizing for scalability and performance',
       'Developed and integrated REST APIs using Java, Spring Boot, and AWS services (EC2, S3, ECS, SNS, IAM)',
