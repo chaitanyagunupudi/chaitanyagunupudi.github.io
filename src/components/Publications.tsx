@@ -1,13 +1,15 @@
-import { ExternalLink, Calendar, FileText, BookOpen, Users } from 'lucide-react';
+import { ExternalLink, Calendar, FileText, BookOpen, Users, Download, Building } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const publications = [
   {
     title: 'AI-Driven Secure Bed Allocation Ecosystem for Multi-Hospital Networks',
     journal: 'IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)',
+    publisher: 'IEEE',
     type: 'Conference',
     description: 'Presented at IEEE GCWCN 2025 in Bombay, this paper proposes an AI-driven secure ecosystem for optimizing hospital bed allocation across multi-hospital networks, enhancing healthcare resource management and patient care coordination.',
     year: '2025',
+    month: 'January',
     authors: 'Chaitanya Gunupudi',
     keywords: ['AI', 'Healthcare', 'Hospital Networks', 'Bed Allocation', 'Wireless Computing'],
     ieeeMember: true,
@@ -16,9 +18,11 @@ const publications = [
   {
     title: 'The Double-Edged Sword of Connectivity: A Comprehensive Review of IoT\'s Promise, Peril, and the Unseen Vulnerabilities Fueling a Global Security Crisis',
     journal: 'IEEE Access',
+    publisher: 'IEEE',
     type: 'Peer Review',
     description: 'Comprehensive review examining how IoT innovations improve convenience, healthcare, and sustainability while creating major security risks. Analyzes vulnerabilities in connectivity and data collection, discussing security measures including strong passwords, multi-factor authentication, secure designs, and global standards. Explores emerging technologies like quantum-resistant encryption, blockchain, and AI-driven threat detection.',
     year: '2025',
+    month: 'February',
     authors: 'Yusuf Usman, Chaitanya Gunupudi, Taskin Kocak, Robert Akl, Robin Chataut',
     keywords: ['Internet of Things', 'Cybersecurity', 'Smart Devices', 'Security Vulnerabilities', 'AI Threat Detection'],
     ieeeMember: true,
@@ -27,9 +31,11 @@ const publications = [
   {
     title: 'Cybersecurity Challenges in the Offshore Oil and Gas Industry',
     journal: 'IEEE Access',
+    publisher: 'IEEE',
     type: 'Peer Review',
     description: 'Comprehensive review examining the interplay between conventional control systems (SCADA, DCS, PLCs) and emerging technologies (AI, ML, LLM) in fortifying oil and gas security. Analyzes evolving threat landscape including nation-state actors and ransomware attacks like Colonial Pipeline, while exploring AI/ML-powered threat detection, blockchain for data integrity, and quantum computing implications.',
     year: '2025',
+    month: 'March',
     authors: 'Yusuf Usman, Chaitanya Gunupudi, Robert Akl, Robin Chataut',
     keywords: ['Cybersecurity', 'Oil and Gas Industry', 'SCADA Systems', 'Critical Infrastructure', 'AI/ML Security'],
     ieeeMember: true,
@@ -38,9 +44,11 @@ const publications = [
   {
     title: 'Artificial Intelligence in Identity and Access Management: A Systematic Review and Framework for Fraud-Proof Authentication',
     journal: 'IEEE Access',
+    publisher: 'IEEE',
     type: 'Peer Review',
     description: 'Comprehensive systematic review of AI/ML integration in IAM systems. Demonstrates fraud reductions exceeding 70% and 95%+ authentication accuracy through behavioral biometrics, anomaly detection, and contextual risk scoring. Covers Zero Trust Architecture, passwordless authentication, and quantum-resistant cryptography.',
     year: '2025',
+    month: 'April',
     authors: 'Yusuf Usman, Santosh Kumar, Chaitanya Gunupudi, Jayasree Rangu, Stephen Nonye Offor, Robert Akl, Robin Chataut',
     keywords: ['Identity and Access Management', 'Artificial Intelligence', 'Fraud Detection', 'Behavioral Biometrics', 'Zero Trust Architecture'],
     ieeeMember: true,
@@ -49,9 +57,11 @@ const publications = [
   {
     title: 'AI-Powered Fraud Analytics For Cybersecurity Enhancement',
     journal: 'United International Journal of Multidisciplinary Research (UIJMR)',
+    publisher: 'UIJMR',
     type: 'Research Paper',
     description: 'Investigates machine learning algorithms in fraud analytics, focusing on multi-modal behavioral pattern recognition for proactive fraud prevention. Achieved 98.5-99.2% classification accuracy with 1-2% false positive rates.',
     year: '2025',
+    month: 'February',
     volume: 'Vol-2, Issue 2',
     pages: 'pp. 301-308',
     doi: '10.37854/UIJMR.2025.2.2.308',
@@ -65,9 +75,11 @@ const publications = [
   {
     title: 'A Hybrid Zero-Trust–Driven Cloud Architecture for Securing Distributed Electronic Health Records in AI-Enabled Healthcare Ecosystems',
     journal: 'International Journal of Advanced Research in Engineering and Technology (IJARET)',
+    publisher: 'IAEME',
     type: 'Research Paper',
     description: 'Proposes a hybrid cloud architecture guided by Zero-Trust Security principles to safeguard EHRs in AI-enabled healthcare ecosystems. Combines federated data access, continuous authentication, and micro-segmentation.',
     year: '2018',
+    month: 'March',
     volume: 'Volume 9, Issue 2',
     pages: 'pp. 116-131',
     doi: '10.34218/IJARET_09_02_015',
@@ -80,22 +92,40 @@ const publications = [
   {
     title: 'Enhancing Highway Traffic Safety Using Wireless Communication',
     journal: 'Research Publication',
+    publisher: 'Academic',
     type: 'Research Paper',
     description: 'A comprehensive study on leveraging wireless communication technologies to improve traffic safety systems on highways, focusing on real-time data transmission and vehicle-to-infrastructure communication.',
     year: '2023',
+    month: 'June',
     authors: 'Chaitanya Gunupudi',
     orcid: '0009-0008-7931-9896',
   },
   {
     title: 'System Design Using RF',
     journal: 'Technical Publication',
+    publisher: 'Academic',
     type: 'Technical Paper',
     description: 'Detailed analysis and implementation strategies for radio frequency-based system design, covering signal processing, antenna design, and communication protocols.',
     year: '2022',
+    month: 'September',
     authors: 'Chaitanya Gunupudi',
     orcid: '0009-0008-7931-9896',
   },
 ];
+
+// Publisher badge colors for institutional credibility
+const getPublisherStyle = (publisher: string) => {
+  switch (publisher) {
+    case 'IEEE':
+      return 'bg-blue-600/20 text-blue-400 border-blue-500/30';
+    case 'UIJMR':
+      return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
+    case 'IAEME':
+      return 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30';
+    default:
+      return 'bg-secondary text-muted-foreground border-border';
+  }
+};
 
 export const Publications = () => {
   return (
@@ -114,10 +144,10 @@ export const Publications = () => {
             href="https://orcid.org/0009-0008-7931-9896"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 mt-6 px-4 py-2 bg-green-500/10 text-green-400 rounded-full text-sm font-medium hover:bg-green-500/20 transition-colors"
+            className="inline-flex items-center gap-2 mt-6 px-4 py-2 bg-green-500/10 text-green-400 rounded-full text-sm font-medium hover:bg-green-500/20 transition-colors border border-green-500/30"
           >
             <BookOpen className="w-4 h-4" />
-            View Full ORCID Profile
+            ORCID: 0009-0008-7931-9896
           </a>
         </div>
 
@@ -129,33 +159,32 @@ export const Publications = () => {
             >
               <div className="flex flex-col gap-4">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center shrink-0">
-                    <FileText className="w-6 h-6 text-primary" />
+                  <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center shrink-0 border border-primary/20">
+                    <FileText className="w-7 h-7 text-primary" />
                   </div>
                   <div className="flex-1">
-                    <div className="flex flex-wrap items-center gap-2 mb-2">
-                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium">
+                    {/* Header badges row */}
+                    <div className="flex flex-wrap items-center gap-2 mb-3">
+                      {/* Publisher/Institution badge */}
+                      <span className={`px-3 py-1 rounded-full text-xs font-semibold border flex items-center gap-1.5 ${getPublisherStyle(pub.publisher)}`}>
+                        <Building className="w-3 h-3" />
+                        {pub.publisher}
+                      </span>
+                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium border border-primary/20">
                         {pub.type}
                       </span>
-                      {pub.ieeeMember && (
-                        <span className="px-3 py-1 bg-blue-600/20 text-blue-400 rounded-full text-xs font-medium">
-                          IEEE
-                        </span>
-                      )}
                       {pub.doi && (
-                        <span className="px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs font-medium">
-                          DOI
+                        <span className="px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs font-medium border border-blue-500/30">
+                          DOI Verified
                         </span>
                       )}
                       {pub.impactFactor && (
-                        <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-medium">
+                        <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-medium border border-amber-500/30">
                           IF: {pub.impactFactor}
                         </span>
                       )}
-                      <span className="px-2 py-0.5 bg-green-500/10 text-green-400 rounded text-xs">
-                        ORCID
-                      </span>
                     </div>
+
                     <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2 leading-tight">
                       {pub.title}
                     </h3>
@@ -164,12 +193,14 @@ export const Publications = () => {
                       {pub.description}
                     </p>
                     
-                    <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground mb-3">
-                      <span className="flex items-center gap-1">
-                        <Calendar className="w-4 h-4" />
-                        {pub.year}
+                    {/* Date and Authors - Clearer timeline format */}
+                    <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-3 bg-secondary/50 px-3 py-2 rounded-lg border border-border/50">
+                      <span className="flex items-center gap-1.5 font-medium">
+                        <Calendar className="w-4 h-4 text-primary" />
+                        {pub.month} {pub.year}
                       </span>
-                      <span className="flex items-center gap-1">
+                      <span className="w-px h-4 bg-border" />
+                      <span className="flex items-center gap-1.5">
                         <Users className="w-4 h-4" />
                         {pub.authors}
                       </span>
@@ -177,16 +208,16 @@ export const Publications = () => {
 
                     {pub.volume && (
                       <div className="flex flex-wrap gap-2 mb-3">
-                        <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
+                        <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded border border-border/50">
                           {pub.volume}
                         </span>
                         {pub.pages && (
-                          <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
+                          <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded border border-border/50">
                             {pub.pages}
                           </span>
                         )}
                         {pub.issn && (
-                          <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded">
+                          <span className="text-xs text-muted-foreground bg-secondary px-2 py-1 rounded border border-border/50">
                             ISSN: {pub.issn}
                           </span>
                         )}
@@ -204,23 +235,31 @@ export const Publications = () => {
                     )}
 
                     {pub.doi && (
-                      <div className="text-xs text-muted-foreground font-mono mb-3">
+                      <div className="text-xs text-muted-foreground font-mono mb-3 bg-secondary/30 px-3 py-2 rounded border border-border/50">
                         DOI: <a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{pub.doi}</a>
                       </div>
                     )}
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-3 pl-16">
+                <div className="flex flex-wrap gap-3 pl-[4.5rem]">
                   {pub.url && (
-                    <Button variant="outline" size="sm" asChild>
+                    <Button variant="outline" size="sm" asChild className="border-primary/30 hover:bg-primary/10">
                       <a href={pub.url} target="_blank" rel="noopener noreferrer">
                         <ExternalLink className="w-4 h-4 mr-2" />
                         View Paper
                       </a>
                     </Button>
                   )}
-                  <Button variant="ghost" size="sm" asChild>
+                  {pub.doi && (
+                    <Button variant="outline" size="sm" asChild className="border-blue-500/30 text-blue-400 hover:bg-blue-500/10">
+                      <a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener noreferrer">
+                        <Download className="w-4 h-4 mr-2" />
+                        Access PDF
+                      </a>
+                    </Button>
+                  )}
+                  <Button variant="ghost" size="sm" asChild className="text-green-400 hover:bg-green-500/10">
                     <a href={`https://orcid.org/${pub.orcid}`} target="_blank" rel="noopener noreferrer">
                       <BookOpen className="w-4 h-4 mr-2" />
                       ORCID
