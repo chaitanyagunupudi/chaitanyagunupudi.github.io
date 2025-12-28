@@ -79,18 +79,16 @@ export const About = () => {
           </h3>
           <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
             {[
-              'AWS Lambda',
-              'Microsoft Azure',
-              'Artificial Intelligence (AI)',
-              'Kubernetes',
-              'Docker',
-              'CI/CD Pipelines',
-              'Cybersecurity',
-              'Java & Spring Boot',
-              'Python',
-              'Terraform',
-              'Machine Learning',
-              'Cloud Architecture',
+              'AI-Driven Cloud Security',
+              'Scalable Research Infrastructure',
+              'Zero-Trust Architectures',
+              'Multi-Cloud Platform Engineering',
+              'ML/AI Pipeline Orchestration',
+              'Infrastructure as Code',
+              'DevSecOps & Automation',
+              'Real-Time Threat Monitoring',
+              'Hybrid Cloud Strategy',
+              'Cross-Institutional Data Integration',
             ].map((skill, index) => (
               <span
                 key={index}
