@@ -13,7 +13,7 @@ const experiences = [
       'Led cross-functional platform engineering initiatives collaborating with developers, data scientists, and operations teams',
       'Implement cybersecurity-aware infrastructure and real-time threat dashboards across connected systems, improving monitoring and protection for cross-institutional data and AI services',
       'Designed and managed AI-ready AWS cloud infrastructure, including ML services and serverless components (SageMaker-style ML stacks, containerized apps, and Lambda-style functions) to support scalable AI and analytics workloads',
-      'Developed CI/CD pipelines using Jenkins, Azure/GitLab DevOps, and Puppet',
+      'Built and maintained end-to-end CI/CD pipelines with Jenkins, Azure DevOps/GitLab CI, and Puppet to automate build, test, and deployment workflows across environments',
       'Contribute to UMD initiatives such as Terp AI and AIM seed-funded projects on multi-platform AI connectors for student success, supported by major federal, state, and philanthropic investments in AI and education research',
     ],
   },
