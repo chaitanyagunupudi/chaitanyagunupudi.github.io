@@ -67,7 +67,7 @@ export const Hero = () => {
               </p>
               
               {/* Tagline */}
-              <p className="text-sm md:text-base text-muted-foreground/80 max-w-lg animate-fade-in" style={{ animationDelay: '0.25s' }}>
+              <p className="text-xs md:text-sm text-muted-foreground/70 max-w-lg animate-fade-in" style={{ animationDelay: '0.25s' }}>
                 Contributions spanning AI-driven cybersecurity, Education Sector, healthcare cloud systems, and applied research with national and global relevance
               </p>
               
