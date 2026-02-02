@@ -1,4 +1,4 @@
-import { Users, Building, Calendar, ExternalLink } from 'lucide-react';
+import { Users, Building, Calendar, ExternalLink, Scale, BookOpen, Presentation, Trophy } from 'lucide-react';
 
 const memberships = [
   {
@@ -27,8 +27,29 @@ const memberships = [
   },
 ];
 
+const judgingActivities = [
+  {
+    type: 'Journal Reviewer',
+    organization: 'IEEE Access',
+    description: 'Peer reviewer for IEEE Access, evaluating manuscripts on AI, cybersecurity, and emerging technologies.',
+    icon: BookOpen,
+  },
+  {
+    type: 'Conference Reviewer',
+    organization: 'IEEE GCWCN',
+    description: 'Technical program committee member reviewing submissions for IEEE Global Conference on Wireless Computing and Networking.',
+    icon: Presentation,
+  },
+  {
+    type: 'Hackathon Judge',
+    organization: 'Tech Competitions',
+    description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',
+    icon: Trophy,
+  },
+];
+
 const getOrgStyle = (org: string) => {
-  if (org === 'IEEE') {
+  if (org === 'IEEE' || org.includes('IEEE')) {
     return 'bg-blue-600/20 text-blue-400 border-blue-500/30';
   }
   if (org.includes('ACM')) {
@@ -43,61 +64,106 @@ export const Memberships = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
-            Professional <span className="gradient-text">Memberships</span>
+            Memberships & <span className="gradient-text">Judging</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Active memberships in leading technical and scientific organizations
+            Professional affiliations and peer review contributions
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          {memberships.map((membership, index) => (
-            <article
-              key={index}
-              className="p-6 bg-card rounded-xl border border-border card-hover group text-center"
-            >
-              <div className="flex flex-col items-center gap-4">
-                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
-                  <Users className="w-8 h-8 text-primary" />
-                </div>
+        {/* Memberships */}
+        <div className="mb-16">
+          <h3 className="text-xl font-semibold text-foreground mb-6 flex items-center gap-2">
+            <Users className="w-5 h-5 text-primary" />
+            Professional Memberships
+          </h3>
+          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {memberships.map((membership, index) => (
+              <article
+                key={index}
+                className="p-6 bg-card rounded-xl border border-border card-hover group text-center"
+              >
+                <div className="flex flex-col items-center gap-4">
+                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
+                    <Users className="w-7 h-7 text-primary" />
+                  </div>
 
-                <div className="flex flex-col items-center gap-2">
-                  <span className={`px-3 py-1 rounded-full text-xs font-semibold border flex items-center gap-1.5 ${getOrgStyle(membership.organization)}`}>
-                    <Building className="w-3 h-3" />
-                    {membership.organization}
-                  </span>
-                  <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium border border-primary/20">
-                    {membership.role}
-                  </span>
-                </div>
+                  <div className="flex flex-col items-center gap-2">
+                    <span className={`px-3 py-1 rounded-full text-xs font-semibold border flex items-center gap-1.5 ${getOrgStyle(membership.organization)}`}>
+                      <Building className="w-3 h-3" />
+                      {membership.organization}
+                    </span>
+                    <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium border border-primary/20">
+                      {membership.role}
+                    </span>
+                  </div>
 
-                <div>
-                  <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2">
-                    {membership.fullName}
-                  </h3>
-                  <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
-                    {membership.description}
-                  </p>
-                </div>
+                  <div>
+                    <h4 className="text-base font-semibold text-foreground group-hover:text-primary transition-colors duration-300 mb-2">
+                      {membership.fullName}
+                    </h4>
+                    <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
+                      {membership.description}
+                    </p>
+                  </div>
 
-                <div className="flex items-center gap-2 text-sm text-muted-foreground bg-secondary/50 px-3 py-2 rounded-lg border border-border/50">
-                  <Calendar className="w-4 h-4 text-primary" />
-                  <span className="font-medium">Member since {membership.memberSince}</span>
-                </div>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground bg-secondary/50 px-3 py-2 rounded-lg border border-border/50">
+                    <Calendar className="w-4 h-4 text-primary" />
+                    <span className="font-medium">Member since {membership.memberSince}</span>
+                  </div>
 
-                <a
-                  href={membership.website}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
+                  <a
+                    href={membership.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    Visit Organization
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {/* Judging Activities */}
+        <div>
+          <h3 className="text-xl font-semibold text-foreground mb-6 flex items-center gap-2">
+            <Scale className="w-5 h-5 text-primary" />
+            Peer Review & Judging
+          </h3>
+          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {judgingActivities.map((activity, index) => {
+              const IconComponent = activity.icon;
+              return (
+                <article
+                  key={index}
+                  className="p-6 bg-card rounded-xl border border-border card-hover group"
                 >
-                  <ExternalLink className="w-4 h-4" />
-                  Visit Organization
-                </a>
-              </div>
-            </article>
-          ))}
+                  <div className="flex flex-col items-center text-center gap-4">
+                    <div className="w-14 h-14 bg-amber-500/10 rounded-full flex items-center justify-center border border-amber-500/20">
+                      <IconComponent className="w-7 h-7 text-amber-400" />
+                    </div>
+
+                    <div className="flex flex-col items-center gap-2">
+                      <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-semibold border border-amber-500/30">
+                        {activity.type}
+                      </span>
+                      <span className={`px-3 py-1 rounded-full text-xs font-medium border ${getOrgStyle(activity.organization)}`}>
+                        {activity.organization}
+                      </span>
+                    </div>
+
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      {activity.description}
+                    </p>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>
