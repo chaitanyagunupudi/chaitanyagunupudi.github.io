@@ -33,6 +33,14 @@ const memberships = [
     memberSince: '2024',
     website: 'https://www.acm.org',
   },
+  {
+    organization: 'EDUCAUSE',
+    fullName: 'EDUCAUSE',
+    role: 'Member',
+    description: 'A nonprofit association helping higher education elevate the impact of IT through resources, community, and professional development.',
+    memberSince: '2025',
+    website: 'https://www.educause.edu',
+  },
 ];
 
 const judgingActivities = [
@@ -65,6 +73,9 @@ const getOrgStyle = (org: string) => {
   }
   if (org === 'IET') {
     return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
+  }
+  if (org === 'EDUCAUSE') {
+    return 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30';
   }
   return 'bg-secondary text-muted-foreground border-border';
 };
