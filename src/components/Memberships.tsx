@@ -18,6 +18,14 @@ const memberships = [
     website: 'https://www.acm.org',
   },
   {
+    organization: 'IET',
+    fullName: 'Institution of Engineering and Technology',
+    role: 'Member',
+    description: 'One of the world\'s largest engineering institutions, inspiring, informing and influencing the global engineering community.',
+    memberSince: '2024',
+    website: 'https://www.theiet.org',
+  },
+  {
     organization: 'Fremont ACM Chapter',
     fullName: 'ACM Professional Chapter - Fremont',
     role: 'Chapter Member',
@@ -54,6 +62,9 @@ const getOrgStyle = (org: string) => {
   }
   if (org.includes('ACM')) {
     return 'bg-amber-500/20 text-amber-400 border-amber-500/30';
+  }
+  if (org === 'IET') {
+    return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
   }
   return 'bg-secondary text-muted-foreground border-border';
 };
