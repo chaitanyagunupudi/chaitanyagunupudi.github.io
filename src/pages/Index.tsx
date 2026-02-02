@@ -7,6 +7,7 @@ import { Books } from '@/components/Books';
 import { Patents } from '@/components/Patents';
 import { OpenSource } from '@/components/OpenSource';
 import { Certifications } from '@/components/Certifications';
+import { Memberships } from '@/components/Memberships';
 import { News } from '@/components/News';
 import { Contact } from '@/components/Contact';
 import { Footer } from '@/components/Footer';
@@ -24,6 +25,7 @@ const Index = () => {
         <Patents />
         <OpenSource />
         <Certifications />
+        <Memberships />
         <News />
         <Contact />
       </main>
