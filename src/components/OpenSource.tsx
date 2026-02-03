@@ -19,11 +19,12 @@ const projects = [
     icon: Github,
     tags: ['Food Management', 'Inventory', 'Open Source'],
     url: 'https://github.com/palStack-io/pantrypal-core',
+    liveUrl: 'https://pantrypal.palstack.io',
     details: {
       problem: 'Households often waste food due to poor pantry organization and lack of visibility into expiration dates.',
       contribution: 'Core backend infrastructure for an intelligent pantry management system with inventory tracking and expiration alerts.',
       outcome: 'Helps users reduce food waste through smart organization and timely notifications about expiring items.',
-      relevance: 'Addresses sustainability challenges by promoting mindful consumption and reducing household food waste.',
+      relevance: 'Powers pantrypal.palstack.io — a live application promoting mindful consumption and reducing household food waste.',
     },
   },
 ];
