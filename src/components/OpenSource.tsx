@@ -27,6 +27,19 @@ const projects = [
       relevance: 'Powers pantrypal.palstack.io — a live application promoting mindful consumption and reducing household food waste.',
     },
   },
+  {
+    name: 'AIforAll Infrastructure',
+    icon: Github,
+    tags: ['AI Education', 'Infrastructure', 'Open Source'],
+    url: 'https://github.com/chaitanyagunupudi/aiforall-infra',
+    liveUrl: 'https://aiforallglobal.org/courses/',
+    details: {
+      problem: 'AI education lacks accessible, scalable infrastructure to reach underserved communities globally.',
+      contribution: 'Infrastructure development for AIforAll Global, enabling scalable delivery of AI education courses.',
+      outcome: 'Supports the mission of democratizing AI education through robust, maintainable platform infrastructure.',
+      relevance: 'Powers aiforallglobal.org/courses — expanding AI literacy and empowering learners worldwide.',
+    },
+  },
 ];
 
 export const OpenSource = () => {
