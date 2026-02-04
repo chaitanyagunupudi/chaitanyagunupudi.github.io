@@ -57,6 +57,13 @@ const judgingActivities = [
     icon: Presentation,
   },
   {
+    type: 'Ambassador',
+    organization: 'IEEE YESIST12 2026',
+    description: 'Selected Ambassador promoting IEEE YESIST12 at regional and global levels, creating awareness among students and institutions, and encouraging project submissions.',
+    icon: Users,
+    website: 'https://ieeeyesist12.org/index.html',
+  },
+  {
     type: 'Hackathon Judge',
     organization: 'Tech Competitions',
     description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',
