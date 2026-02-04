@@ -57,6 +57,13 @@ const judgingActivities = [
     icon: Presentation,
   },
   {
+    type: 'Technical Program Committee',
+    organization: 'IEEE STEM',
+    description: 'Technical Program Committee member for IEEE International Conference on STEM Education.',
+    icon: Presentation,
+    website: 'https://ewh.ieee.org/conf/stem/',
+  },
+  {
     type: 'Ambassador',
     organization: 'IEEE YESIST12 2026',
     description: 'Selected Ambassador promoting IEEE YESIST12 at regional and global levels, creating awareness among students and institutions, and encouraging project submissions.',
