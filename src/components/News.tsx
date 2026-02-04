@@ -3,6 +3,15 @@ import { Newspaper, Calendar, ExternalLink, Mic, Award, Youtube, GraduationCap, 
 const newsArticles = [
   // USA
   {
+    title: 'AI-Driven Identity and Access Management: Systematic Review & Secure Authentication Framework',
+    source: 'ACM Fremont Chapter - Designing Future of Digital Systems Tech Talk',
+    country: 'USA',
+    date: 'Jan 2026',
+    description: 'Invited speaker presentation on AI-driven identity management, covering artificial intelligence, quantum computing, blockchain, and cloud-native systems for next-generation security architectures.',
+    link: 'https://fremont.acm.org/',
+    type: 'talk',
+  },
+  {
     title: 'Responsible AI Adoption in Academic Institutions',
     source: 'Terrapin STRONG - University of Maryland',
     country: 'USA',
