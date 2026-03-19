@@ -61,6 +61,19 @@ const volunteerExperiences = [
       'Engage with community leaders, program directors, and partner organizations to assess emerging needs, identify systemic challenges, and propose technology-enabled solutions that improve service delivery, efficiency, and outreach capacity',
     ],
   },
+  {
+    title: 'Security Risk & Compliance Analyst',
+    company: 'Cyber Trust Clinic',
+    location: 'United States',
+    period: '2025 - Present',
+    duration: 'Current',
+    link: 'https://cybertrustclinic.com/about',
+    responsibilities: [
+      'Contribute to cybersecurity assessments, risk and vulnerability management, and compliance initiatives for small and medium-sized businesses facing evolving cyber threats',
+      'Support incident response planning and security hardening efforts, helping organizations strengthen their digital defenses and operational resilience',
+      'Collaborate with a multidisciplinary team of cybersecurity professionals, engineers, and faculty advisors to deliver expert-guided security solutions and cyber-awareness training',
+    ],
+  },
 ];
 
 export const Experience = () => {
