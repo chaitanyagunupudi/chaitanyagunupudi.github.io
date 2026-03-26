@@ -71,10 +71,19 @@ const CalendarPage = () => {
   const [currentYear, setCurrentYear] = useState(today.getFullYear());
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
   const [filterCategory, setFilterCategory] = useState<EventCategory | 'all'>('all');
-  const [hiddenEvents, setHiddenEvents] = useState<Set<string>>(new Set());
+  const [hiddenEvents, setHiddenEvents] = useState<Set<string>>(() => {
+    try {
+      const stored = localStorage.getItem('calendar-hidden-events');
+      return stored ? new Set(JSON.parse(stored)) : new Set();
+    } catch { return new Set(); }
+  });
 
   const removeEvent = (eventKey: string) => {
-    setHiddenEvents(prev => new Set(prev).add(eventKey));
+    setHiddenEvents(prev => {
+      const next = new Set(prev).add(eventKey);
+      localStorage.setItem('calendar-hidden-events', JSON.stringify([...next]));
+      return next;
+    });
   };
 
   const getEventKey = (ev: CalendarEvent, idx: number) => `${ev.date}-${ev.title}-${idx}`;
