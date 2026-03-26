@@ -190,15 +190,8 @@ const CalendarPage = () => {
                 return (
                   <div
                     key={idx}
-                    className={`relative group flex items-center gap-2.5 px-4 py-2.5 rounded-xl border ${cfg.bgClass} hover:shadow-md transition-all duration-200 text-left ${isPast ? 'opacity-60' : ''}`}
+                    className={`relative flex items-center gap-2.5 px-4 py-2.5 pr-3 rounded-xl border ${cfg.bgClass} hover:shadow-md transition-all duration-200 text-left ${isPast ? 'opacity-60' : ''}`}
                   >
-                    <button
-                      onClick={(e) => { e.stopPropagation(); removeEvent(eventKey); }}
-                      className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-destructive text-destructive-foreground flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-200 shadow-sm hover:scale-110"
-                      title="Remove event"
-                    >
-                      <X className="w-3 h-3" />
-                    </button>
                     <button
                       onClick={() => setSelectedDate(ev.date)}
                       className="flex items-center gap-2.5 text-left"
@@ -212,6 +205,13 @@ const CalendarPage = () => {
                           {MONTHS[currentMonth]} {dayNum}{ev.time ? ` · ${ev.time}` : ''}{isPast ? ' · Past' : ''}
                         </p>
                       </div>
+                    </button>
+                    <button
+                      onClick={(e) => { e.stopPropagation(); removeEvent(eventKey); }}
+                      className="ml-2 w-6 h-6 rounded-full bg-destructive/15 text-destructive hover:bg-destructive hover:text-destructive-foreground flex items-center justify-center flex-shrink-0 transition-colors duration-200"
+                      title="Remove event"
+                    >
+                      <X className="w-3.5 h-3.5" />
                     </button>
                   </div>
                 );
