@@ -94,8 +94,10 @@ const CalendarPage = () => {
     setSelectedDate(null);
   };
 
+  const visibleEvents = events.filter((e, i) => !hiddenEvents.has(getEventKey(e, i)));
+
   const getEventsForDate = (dateStr: string) =>
-    events.filter(e => e.date === dateStr && (filterCategory === 'all' || e.category === filterCategory));
+    visibleEvents.filter(e => e.date === dateStr && (filterCategory === 'all' || e.category === filterCategory));
 
   const selectedEvents = selectedDate ? getEventsForDate(selectedDate) : [];
 
