@@ -155,6 +155,40 @@ const CalendarPage = () => {
           ))}
         </div>
 
+        {/* Upcoming Events Quick View */}
+        {upcomingEvents.length > 0 && (
+          <div className="card-organic p-5 rounded-2xl mb-8">
+            <h3 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
+              <Clock className="w-4 h-4 text-primary" />
+              Upcoming in {MONTHS[currentMonth]}
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {upcomingEvents.map((ev, idx) => {
+                const cfg = categoryConfig[ev.category];
+                const Icon = cfg.icon;
+                const dayNum = parseInt(ev.date.split('-')[2]);
+                return (
+                  <button
+                    key={idx}
+                    onClick={() => setSelectedDate(ev.date)}
+                    className={`flex items-center gap-2.5 px-4 py-2.5 rounded-xl border ${cfg.bgClass} hover:shadow-md transition-all duration-200 text-left`}
+                  >
+                    <div className={`w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
+                      <Icon className="w-3.5 h-3.5" />
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold text-foreground leading-tight">{ev.title}</p>
+                      <p className="text-xs text-muted-foreground">
+                        {MONTHS[currentMonth]} {dayNum}{ev.time ? ` · ${ev.time}` : ''}
+                      </p>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
         <div className="grid lg:grid-cols-[1fr_360px] gap-8">
           {/* Calendar Grid */}
           <div className="card-organic p-6 rounded-2xl">
