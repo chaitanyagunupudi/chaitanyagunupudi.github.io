@@ -1,0 +1,267 @@
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ChevronLeft, ChevronRight, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+
+type EventCategory = 'review' | 'research' | 'paper' | 'talk' | 'availability';
+
+interface CalendarEvent {
+  date: string; // YYYY-MM-DD
+  title: string;
+  category: EventCategory;
+  description?: string;
+  time?: string;
+}
+
+const categoryConfig: Record<EventCategory, { label: string; color: string; icon: typeof BookOpen; bgClass: string }> = {
+  review: { label: 'Peer Review', color: 'bg-primary text-primary-foreground', icon: Search, bgClass: 'bg-primary/15 border-primary/30' },
+  research: { label: 'Research', color: 'bg-accent text-accent-foreground', icon: BookOpen, bgClass: 'bg-accent/15 border-accent/30' },
+  paper: { label: 'Paper', color: 'bg-[hsl(45_80%_45%)] text-foreground', icon: FileText, bgClass: 'bg-[hsl(45_80%_45%)]/15 border-[hsl(45_80%_45%)]/30' },
+  talk: { label: 'Talk/Event', color: 'bg-[hsl(280_50%_50%)] text-primary-foreground', icon: Users, bgClass: 'bg-[hsl(280_50%_50%)]/15 border-[hsl(280_50%_50%)]/30' },
+  availability: { label: 'Available', color: 'bg-muted text-muted-foreground', icon: Clock, bgClass: 'bg-muted/50 border-muted-foreground/20' },
+};
+
+// ============================================================
+// 📅 ADD YOUR EVENTS HERE
+// Format: { date: 'YYYY-MM-DD', title: '...', category: 'review' | 'research' | 'paper' | 'talk' | 'availability', description?: '...', time?: '10:00 AM' }
+// ============================================================
+const events: CalendarEvent[] = [
+  // Peer Reviews
+  { date: '2026-01-24', title: 'ACM Fremont Tech Talk — Digital Systems', category: 'talk', description: 'Invited speaker at ACM Fremont Chapter', time: '6:00 PM' },
+  { date: '2026-03-15', title: 'IEEE YESIST12 Ambassador Duties', category: 'review', description: 'Promote IEEE YESIST12 2026 at regional level' },
+  { date: '2026-04-01', title: 'IEEE STEM Conference — TPC Review', category: 'review', description: 'Technical Program Committee review for IEEE STEM' },
+  
+  // Research Work
+  { date: '2026-03-20', title: 'AI-Driven Threat Intelligence — Revisions', category: 'research', description: 'Final revisions for IEEE ICAUC paper' },
+  { date: '2026-04-10', title: 'Cambridge Scholars Book Chapter — Draft', category: 'research', description: 'Chapter on AI in cybersecurity for upcoming book' },
+  { date: '2026-04-15', title: 'IGI Global Book Chapter Review', category: 'research', description: 'Review cycle for IoT security chapter' },
+
+  // Papers
+  { date: '2026-02-01', title: 'IEEE ICAUC Paper — Published', category: 'paper', description: 'Adaptive AI-Driven Threat Intelligence Framework' },
+  { date: '2026-03-10', title: 'IEEE GCWCN Paper — Published', category: 'paper', description: 'AI-Driven Secure Bed Allocation Ecosystem' },
+
+  // Availability
+  { date: '2026-04-05', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
+  { date: '2026-04-12', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
+  { date: '2026-04-19', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
+];
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+function getDaysInMonth(year: number, month: number) {
+  return new Date(year, month + 1, 0).getDate();
+}
+
+function getFirstDayOfMonth(year: number, month: number) {
+  return new Date(year, month, 1).getDay();
+}
+
+function formatDate(year: number, month: number, day: number) {
+  return `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
+
+const CalendarPage = () => {
+  const today = new Date();
+  const [currentMonth, setCurrentMonth] = useState(today.getMonth());
+  const [currentYear, setCurrentYear] = useState(today.getFullYear());
+  const [selectedDate, setSelectedDate] = useState<string | null>(null);
+  const [filterCategory, setFilterCategory] = useState<EventCategory | 'all'>('all');
+
+  const daysInMonth = getDaysInMonth(currentYear, currentMonth);
+  const firstDay = getFirstDayOfMonth(currentYear, currentMonth);
+
+  const prevMonth = () => {
+    if (currentMonth === 0) { setCurrentMonth(11); setCurrentYear(y => y - 1); }
+    else setCurrentMonth(m => m - 1);
+    setSelectedDate(null);
+  };
+
+  const nextMonth = () => {
+    if (currentMonth === 11) { setCurrentMonth(0); setCurrentYear(y => y + 1); }
+    else setCurrentMonth(m => m + 1);
+    setSelectedDate(null);
+  };
+
+  const getEventsForDate = (dateStr: string) =>
+    events.filter(e => e.date === dateStr && (filterCategory === 'all' || e.category === filterCategory));
+
+  const selectedEvents = selectedDate ? getEventsForDate(selectedDate) : [];
+
+  const todayStr = formatDate(today.getFullYear(), today.getMonth(), today.getDate());
+
+  return (
+    <div className="min-h-screen bg-background">
+      {/* Header */}
+      <header className="bg-background/95 backdrop-blur-md border-b border-border shadow-warm sticky top-0 z-50">
+        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+          <Link to="/" className="flex items-center gap-3 group">
+            <div className="w-10 h-10 icon-organic rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+              <Leaf className="w-5 h-5 text-primary-foreground" />
+            </div>
+            <span className="font-display text-2xl font-bold">
+              <span className="gradient-text">CG</span>
+            </span>
+          </Link>
+          <Link to="/">
+            <Button variant="ghost" className="gap-2 text-muted-foreground hover:text-primary">
+              <ArrowLeft className="w-4 h-4" /> Back to Portfolio
+            </Button>
+          </Link>
+        </div>
+      </header>
+
+      <main className="container mx-auto px-6 py-12 max-w-6xl">
+        {/* Title */}
+        <div className="text-center mb-10">
+          <h1 className="font-display text-4xl md:text-5xl font-bold mb-3">
+            <span className="gradient-text">My Calendar</span>
+          </h1>
+          <p className="text-muted-foreground font-body text-lg max-w-2xl mx-auto">
+            Reviews, research milestones, papers, and availability — all in one place.
+          </p>
+        </div>
+
+        {/* Category Filters */}
+        <div className="flex flex-wrap gap-2 justify-center mb-8">
+          <Badge
+            className={`cursor-pointer transition-all ${filterCategory === 'all' ? 'bg-primary text-primary-foreground' : 'bg-secondary text-secondary-foreground hover:bg-primary/20'}`}
+            onClick={() => setFilterCategory('all')}
+          >
+            All
+          </Badge>
+          {Object.entries(categoryConfig).map(([key, cfg]) => (
+            <Badge
+              key={key}
+              className={`cursor-pointer transition-all ${filterCategory === key ? cfg.color : 'bg-secondary text-secondary-foreground hover:bg-primary/20'}`}
+              onClick={() => setFilterCategory(key as EventCategory)}
+            >
+              <cfg.icon className="w-3 h-3 mr-1" />
+              {cfg.label}
+            </Badge>
+          ))}
+        </div>
+
+        <div className="grid lg:grid-cols-[1fr_360px] gap-8">
+          {/* Calendar Grid */}
+          <div className="card-organic p-6 rounded-2xl">
+            {/* Month Navigation */}
+            <div className="flex items-center justify-between mb-6">
+              <Button variant="ghost" size="icon" onClick={prevMonth} className="hover:bg-primary/10">
+                <ChevronLeft className="w-5 h-5" />
+              </Button>
+              <h2 className="font-display text-2xl font-bold text-foreground">
+                {MONTHS[currentMonth]} {currentYear}
+              </h2>
+              <Button variant="ghost" size="icon" onClick={nextMonth} className="hover:bg-primary/10">
+                <ChevronRight className="w-5 h-5" />
+              </Button>
+            </div>
+
+            {/* Day Headers */}
+            <div className="grid grid-cols-7 mb-2">
+              {DAYS.map(d => (
+                <div key={d} className="text-center text-xs font-semibold text-muted-foreground uppercase tracking-wider py-2">
+                  {d}
+                </div>
+              ))}
+            </div>
+
+            {/* Date Cells */}
+            <div className="grid grid-cols-7 gap-1">
+              {Array.from({ length: firstDay }).map((_, i) => (
+                <div key={`empty-${i}`} className="aspect-square" />
+              ))}
+              {Array.from({ length: daysInMonth }).map((_, i) => {
+                const day = i + 1;
+                const dateStr = formatDate(currentYear, currentMonth, day);
+                const dayEvents = getEventsForDate(dateStr);
+                const isToday = dateStr === todayStr;
+                const isSelected = dateStr === selectedDate;
+
+                return (
+                  <button
+                    key={day}
+                    onClick={() => setSelectedDate(dateStr === selectedDate ? null : dateStr)}
+                    className={`aspect-square rounded-xl flex flex-col items-center justify-center relative transition-all duration-200 text-sm font-medium
+                      ${isSelected ? 'bg-primary text-primary-foreground shadow-lg scale-105' : ''}
+                      ${isToday && !isSelected ? 'ring-2 ring-primary/50 bg-primary/10 text-primary' : ''}
+                      ${!isSelected && !isToday ? 'hover:bg-secondary text-foreground' : ''}
+                    `}
+                  >
+                    {day}
+                    {dayEvents.length > 0 && (
+                      <div className="flex gap-0.5 mt-0.5">
+                        {dayEvents.slice(0, 3).map((ev, idx) => (
+                          <span
+                            key={idx}
+                            className={`w-1.5 h-1.5 rounded-full ${isSelected ? 'bg-primary-foreground' : categoryConfig[ev.category].color.split(' ')[0]}`}
+                          />
+                        ))}
+                      </div>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Event Details Sidebar */}
+          <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-28">
+            <h3 className="font-display text-xl font-bold mb-4 text-foreground">
+              {selectedDate
+                ? new Date(selectedDate + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })
+                : 'Select a date'}
+            </h3>
+
+            {!selectedDate && (
+              <p className="text-muted-foreground text-sm">Click on a date to see scheduled activities.</p>
+            )}
+
+            {selectedDate && selectedEvents.length === 0 && (
+              <p className="text-muted-foreground text-sm">No events scheduled for this day.</p>
+            )}
+
+            <div className="space-y-3 mt-2">
+              {selectedEvents.map((ev, idx) => {
+                const cfg = categoryConfig[ev.category];
+                const Icon = cfg.icon;
+                return (
+                  <div key={idx} className={`p-4 rounded-xl border ${cfg.bgClass} transition-all duration-200`}>
+                    <div className="flex items-start gap-3">
+                      <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <p className="font-semibold text-sm text-foreground leading-tight">{ev.title}</p>
+                        {ev.time && <p className="text-xs text-muted-foreground mt-1">{ev.time}</p>}
+                        {ev.description && <p className="text-xs text-muted-foreground mt-1">{ev.description}</p>}
+                        <Badge className={`mt-2 text-[10px] ${cfg.color}`}>{cfg.label}</Badge>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Legend */}
+            <div className="mt-8 pt-4 border-t border-border">
+              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-3">Legend</p>
+              <div className="grid grid-cols-2 gap-2">
+                {Object.entries(categoryConfig).map(([, cfg]) => (
+                  <div key={cfg.label} className="flex items-center gap-2">
+                    <span className={`w-2.5 h-2.5 rounded-full ${cfg.color.split(' ')[0]}`} />
+                    <span className="text-xs text-muted-foreground">{cfg.label}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+};
+
+export default CalendarPage;
