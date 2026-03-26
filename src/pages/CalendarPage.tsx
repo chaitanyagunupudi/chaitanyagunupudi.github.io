@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronLeft, ChevronRight, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
