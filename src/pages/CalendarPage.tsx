@@ -94,13 +94,12 @@ const CalendarPage = () => {
 
   const todayStr = formatDate(today.getFullYear(), today.getMonth(), today.getDate());
 
-  // Upcoming events for the current viewed month (from today or start of month)
-  const upcomingEvents = events
+  // All events for the current viewed month
+  const monthEvents = events
     .filter(e => {
       const [y, m] = e.date.split('-').map(Number);
       return y === currentYear && m - 1 === currentMonth && (filterCategory === 'all' || e.category === filterCategory);
     })
-    .filter(e => e.date >= todayStr)
     .sort((a, b) => a.date.localeCompare(b.date));
 
   return (
