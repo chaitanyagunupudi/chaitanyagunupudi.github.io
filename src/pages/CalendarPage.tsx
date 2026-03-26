@@ -46,7 +46,6 @@ const events: CalendarEvent[] = [
 
   // Availability
   { date: '2026-04-05', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
-  { date: '2026-04-12', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
   { date: '2026-04-19', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
 ];
 
