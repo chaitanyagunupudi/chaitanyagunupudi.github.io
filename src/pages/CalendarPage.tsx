@@ -104,7 +104,7 @@ const CalendarPage = () => {
   const todayStr = formatDate(today.getFullYear(), today.getMonth(), today.getDate());
 
   // All events for the current viewed month
-  const monthEvents = events
+  const monthEvents = visibleEvents
     .filter(e => {
       const [y, m] = e.date.split('-').map(Number);
       return y === currentYear && m - 1 === currentMonth && (filterCategory === 'all' || e.category === filterCategory);
