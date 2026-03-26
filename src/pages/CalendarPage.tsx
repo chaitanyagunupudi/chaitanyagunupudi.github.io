@@ -71,6 +71,13 @@ const CalendarPage = () => {
   const [currentYear, setCurrentYear] = useState(today.getFullYear());
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
   const [filterCategory, setFilterCategory] = useState<EventCategory | 'all'>('all');
+  const [hiddenEvents, setHiddenEvents] = useState<Set<string>>(new Set());
+
+  const removeEvent = (eventKey: string) => {
+    setHiddenEvents(prev => new Set(prev).add(eventKey));
+  };
+
+  const getEventKey = (ev: CalendarEvent, idx: number) => `${ev.date}-${ev.title}-${idx}`;
 
   const daysInMonth = getDaysInMonth(currentYear, currentMonth);
   const firstDay = getFirstDayOfMonth(currentYear, currentMonth);
