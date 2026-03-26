@@ -35,7 +35,9 @@ const events: CalendarEvent[] = [
   { date: '2026-04-01', title: 'IEEE STEM Conference — TPC Review', category: 'review', description: 'Technical Program Committee review for IEEE STEM' },
   { date: '2026-04-07', title: 'EDUCAUSE Reviewer Orientation', category: 'review', description: 'Optional orientation session for 2026 EDUCAUSE Annual Conference proposal reviewers (Zoom)', time: '1:00 PM ET' },
   { date: '2026-04-10', title: 'EDUCAUSE Proposal Review — Start', category: 'review', description: 'Review period begins for 2026 EDUCAUSE Annual Conference proposals' },
+  { date: '2026-04-25', title: 'HackDavis Judging Orientation', category: 'talk', description: 'Online judging orientation meeting — acquaint with judging app and process (Zoom)', time: '11:00 AM PST' },
   { date: '2026-04-29', title: 'EDUCAUSE Proposal Review — Deadline', category: 'review', description: 'Review period closes for 2026 EDUCAUSE Annual Conference proposals' },
+  { date: '2026-05-10', title: 'HackDavis 2026 — Judge', category: 'talk', description: 'Judge at HackDavis 2026, University Credit Union Center at UC Davis', time: '10:00 AM' },
   
   // Research Work
   { date: '2026-03-20', title: 'AI-Driven Threat Intelligence — Revisions', category: 'research', description: 'Final revisions for IEEE ICAUC paper' },
