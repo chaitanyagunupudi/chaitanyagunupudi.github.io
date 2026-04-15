@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf } from 'lucide-react';
+import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf, Eye } from 'lucide-react';
 import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const Hero = () => {
@@ -48,8 +48,16 @@ export const Hero = () => {
           {/* Content */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
             <div className="space-y-8">
+              {/* Stats badges */}
+              <div className="flex items-center justify-center lg:justify-start gap-3 animate-fade-in">
+                <div className="inline-flex items-center gap-2 px-4 py-2 bg-card/80 backdrop-blur-sm rounded-full border border-border shadow-warm">
+                  <Eye className="w-3.5 h-3.5 text-primary" />
+                  <span className="text-sm font-medium text-foreground">500+ Profile Views</span>
+                </div>
+              </div>
+
               {/* Role tag */}
-              <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-card/80 backdrop-blur-sm rounded-full border border-border shadow-warm animate-fade-in">
+              <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-card/80 backdrop-blur-sm rounded-full border border-border shadow-warm animate-fade-in" style={{ animationDelay: '0.05s' }}>
                 <span className="w-2 h-2 bg-accent rounded-full animate-pulse" />
                 <span className="text-sm font-medium text-foreground">Researcher • Cloud Engineer • AI Specialist</span>
               </div>
