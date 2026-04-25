@@ -32,6 +32,7 @@ const events: CalendarEvent[] = [
   { date: '2026-03-15', title: 'IEEE YESIST12 Ambassador Duties', category: 'review', description: 'Promote IEEE YESIST12 2026 at regional level' },
   { date: '2026-03-28', title: 'Social Impact BuildFest 2026 — Mentor', category: 'talk', description: 'Volunteering / Technical Mentorship for Social Impact BuildFest 2026', time: '1:30 PM - 6:00 PM' },
   { date: '2026-04-01', title: 'AI Collective Mid-Atlantic — 15 min with Ted', category: 'talk', description: 'The AI Collective Mid-Atlantic region conversation', time: '7:00 AM' },
+  { date: '2026-04-15', title: 'AI Collective Silver Spring — Chapter Co-Lead', category: 'talk', description: 'Leading the AI Collective Silver Spring, MD chapter as Co-Lead — organizing local meetups and gatherings for AI builders and researchers across the DMV region', time: 'Ongoing' },
   { date: '2026-04-01', title: 'IEEE STEM Conference — TPC Review', category: 'review', description: 'Technical Program Committee review for IEEE STEM' },
   { date: '2026-04-07', title: 'EDUCAUSE Reviewer Orientation', category: 'review', description: 'Optional orientation session for 2026 EDUCAUSE Annual Conference proposal reviewers (Zoom)', time: '1:00 PM ET' },
   { date: '2026-04-10', title: 'EDUCAUSE Proposal Review — Start', category: 'review', description: 'Review period begins for 2026 EDUCAUSE Annual Conference proposals' },
