@@ -94,7 +94,7 @@ export const Conference = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Research presentations at prestigious international conferences
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         <div className="relative max-w-4xl mx-auto">
@@ -139,7 +139,7 @@ export const Conference = () => {
                             {conf.type}
                           </span>
                           {conf.award && (
-                            <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-semibold flex items-center gap-1 border border-amber-500/30">
+                            <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold flex items-center gap-1 border border-primary/30">
                               <Award className="w-3 h-3" />
                               {conf.award}
                             </span>

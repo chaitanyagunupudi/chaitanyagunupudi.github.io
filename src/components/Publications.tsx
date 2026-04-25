@@ -127,7 +127,7 @@ export const Publications = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Peer-reviewed research articles in AI, cybersecurity, cloud architecture, and wireless communication
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
           
           <a 
             href="https://orcid.org/0009-0008-7931-9896"
@@ -168,7 +168,7 @@ export const Publications = () => {
                         </span>
                       )}
                       {pub.impactFactor && (
-                        <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-medium border border-amber-500/30">
+                        <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium border border-primary/30">
                           IF: {pub.impactFactor}
                         </span>
                       )}

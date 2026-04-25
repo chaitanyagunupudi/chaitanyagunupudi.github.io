@@ -20,7 +20,7 @@ export const Patents = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Innovative technologies and inventions protected by intellectual property rights
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         <div className="max-w-3xl mx-auto">
@@ -30,7 +30,7 @@ export const Patents = () => {
               className="p-8 bg-card rounded-2xl border border-border card-hover"
             >
               <div className="flex flex-col md:flex-row items-start gap-6">
-                <div className="w-20 h-20 bg-gradient-to-br from-primary to-amber-400 rounded-2xl flex items-center justify-center shrink-0">
+                <div className="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center shrink-0">
                   <patent.icon className="w-10 h-10 text-primary-foreground" />
                 </div>
                 <div className="flex-1">
