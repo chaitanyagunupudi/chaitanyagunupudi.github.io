@@ -16,8 +16,8 @@
     --popover: 35 35% 94%;
     --popover-foreground: 20 25% 15%;
 
-    /* Terracotta Primary */
-    --primary: 16 65% 50%;
+    /* Terracotta Primary - WCAG AA on light bg/card */
+    --primary: 16 65% 42%;
     --primary-foreground: 35 30% 98%;
 
     /* Warm Sand Secondary */
@@ -26,10 +26,10 @@
 
     /* Muted Sage */
     --muted: 85 15% 85%;
-    --muted-foreground: 20 15% 45%;
+    --muted-foreground: 20 15% 38%;
 
-    /* Olive Accent */
-    --accent: 85 35% 40%;
+    /* Olive Accent - WCAG AA on light bg/card */
+    --accent: 85 35% 33%;
     --accent-foreground: 35 30% 98%;
 
     --destructive: 0 65% 50%;
@@ -37,13 +37,13 @@
 
     --border: 35 20% 85%;
     --input: 35 20% 85%;
-    --ring: 16 65% 50%;
+    --ring: 16 65% 42%;
 
     --radius: 1rem;
 
     /* Custom tokens - Warm & Organic */
-    --gradient-primary: linear-gradient(135deg, hsl(16 65% 50%), hsl(25 70% 55%));
-    --gradient-accent: linear-gradient(135deg, hsl(85 35% 40%), hsl(95 30% 50%));
+    --gradient-primary: linear-gradient(135deg, hsl(16 65% 42%), hsl(25 70% 48%));
+    --gradient-accent: linear-gradient(135deg, hsl(85 35% 33%), hsl(95 30% 40%));
     --gradient-warm: linear-gradient(180deg, hsl(35 30% 96%), hsl(35 25% 92%));
     --gradient-hero: radial-gradient(ellipse at top, hsl(35 35% 94%), hsl(35 30% 96%));
     --gradient-card: linear-gradient(145deg, hsl(35 35% 94%), hsl(35 30% 90%));
@@ -51,7 +51,7 @@
     --shadow-warm: 0 4px 20px hsl(20 30% 30% / 0.08);
     --shadow-card: 0 8px 30px hsl(20 30% 30% / 0.1);
     --shadow-elevated: 0 20px 50px hsl(20 30% 30% / 0.15);
-    --shadow-glow: 0 0 40px hsl(16 65% 50% / 0.2);
+    --shadow-glow: 0 0 40px hsl(16 65% 42% / 0.2);
     
     --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 
@@ -61,12 +61,12 @@
 
     --sidebar-background: 35 30% 96%;
     --sidebar-foreground: 20 25% 15%;
-    --sidebar-primary: 16 65% 50%;
+    --sidebar-primary: 16 65% 42%;
     --sidebar-primary-foreground: 35 30% 98%;
-    --sidebar-accent: 85 35% 40%;
+    --sidebar-accent: 85 35% 33%;
     --sidebar-accent-foreground: 35 30% 98%;
     --sidebar-border: 35 20% 85%;
-    --sidebar-ring: 16 65% 50%;
+    --sidebar-ring: 16 65% 42%;
   }
 
   .dark {
