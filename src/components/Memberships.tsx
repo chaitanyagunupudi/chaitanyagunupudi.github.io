@@ -190,12 +190,12 @@ export const Memberships = () => {
                   className="p-6 bg-card rounded-xl border border-border card-hover group"
                 >
                   <div className="flex flex-col items-center text-center gap-4">
-                    <div className="w-14 h-14 bg-amber-500/10 rounded-full flex items-center justify-center border border-amber-500/20">
-                      <IconComponent className="w-7 h-7 text-amber-400" />
+                    <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
+                      <IconComponent className="w-7 h-7 text-primary" />
                     </div>
 
                     <div className="flex flex-col items-center gap-2">
-                      <span className="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs font-semibold border border-amber-500/30">
+                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold border border-primary/30">
                         {activity.type}
                       </span>
                       <span className={`px-3 py-1 rounded-full text-xs font-medium border ${getOrgStyle(activity.organization)}`}>
