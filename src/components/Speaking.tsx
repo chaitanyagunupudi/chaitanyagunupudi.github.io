@@ -26,7 +26,7 @@ export const Speaking = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Invited talks and community sessions on cloud security, DevSecOps, and AI systems engineering.
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         <div className="max-w-3xl mx-auto space-y-6">
@@ -54,7 +54,7 @@ export const Speaking = () => {
                       {talk.format}
                     </span>
                     {talk.upcoming && (
-                      <span className="px-3 py-1 bg-amber-500/10 text-amber-500 rounded-full text-xs font-semibold border border-amber-500/30">
+                      <span className="px-3 py-1 bg-accent text-accent-foreground rounded-full text-xs font-semibold border border-accent/40">
                         Upcoming
                       </span>
                     )}
