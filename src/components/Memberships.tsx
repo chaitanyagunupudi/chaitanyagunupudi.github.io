@@ -41,6 +41,14 @@ const memberships = [
     memberSince: '2025',
     website: 'https://www.educause.edu',
   },
+  {
+    organization: 'The AI Collective',
+    fullName: 'The AI Collective — Silver Spring, MD Chapter',
+    role: 'Chapter Co-Lead',
+    description: 'Co-leading the Silver Spring, MD chapter — organizing local meetups, talks, and collaborative gatherings for AI builders, researchers, and practitioners across the Maryland / DMV region.',
+    memberSince: '2026',
+    website: 'https://www.aicollective.com/chapters/silverspring-md',
+  },
 ];
 
 const judgingActivities = [
@@ -90,6 +98,9 @@ const getOrgStyle = (org: string) => {
   }
   if (org === 'EDUCAUSE') {
     return 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30';
+  }
+  if (org.includes('AI Collective')) {
+    return 'bg-rose-500/20 text-rose-400 border-rose-500/30';
   }
   return 'bg-secondary text-muted-foreground border-border';
 };
