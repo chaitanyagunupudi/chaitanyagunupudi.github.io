@@ -71,7 +71,7 @@ const getIssuerStyle = (issuerType: string) => {
     case 'iso':
       return 'bg-blue-500/15 text-blue-400 border-blue-500/30';
     case 'university':
-      return 'bg-amber-500/15 text-amber-400 border-amber-500/30';
+      return 'bg-primary/15 text-primary border-primary/30';
     default:
       return 'bg-secondary text-muted-foreground border-border';
   }
@@ -103,7 +103,7 @@ export const Certifications = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Professional certifications and credentials from leading technology providers
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         <div className="max-w-5xl mx-auto grid gap-6 md:grid-cols-2 lg:grid-cols-3">

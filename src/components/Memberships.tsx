@@ -91,7 +91,7 @@ const getOrgStyle = (org: string) => {
     return 'bg-blue-600/20 text-blue-400 border-blue-500/30';
   }
   if (org.includes('ACM')) {
-    return 'bg-amber-500/20 text-amber-400 border-amber-500/30';
+    return 'bg-primary/20 text-primary border-primary/30';
   }
   if (org === 'IET') {
     return 'bg-purple-500/20 text-purple-400 border-purple-500/30';

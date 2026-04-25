@@ -35,7 +35,7 @@ export const Books = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Book chapters in progress with leading academic publishers
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -61,7 +61,7 @@ export const Books = () => {
                   </div>
                 </div>
                 {/* Status Badge */}
-                <div className="absolute -top-2 -right-2 px-3 py-1 bg-amber-500/90 text-white rounded-full text-xs font-medium flex items-center gap-1 shadow-lg">
+                <div className="absolute -top-2 -right-2 px-3 py-1 bg-primary text-primary-foreground rounded-full text-xs font-medium flex items-center gap-1 shadow-lg">
                   <Clock className="w-3 h-3" />
                   {book.status}
                 </div>
@@ -78,7 +78,7 @@ export const Books = () => {
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   {book.description}
                 </p>
-                <div className="flex items-center gap-2 text-xs text-amber-500 font-medium">
+                <div className="flex items-center gap-2 text-xs text-primary font-medium">
                   <Clock className="w-3 h-3" />
                   {book.status}
                 </div>
