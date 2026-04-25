@@ -1,0 +1,98 @@
+import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
+
+const talks = [
+  {
+    title: 'Building Secure DevSecOps Architectures for AI and LLM Workloads',
+    event: 'GDG Hudson HVTech — Virtual Show & Tell',
+    organization: 'Google Developer Group (GDG) Hudson',
+    role: 'Invited Speaker',
+    date: 'April 23, 2026 · 6:00–7:30 PM',
+    format: 'Virtual',
+    description:
+      'Invited talk on practical patterns for securing AI/LLM pipelines: supply-chain integrity for models and prompts, runtime guardrails, secrets and identity for agentic systems, and CI/CD controls that scale across multi-tenant inference platforms.',
+    url: 'https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-secure-devsecops-architectures-for-ai-and-llm-workloads/cohost-gdg-hudson/',
+    upcoming: true,
+  },
+];
+
+export const Speaking = () => {
+  return (
+    <section id="speaking" className="py-24 bg-muted/30">
+      <div className="container mx-auto px-6">
+        <div className="text-center mb-14">
+          <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
+            Talks &amp; <span className="gradient-text">Speaking</span>
+          </h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            Invited talks and community sessions on cloud security, DevSecOps, and AI systems engineering.
+          </p>
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+        </div>
+
+        <div className="max-w-3xl mx-auto space-y-6">
+          {talks.map((talk, i) => (
+            <article
+              key={i}
+              className="p-6 md:p-8 bg-card rounded-xl border border-border card-hover"
+            >
+              <div className="flex items-start gap-4">
+                <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center shrink-0 border border-primary/20">
+                  <Mic className="w-7 h-7 text-primary" />
+                </div>
+
+                <div className="flex-1 min-w-0">
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    <span className="px-3 py-1 rounded-full text-xs font-semibold border bg-primary/10 text-primary border-primary/30 flex items-center gap-1.5">
+                      <Building className="w-3 h-3" />
+                      {talk.organization}
+                    </span>
+                    <span className="px-3 py-1 bg-secondary text-foreground rounded-full text-xs font-medium border border-border">
+                      {talk.role}
+                    </span>
+                    <span className="px-3 py-1 rounded-full text-xs font-medium border bg-secondary text-muted-foreground border-border flex items-center gap-1.5">
+                      <Video className="w-3 h-3" />
+                      {talk.format}
+                    </span>
+                    {talk.upcoming && (
+                      <span className="px-3 py-1 bg-amber-500/10 text-amber-500 rounded-full text-xs font-semibold border border-amber-500/30">
+                        Upcoming
+                      </span>
+                    )}
+                  </div>
+
+                  <h3 className="text-xl font-semibold text-foreground mb-1">
+                    {talk.title}
+                  </h3>
+                  <p className="text-primary font-semibold text-sm mb-3">
+                    {talk.event}
+                  </p>
+
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                    {talk.description}
+                  </p>
+
+                  <div className="flex flex-wrap items-center gap-3 text-sm bg-secondary/50 px-3 py-2 rounded-lg border border-border/50 mb-4">
+                    <span className="flex items-center gap-1.5 font-medium text-foreground">
+                      <Calendar className="w-4 h-4 text-primary" />
+                      {talk.date}
+                    </span>
+                  </div>
+
+                  <a
+                    href={talk.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
+                  >
+                    View event details
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
