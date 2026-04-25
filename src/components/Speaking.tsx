@@ -26,7 +26,7 @@ export const Speaking = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Invited talks and community sessions on cloud security, DevSecOps, and AI systems engineering.
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         <div className="max-w-3xl mx-auto space-y-6">
