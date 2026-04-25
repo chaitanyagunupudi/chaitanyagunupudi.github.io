@@ -40,6 +40,7 @@ const events: CalendarEvent[] = [
   { date: '2026-04-29', title: 'EDUCAUSE Proposal Review — Deadline', category: 'review', description: 'Review period closes for 2026 EDUCAUSE Annual Conference proposals' },
   { date: '2026-05-10', title: 'HackDavis 2026 — Judge', category: 'talk', description: 'Judge at HackDavis 2026, University Credit Union Center at UC Davis', time: '10:00 AM' },
   { date: '2026-04-13', title: 'Internet2 CommEX26 — Presenter', category: 'talk', description: 'Presenting "From Manual to Automated: Security and Identity Workflows in Higher Ed" at Internet2 Community Exchange 2026, Chicago', time: 'Apr 13–16' },
+  { date: '2026-04-23', title: 'GDG Hudson HVTech — Speaker', category: 'talk', description: 'Invited speaker at GDG Hudson HVTech Virtual Show & Tell — "Building Secure DevSecOps Architectures for AI and LLM Workloads" (Hudson Valley Tech Community Meetup)', time: '6:00 PM – 7:30 PM' },
   
   // Research Work
   { date: '2026-03-20', title: 'AI-Driven Threat Intelligence — Revisions', category: 'research', description: 'Final revisions for IEEE ICAUC paper' },
