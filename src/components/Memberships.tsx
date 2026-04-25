@@ -116,7 +116,7 @@ export const Memberships = () => {
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Professional affiliations and peer review contributions
           </p>
-          <div className="w-20 h-1 bg-gradient-to-r from-primary to-amber-400 mx-auto rounded-full mt-4" />
+          <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
         {/* Memberships */}
