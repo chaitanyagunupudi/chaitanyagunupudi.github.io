@@ -54,7 +54,7 @@ export const Speaking = () => {
                       {talk.format}
                     </span>
                     {talk.upcoming && (
-                      <span className="px-3 py-1 bg-amber-500/10 text-amber-500 rounded-full text-xs font-semibold border border-amber-500/30">
+                      <span className="px-3 py-1 bg-accent text-accent-foreground rounded-full text-xs font-semibold border border-accent/40">
                         Upcoming
                       </span>
                     )}
