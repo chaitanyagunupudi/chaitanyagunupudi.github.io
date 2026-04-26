@@ -51,24 +51,36 @@ const memberships = [
   },
 ];
 
-const judgingActivities = [
+type ActivityCategory = 'review' | 'hackathon';
+
+const judgingActivities: Array<{
+  type: string;
+  organization: string;
+  description: string;
+  icon: typeof BookOpen;
+  category: ActivityCategory;
+  website?: string;
+}> = [
   {
     type: 'Journal Reviewer',
     organization: 'IEEE Access',
     description: 'Peer reviewer for IEEE Access, evaluating manuscripts on AI, cybersecurity, and emerging technologies.',
     icon: BookOpen,
+    category: 'review',
   },
   {
     type: 'Conference Reviewer',
     organization: 'IEEE GCWCN',
     description: 'Technical program committee member reviewing submissions for IEEE Global Conference on Wireless Computing and Networking.',
     icon: Presentation,
+    category: 'review',
   },
   {
     type: 'Technical Program Committee Reviewer',
     organization: 'IEEE ISEC 2026',
     description: 'Program Committee Member & Technical Program Committee Reviewer for the 16th IEEE Integrated STEM Education Conference (ISEC 2026), Princeton University, McDonnell Hall, NJ, USA — March 14, 2026. Listed on the official ISEC 2026 committee roster.',
     icon: Presentation,
+    category: 'review',
     website: 'https://ewh.ieee.org/conf/stem/committee.html',
   },
   {
@@ -76,6 +88,7 @@ const judgingActivities = [
     organization: 'ICEB 2026',
     description: 'Organizer and Technical Program Committee Member for the International Conference on Edge Computing & Blockchain (ICEB 2026). Listed on the official organizing committee roster.',
     icon: Users,
+    category: 'review',
     website: 'https://icebumd-conf.com/committee',
   },
   {
@@ -83,6 +96,7 @@ const judgingActivities = [
     organization: 'IEEE YESIST12 2026',
     description: 'Selected Ambassador promoting IEEE YESIST12 at regional and global levels, creating awareness among students and institutions, and encouraging project submissions.',
     icon: Users,
+    category: 'review',
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
@@ -90,13 +104,23 @@ const judgingActivities = [
     organization: 'Bitcamp 2026',
     description: 'Mentor at Bitcamp 2026, the University of Maryland\'s flagship 36-hour hackathon hosted by Technica & Bitcamp at Reckord Armory, College Park (April 10–12, 2026). Guiding student teams on technical implementation, architecture, and project execution.',
     icon: Users,
+    category: 'hackathon',
     website: 'https://innovate.umd.edu/resources/bitcamp',
+  },
+  {
+    type: 'Expert Judge',
+    organization: 'Israeli-Indian Healthcare Hackathon 2025',
+    description: 'Served as Expert Judge for the international healthcare technology hackathon co-hosted by Thapar Institute, Tel Aviv University, and University of Haifa.',
+    icon: Trophy,
+    category: 'hackathon',
+    website: 'https://www.israeli-indian-hackathon.org/#judges',
   },
   {
     type: 'Hackathon Judge',
     organization: 'Tech Competitions',
     description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',
     icon: Trophy,
+    category: 'hackathon',
   },
 ];
 
