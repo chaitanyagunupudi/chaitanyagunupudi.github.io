@@ -101,6 +101,14 @@ const judgingActivities: Array<{
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
+    type: 'Awards Judge',
+    organization: 'IEEE Computer Society — Merwin Scholarship',
+    description: 'Judge on the Orange Team for the IEEE Computer Society Volunteer Recognition & Merit (VRM) Richard E. Merwin Student Scholarship review, evaluating student leadership, academic achievement, and IEEE-CS chapter contributions.',
+    icon: Trophy,
+    category: 'review',
+    website: 'https://ieee.secure-platform.com/a/page/society_awards/computersocietyawards',
+  },
+  {
     type: 'Proposal Reviewer',
     organization: 'EDUCAUSE Annual Conference 2026',
     description: 'Proposal reviewer for the 2026 EDUCAUSE Annual Conference, evaluating session submissions on higher education IT, digital transformation, and emerging technologies.',
