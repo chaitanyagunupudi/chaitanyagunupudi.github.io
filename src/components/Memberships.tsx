@@ -65,11 +65,11 @@ const judgingActivities = [
     icon: Presentation,
   },
   {
-    type: 'Technical Program Committee',
-    organization: 'IEEE STEM',
-    description: 'Technical Program Committee member for IEEE International Conference on STEM Education.',
+    type: 'Technical Program Committee Reviewer',
+    organization: 'IEEE ISEC 2026',
+    description: 'Program Committee Member & Technical Program Committee Reviewer for the 16th IEEE Integrated STEM Education Conference (ISEC 2026), Princeton University, McDonnell Hall, NJ, USA — March 14, 2026. Listed on the official ISEC 2026 committee roster.',
     icon: Presentation,
-    website: 'https://ewh.ieee.org/conf/stem/',
+    website: 'https://ewh.ieee.org/conf/stem/committee.html',
   },
   {
     type: 'Ambassador',
