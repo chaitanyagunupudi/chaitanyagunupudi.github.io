@@ -213,6 +213,18 @@ export const Memberships = () => {
                     <p className="text-sm text-muted-foreground leading-relaxed">
                       {activity.description}
                     </p>
+
+                    {activity.website && (
+                      <a
+                        href={activity.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                        View Official Page
+                      </a>
+                    )}
                   </div>
                 </article>
               );
