@@ -273,54 +273,59 @@ export const Memberships = () => {
           </div>
         </div>
 
-        {/* Judging Activities */}
-        <div>
+        {/* Peer Review */}
+        <div className="mb-16">
           <h3 className="text-xl font-semibold text-foreground mb-6 flex items-center gap-2">
             <Scale className="w-5 h-5 text-primary" />
             Peer Review & Judging
           </h3>
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {judgingActivities.map((activity, index) => {
-              const IconComponent = activity.icon;
-              return (
-                <article
-                  key={index}
-                  className="p-6 bg-card rounded-xl border border-border card-hover group"
-                >
-                  <div className="flex flex-col items-center text-center gap-4">
-                    <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
-                      <IconComponent className="w-7 h-7 text-primary" />
-                    </div>
-
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold border border-primary/30">
-                        {activity.type}
-                      </span>
-                      <span className={`px-3 py-1 rounded-full text-xs font-medium border ${getOrgStyle(activity.organization)}`}>
-                        {activity.organization}
-                      </span>
-                    </div>
-
-                    <p className="text-sm text-muted-foreground leading-relaxed">
-                      {activity.description}
-                    </p>
-
-                    {activity.website && (
-                      <a
-                        href={activity.website}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
-                      >
-                        <ExternalLink className="w-4 h-4" />
-                        View Official Page
-                      </a>
-                    )}
-                  </div>
-                </article>
-              );
-            })}
+            {reviewActivities.map((activity, index) => renderActivityCard(activity, index))}
           </div>
+        </div>
+
+        {/* Hackathons */}
+        <div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+            <h3 className="text-xl font-semibold text-foreground flex items-center gap-2">
+              <Code2 className="w-5 h-5 text-primary" />
+              Hackathons
+            </h3>
+            <div
+              role="tablist"
+              aria-label="Filter hackathon roles"
+              className="inline-flex items-center gap-1 p-1 bg-secondary/50 border border-border rounded-full self-start sm:self-auto"
+            >
+              {filterChips.map((chip) => {
+                const active = hackathonFilter === chip.id;
+                return (
+                  <button
+                    key={chip.id}
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => setHackathonFilter(chip.id)}
+                    className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
+                      active
+                        ? 'bg-primary text-primary-foreground'
+                        : 'text-muted-foreground hover:text-foreground'
+                    }`}
+                  >
+                    {chip.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {filteredHackathons.length === 0 ? (
+            <p className="text-center text-sm text-muted-foreground py-8">
+              No hackathon roles match this filter.
+            </p>
+          ) : (
+            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              {filteredHackathons.map((activity, index) => renderActivityCard(activity, index))}
+            </div>
+          )}
         </div>
       </div>
     </section>
