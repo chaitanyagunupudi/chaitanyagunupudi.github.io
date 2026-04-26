@@ -125,6 +125,14 @@ const judgingActivities: Array<{
     website: 'https://events.educause.edu/annual-conference',
   },
   {
+    type: 'Cybersecurity Volunteer',
+    organization: 'HackSpaceCon 2026',
+    description: 'Cybersecurity volunteer at HackSpaceCon 2026, the premier space cybersecurity conference at Kennedy Space Center Visitor Complex. Supporting CTF operations, workshop logistics, and on-site coordination for the space-focused offensive and defensive security community.',
+    icon: Users,
+    category: 'hackathon',
+    website: 'https://www.hackspacecon.com/',
+  },
+  {
     type: 'Hackathon Mentor',
     organization: 'Bitcamp 2026',
     description: 'Mentor at Bitcamp 2026, the University of Maryland\'s flagship 36-hour hackathon hosted by Technica & Bitcamp at Reckord Armory, College Park (April 10–12, 2026). Guiding student teams on technical implementation, architecture, and project execution.',
