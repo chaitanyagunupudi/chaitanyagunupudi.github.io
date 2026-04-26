@@ -79,6 +79,8 @@ const getIssuerStyle = (issuerType: string) => {
       return 'bg-blue-500/15 text-blue-400 border-blue-500/30';
     case 'university':
       return 'bg-primary/15 text-primary border-primary/30';
+    case 'workshop':
+      return 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30';
     default:
       return 'bg-secondary text-muted-foreground border-border';
   }
