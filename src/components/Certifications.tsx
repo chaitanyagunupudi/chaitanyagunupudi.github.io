@@ -2,6 +2,13 @@ import { Award, Calendar, ShieldCheck, Building2, ExternalLink } from 'lucide-re
 
 const certifications = [
   {
+    title: 'Information Security & Ethical Hacking Essentials with Generative AI: A Hands-On Approach',
+    issuer: 'ABV-IIITM Gwalior × Ditto Security Innovations Mumbai',
+    issuerType: 'workshop',
+    date: 'November 2025',
+    description: 'Five-day hybrid workshop on offensive security fundamentals, ethical hacking techniques, and integrating Generative AI into security workflows. Organized by the Department of Information Technology, ABV-IIITM Gwalior in collaboration with Ditto Security Innovations Mumbai (Nov 6–10, 2025).',
+  },
+  {
     title: 'Oracle Data Platform 2025 Certified Foundations Associate',
     issuer: 'Oracle',
     issuerType: 'oracle',
