@@ -2,6 +2,13 @@ import { Award, Calendar, ShieldCheck, Building2, ExternalLink } from 'lucide-re
 
 const certifications = [
   {
+    title: 'Familiarisation Workshop on Quantum Computing',
+    issuer: 'Foundation for QC Innovation (FQCI), Indian Institute of Science, Bengaluru',
+    issuerType: 'workshop',
+    date: 'February 2026',
+    description: 'Five-day online familiarisation workshop on quantum computing fundamentals, conducted by the Foundation for QC Innovation (FQCI) at the Indian Institute of Science, Bengaluru (Feb 9–13, 2026).',
+  },
+  {
     title: 'Information Security & Ethical Hacking Essentials with Generative AI: A Hands-On Approach',
     issuer: 'ABV-IIITM Gwalior × Ditto Security Innovations Mumbai',
     issuerType: 'workshop',
