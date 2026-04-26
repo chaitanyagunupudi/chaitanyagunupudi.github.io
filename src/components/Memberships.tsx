@@ -1,4 +1,5 @@
-import { Users, Building, Calendar, ExternalLink, Scale, BookOpen, Presentation, Trophy } from 'lucide-react';
+import { useState } from 'react';
+import { Users, Building, Calendar, ExternalLink, Scale, BookOpen, Presentation, Trophy, Code2 } from 'lucide-react';
 
 const memberships = [
   {
