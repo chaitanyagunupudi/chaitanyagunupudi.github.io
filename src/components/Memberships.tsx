@@ -86,6 +86,13 @@ const judgingActivities = [
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
+    type: 'Hackathon Mentor',
+    organization: 'Bitcamp 2026',
+    description: 'Mentor at Bitcamp 2026, the University of Maryland\'s flagship 36-hour hackathon hosted by Technica & Bitcamp at Reckord Armory, College Park (April 10–12, 2026). Guiding student teams on technical implementation, architecture, and project execution.',
+    icon: Users,
+    website: 'https://innovate.umd.edu/resources/bitcamp',
+  },
+  {
     type: 'Hackathon Judge',
     organization: 'Tech Competitions',
     description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',
