@@ -96,6 +96,8 @@ const getIssuerLabel = (issuerType: string) => {
       return 'ISO Standard';
     case 'university':
       return 'Academic';
+    case 'workshop':
+      return 'Workshop';
     default:
       return 'Certified';
   }
