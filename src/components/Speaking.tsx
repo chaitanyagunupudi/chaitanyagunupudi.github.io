@@ -2,6 +2,18 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
+    title: 'Identifying, Understanding, and Mitigating Cybersecurity and Privacy Risks',
+    event: 'EDUCAUSE Symposium',
+    organization: 'EDUCAUSE',
+    role: 'Invited Speaker',
+    date: 'June 22 & 24, 2026 · 12:00–3:30 PM ET',
+    format: 'Virtual',
+    description:
+      'Invited speaker for the EDUCAUSE Symposium on cybersecurity and privacy in higher education — covering risk identification frameworks, threat modeling for institutional systems, and practical mitigation strategies for protecting student data and research environments.',
+    url: 'https://events.educause.edu/',
+    upcoming: true,
+  },
+  {
     title: 'Building Secure DevSecOps Architectures for AI and LLM Workloads',
     event: 'GDG Hudson HVTech — Virtual Show & Tell',
     organization: 'Google Developer Group (GDG) Hudson',
