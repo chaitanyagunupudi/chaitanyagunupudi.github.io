@@ -101,6 +101,14 @@ const judgingActivities: Array<{
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
+    type: 'Industry Mentor',
+    organization: 'IEEE CS USF × FWCS Mentorship 2026',
+    description: 'Invited industry mentor for the 2026 Spring IEEE Computer Society USF × FWCS Mentorship Program, pairing IEEE industry experts with high-performing students in Computer Science, AI, and Cybersecurity to support academic growth, technical development, and industry readiness.',
+    icon: Users,
+    category: 'review',
+    website: 'https://ieeecsusf.com/mentorship/',
+  },
+  {
     type: 'Awards Judge',
     organization: 'IEEE Computer Society — Merwin Scholarship',
     description: 'Judge on the Orange Team for the IEEE Computer Society Volunteer Recognition & Merit (VRM) Richard E. Merwin Student Scholarship review, evaluating student leadership, academic achievement, and IEEE-CS chapter contributions.',
