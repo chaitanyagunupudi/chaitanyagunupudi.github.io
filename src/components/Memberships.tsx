@@ -101,6 +101,14 @@ const judgingActivities: Array<{
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
+    type: 'Proposal Reviewer',
+    organization: 'EDUCAUSE Annual Conference 2026',
+    description: 'Proposal reviewer for the 2026 EDUCAUSE Annual Conference, evaluating session submissions on higher education IT, digital transformation, and emerging technologies.',
+    icon: BookOpen,
+    category: 'review',
+    website: 'https://events.educause.edu/annual-conference',
+  },
+  {
     type: 'Hackathon Mentor',
     organization: 'Bitcamp 2026',
     description: 'Mentor at Bitcamp 2026, the University of Maryland\'s flagship 36-hour hackathon hosted by Technica & Bitcamp at Reckord Armory, College Park (April 10–12, 2026). Guiding student teams on technical implementation, architecture, and project execution.',
