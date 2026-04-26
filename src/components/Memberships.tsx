@@ -1,4 +1,5 @@
-import { Users, Building, Calendar, ExternalLink, Scale, BookOpen, Presentation, Trophy } from 'lucide-react';
+import { useState } from 'react';
+import { Users, Building, Calendar, ExternalLink, Scale, BookOpen, Presentation, Trophy, Code2 } from 'lucide-react';
 
 const memberships = [
   {
@@ -51,24 +52,36 @@ const memberships = [
   },
 ];
 
-const judgingActivities = [
+type ActivityCategory = 'review' | 'hackathon';
+
+const judgingActivities: Array<{
+  type: string;
+  organization: string;
+  description: string;
+  icon: typeof BookOpen;
+  category: ActivityCategory;
+  website?: string;
+}> = [
   {
     type: 'Journal Reviewer',
     organization: 'IEEE Access',
     description: 'Peer reviewer for IEEE Access, evaluating manuscripts on AI, cybersecurity, and emerging technologies.',
     icon: BookOpen,
+    category: 'review',
   },
   {
     type: 'Conference Reviewer',
     organization: 'IEEE GCWCN',
     description: 'Technical program committee member reviewing submissions for IEEE Global Conference on Wireless Computing and Networking.',
     icon: Presentation,
+    category: 'review',
   },
   {
     type: 'Technical Program Committee Reviewer',
     organization: 'IEEE ISEC 2026',
     description: 'Program Committee Member & Technical Program Committee Reviewer for the 16th IEEE Integrated STEM Education Conference (ISEC 2026), Princeton University, McDonnell Hall, NJ, USA — March 14, 2026. Listed on the official ISEC 2026 committee roster.',
     icon: Presentation,
+    category: 'review',
     website: 'https://ewh.ieee.org/conf/stem/committee.html',
   },
   {
@@ -76,6 +89,7 @@ const judgingActivities = [
     organization: 'ICEB 2026',
     description: 'Organizer and Technical Program Committee Member for the International Conference on Edge Computing & Blockchain (ICEB 2026). Listed on the official organizing committee roster.',
     icon: Users,
+    category: 'review',
     website: 'https://icebumd-conf.com/committee',
   },
   {
@@ -83,6 +97,7 @@ const judgingActivities = [
     organization: 'IEEE YESIST12 2026',
     description: 'Selected Ambassador promoting IEEE YESIST12 at regional and global levels, creating awareness among students and institutions, and encouraging project submissions.',
     icon: Users,
+    category: 'review',
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
@@ -90,13 +105,23 @@ const judgingActivities = [
     organization: 'Bitcamp 2026',
     description: 'Mentor at Bitcamp 2026, the University of Maryland\'s flagship 36-hour hackathon hosted by Technica & Bitcamp at Reckord Armory, College Park (April 10–12, 2026). Guiding student teams on technical implementation, architecture, and project execution.',
     icon: Users,
+    category: 'hackathon',
     website: 'https://innovate.umd.edu/resources/bitcamp',
+  },
+  {
+    type: 'Expert Judge',
+    organization: 'Israeli-Indian Healthcare Hackathon 2025',
+    description: 'Served as Expert Judge for the international healthcare technology hackathon co-hosted by Thapar Institute, Tel Aviv University, and University of Haifa.',
+    icon: Trophy,
+    category: 'hackathon',
+    website: 'https://www.israeli-indian-hackathon.org/#judges',
   },
   {
     type: 'Hackathon Judge',
     organization: 'Tech Competitions',
     description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',
     icon: Trophy,
+    category: 'hackathon',
   },
 ];
 
@@ -119,7 +144,66 @@ const getOrgStyle = (org: string) => {
   return 'bg-secondary text-muted-foreground border-border';
 };
 
+type ActivityFilter = 'all' | 'review' | 'hackathon';
+
+const renderActivityCard = (activity: typeof judgingActivities[number], index: number) => {
+  const IconComponent = activity.icon;
+  return (
+    <article
+      key={index}
+      className="p-6 bg-card rounded-xl border border-border card-hover group"
+    >
+      <div className="flex flex-col items-center text-center gap-4">
+        <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
+          <IconComponent className="w-7 h-7 text-primary" />
+        </div>
+
+        <div className="flex flex-col items-center gap-2">
+          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold border border-primary/30">
+            {activity.type}
+          </span>
+          <span className={`px-3 py-1 rounded-full text-xs font-medium border ${getOrgStyle(activity.organization)}`}>
+            {activity.organization}
+          </span>
+        </div>
+
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          {activity.description}
+        </p>
+
+        {activity.website && (
+          <a
+            href={activity.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
+          >
+            <ExternalLink className="w-4 h-4" />
+            View Official Page
+          </a>
+        )}
+      </div>
+    </article>
+  );
+};
+
 export const Memberships = () => {
+  const [hackathonFilter, setHackathonFilter] = useState<'all' | 'mentor' | 'judge'>('all');
+
+  const reviewActivities = judgingActivities.filter((a) => a.category === 'review');
+  const hackathonActivities = judgingActivities.filter((a) => a.category === 'hackathon');
+  const filteredHackathons = hackathonActivities.filter((a) => {
+    if (hackathonFilter === 'all') return true;
+    if (hackathonFilter === 'mentor') return /mentor/i.test(a.type);
+    return /judge/i.test(a.type);
+  });
+
+  const filterChips: Array<{ id: typeof hackathonFilter; label: string }> = [
+    { id: 'all', label: `All (${hackathonActivities.length})` },
+    { id: 'mentor', label: 'Mentoring' },
+    { id: 'judge', label: 'Judging' },
+  ];
+
   return (
     <section id="memberships" className="py-24">
       <div className="container mx-auto px-6">
@@ -189,54 +273,59 @@ export const Memberships = () => {
           </div>
         </div>
 
-        {/* Judging Activities */}
-        <div>
+        {/* Peer Review */}
+        <div className="mb-16">
           <h3 className="text-xl font-semibold text-foreground mb-6 flex items-center gap-2">
             <Scale className="w-5 h-5 text-primary" />
             Peer Review & Judging
           </h3>
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {judgingActivities.map((activity, index) => {
-              const IconComponent = activity.icon;
-              return (
-                <article
-                  key={index}
-                  className="p-6 bg-card rounded-xl border border-border card-hover group"
-                >
-                  <div className="flex flex-col items-center text-center gap-4">
-                    <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
-                      <IconComponent className="w-7 h-7 text-primary" />
-                    </div>
-
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold border border-primary/30">
-                        {activity.type}
-                      </span>
-                      <span className={`px-3 py-1 rounded-full text-xs font-medium border ${getOrgStyle(activity.organization)}`}>
-                        {activity.organization}
-                      </span>
-                    </div>
-
-                    <p className="text-sm text-muted-foreground leading-relaxed">
-                      {activity.description}
-                    </p>
-
-                    {activity.website && (
-                      <a
-                        href={activity.website}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
-                      >
-                        <ExternalLink className="w-4 h-4" />
-                        View Official Page
-                      </a>
-                    )}
-                  </div>
-                </article>
-              );
-            })}
+            {reviewActivities.map((activity, index) => renderActivityCard(activity, index))}
           </div>
+        </div>
+
+        {/* Hackathons */}
+        <div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+            <h3 className="text-xl font-semibold text-foreground flex items-center gap-2">
+              <Code2 className="w-5 h-5 text-primary" />
+              Hackathons
+            </h3>
+            <div
+              role="tablist"
+              aria-label="Filter hackathon roles"
+              className="inline-flex items-center gap-1 p-1 bg-secondary/50 border border-border rounded-full self-start sm:self-auto"
+            >
+              {filterChips.map((chip) => {
+                const active = hackathonFilter === chip.id;
+                return (
+                  <button
+                    key={chip.id}
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => setHackathonFilter(chip.id)}
+                    className={`px-3 py-1.5 text-xs font-medium rounded-full transition-colors ${
+                      active
+                        ? 'bg-primary text-primary-foreground'
+                        : 'text-muted-foreground hover:text-foreground'
+                    }`}
+                  >
+                    {chip.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {filteredHackathons.length === 0 ? (
+            <p className="text-center text-sm text-muted-foreground py-8">
+              No hackathon roles match this filter.
+            </p>
+          ) : (
+            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              {filteredHackathons.map((activity, index) => renderActivityCard(activity, index))}
+            </div>
+          )}
         </div>
       </div>
     </section>
