@@ -2,6 +2,18 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
+    title: 'AI-Powered Secure Cloud Platforms for Higher Education and Public Sector Modernization',
+    event: '2026 IEEE Region 1 & Region 2 Student Activities Conference (SAC)',
+    organization: 'IEEE Region 1 & Region 2',
+    role: 'Presenter',
+    date: 'March 20–21, 2026',
+    format: 'In-Person · Rowan University, NJ',
+    description:
+      'Presented research on AI-powered secure cloud platforms applied to higher education and public sector modernization at the 2026 IEEE Region 1 & Region 2 Student Activities Conference, hosted at Rowan University. Recognized with an award certificate from the SAC 2026 Planning Committee.',
+    url: 'https://r1.ieee.org/',
+    upcoming: false,
+  },
+  {
     title: 'Identifying, Understanding, and Mitigating Cybersecurity and Privacy Risks',
     event: 'EDUCAUSE Symposium',
     organization: 'EDUCAUSE',
