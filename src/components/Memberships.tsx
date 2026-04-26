@@ -125,6 +125,14 @@ const judgingActivities: Array<{
     website: 'https://www.israeli-indian-hackathon.org/#judges',
   },
   {
+    type: 'Hackathon Judge',
+    organization: 'HackDavis 2026',
+    description: 'Judge at HackDavis 2026, UC Davis\'s premier collegiate hackathon focused on social good. Evaluating student projects on innovation, technical execution, and real-world impact.',
+    icon: Trophy,
+    category: 'hackathon',
+    website: 'https://hackdavis.io/',
+  },
+  {
     type: 'VIP Judge',
     organization: 'Mouse Emoti-Con 2026',
     description: 'Invited VIP Judge for Mouse\'s flagship Emoti-Con youth innovation competition, evaluating final-round pitches from middle and high school students in the AI League program on social impact, technical skill, and innovation. Hosted at Amazon HQ, 12 W 39th St, New York, NY — May 20, 2026 (9:30 AM – 1:00 PM).',
