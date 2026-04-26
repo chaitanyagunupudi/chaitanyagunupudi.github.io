@@ -144,7 +144,66 @@ const getOrgStyle = (org: string) => {
   return 'bg-secondary text-muted-foreground border-border';
 };
 
+type ActivityFilter = 'all' | 'review' | 'hackathon';
+
+const renderActivityCard = (activity: typeof judgingActivities[number], index: number) => {
+  const IconComponent = activity.icon;
+  return (
+    <article
+      key={index}
+      className="p-6 bg-card rounded-xl border border-border card-hover group"
+    >
+      <div className="flex flex-col items-center text-center gap-4">
+        <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center border border-primary/20">
+          <IconComponent className="w-7 h-7 text-primary" />
+        </div>
+
+        <div className="flex flex-col items-center gap-2">
+          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold border border-primary/30">
+            {activity.type}
+          </span>
+          <span className={`px-3 py-1 rounded-full text-xs font-medium border ${getOrgStyle(activity.organization)}`}>
+            {activity.organization}
+          </span>
+        </div>
+
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          {activity.description}
+        </p>
+
+        {activity.website && (
+          <a
+            href={activity.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline mt-2"
+          >
+            <ExternalLink className="w-4 h-4" />
+            View Official Page
+          </a>
+        )}
+      </div>
+    </article>
+  );
+};
+
 export const Memberships = () => {
+  const [hackathonFilter, setHackathonFilter] = useState<'all' | 'mentor' | 'judge'>('all');
+
+  const reviewActivities = judgingActivities.filter((a) => a.category === 'review');
+  const hackathonActivities = judgingActivities.filter((a) => a.category === 'hackathon');
+  const filteredHackathons = hackathonActivities.filter((a) => {
+    if (hackathonFilter === 'all') return true;
+    if (hackathonFilter === 'mentor') return /mentor/i.test(a.type);
+    return /judge/i.test(a.type);
+  });
+
+  const filterChips: Array<{ id: typeof hackathonFilter; label: string }> = [
+    { id: 'all', label: `All (${hackathonActivities.length})` },
+    { id: 'mentor', label: 'Mentoring' },
+    { id: 'judge', label: 'Judging' },
+  ];
+
   return (
     <section id="memberships" className="py-24">
       <div className="container mx-auto px-6">
