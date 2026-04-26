@@ -72,6 +72,13 @@ const judgingActivities = [
     website: 'https://ewh.ieee.org/conf/stem/committee.html',
   },
   {
+    type: 'Organizer & Program Committee Member',
+    organization: 'ICEB 2026',
+    description: 'Organizer and Technical Program Committee Member for the International Conference on Edge Computing & Blockchain (ICEB 2026). Listed on the official organizing committee roster.',
+    icon: Users,
+    website: 'https://icebumd-conf.com/committee',
+  },
+  {
     type: 'Ambassador',
     organization: 'IEEE YESIST12 2026',
     description: 'Selected Ambassador promoting IEEE YESIST12 at regional and global levels, creating awareness among students and institutions, and encouraging project submissions.',
