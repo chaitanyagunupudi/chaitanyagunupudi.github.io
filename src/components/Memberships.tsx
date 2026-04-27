@@ -117,6 +117,14 @@ const judgingActivities: Array<{
     website: 'https://ieee.secure-platform.com/a/page/society_awards/computersocietyawards',
   },
   {
+    type: 'Conference Reviewer',
+    organization: 'IEEE ICASSP 2026',
+    description: 'Invited reviewer for the IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026), serving on Technical Committee 2: Machine Learning for Signal Processing [ML]. Evaluating submissions across deep learning models, trustworthy and federated machine learning, and applications of ML to signal processing.',
+    icon: Presentation,
+    category: 'review',
+    website: 'https://2026.ieeeicassp.org/',
+  },
+  {
     type: 'Proposal Reviewer',
     organization: 'EDUCAUSE Annual Conference 2026',
     description: 'Proposal reviewer for the 2026 EDUCAUSE Annual Conference, evaluating session submissions on higher education IT, digital transformation, and emerging technologies.',
