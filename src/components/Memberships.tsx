@@ -173,6 +173,14 @@ const judgingActivities: Array<{
     website: 'https://mouse.org/',
   },
   {
+    type: 'Invited Participant',
+    organization: '2nd SmallAI Hackathon 2026',
+    description: 'Invited to the 2nd SmallAI Hackathon 2026 — an international online hackathon organized by the Bluffdale ACM Chapter (Salt Lake County, Silicon Slopes, Utah, USA) on April 18–19, 2026 — focused on building solutions across AI, ML, and cybersecurity.',
+    icon: Code2,
+    category: 'hackathon',
+    website: 'https://smallai2026.thescrs.org/',
+  },
+  {
     type: 'Hackathon Judge',
     organization: 'Tech Competitions',
     description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',

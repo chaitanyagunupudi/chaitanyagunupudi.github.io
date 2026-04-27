@@ -2,6 +2,30 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
+    title: 'From Manual to Automated: Security and Identity Workflows in Higher Ed',
+    event: 'Internet2 Community Exchange 2026 (CommEX26)',
+    organization: 'Internet2',
+    role: 'Presenter',
+    date: 'April 13–16, 2026',
+    format: 'In-Person · Chicago, IL',
+    description:
+      'Presented UMD\'s AI-powered InCommon federation management platform (certai.dev.umd.edu) at the Internet2 Community Exchange 2026. Covered zero-trust mediation, automated certificate lifecycle across 8,707 certs / 153 domains / 39 departments, 64% ServiceNow ticket reduction, and the Sectigo→CertiNext migration roadmap for InCommon\'s 1,000+ member institutions.',
+    url: 'https://internet2.edu/community-exchange/',
+    upcoming: false,
+  },
+  {
+    title: 'AI-Driven Identity and Access Management: A Systematic Review and Secure Authentication Framework',
+    event: 'Designing the Future of Digital Systems — Tech Talk Series',
+    organization: 'Fremont ACM Chapter',
+    role: 'Invited Speaker',
+    date: 'January 24, 2026',
+    format: 'In-Person · Fremont, CA',
+    description:
+      'Invited speaker at the Fremont ACM Chapter\'s Tech Talk series, delivering a session on AI-driven Identity and Access Management — covering a systematic review of IAM literature and a proposed secure authentication framework spanning AI, quantum, blockchain, and cloud-native systems.',
+    url: 'https://fremont.acm.org/',
+    upcoming: false,
+  },
+  {
     title: 'AI-Powered Secure Cloud Platforms for Higher Education and Public Sector Modernization',
     event: '2026 IEEE Region 1 & Region 2 Student Activities Conference (SAC)',
     organization: 'IEEE Region 1 & Region 2',
