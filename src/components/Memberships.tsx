@@ -101,6 +101,14 @@ const judgingActivities: Array<{
     website: 'https://ieeeyesist12.org/index.html',
   },
   {
+    type: 'STEM Mentor',
+    organization: 'Harding Elementary — Gifted & Talented Program',
+    description: 'Volunteer mentor for the Gifted and Talented enrichment program at Warren G. Harding Elementary School (Kenilworth Public Schools, NJ), providing subject-matter guidance and project-based mentorship to 5th-grade students through the Engineering Tomorrow / TryEngineering Together platform — fostering critical thinking and advanced STEM skills beyond the standard curriculum.',
+    icon: Users,
+    category: 'review',
+    website: 'https://app.tryengineeringtogether.com/',
+  },
+  {
     type: 'Industry Mentor',
     organization: 'IEEE CS USF × FWCS Mentorship 2026',
     description: 'Invited industry mentor for the 2026 Spring IEEE Computer Society USF × FWCS Mentorship Program, pairing IEEE industry experts with high-performing students in Computer Science, AI, and Cybersecurity to support academic growth, technical development, and industry readiness.',
