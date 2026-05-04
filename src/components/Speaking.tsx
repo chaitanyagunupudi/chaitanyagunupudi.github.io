@@ -38,14 +38,14 @@ const talks = [
     upcoming: false,
   },
   {
-    title: 'Identifying, Understanding, and Mitigating Cybersecurity and Privacy Risks',
-    event: 'EDUCAUSE Symposium',
+    title: 'When AI Gets It Wrong: Confidence-Aware Design for Safer Campus Systems',
+    event: 'EDUCAUSE Symposium — Risk Management: Identifying, Understanding, and Mitigating Cybersecurity and Privacy Risks (Day 2)',
     organization: 'EDUCAUSE',
     role: 'Invited Speaker',
-    date: 'June 22 & 24, 2026 · 12:00–3:30 PM ET',
+    date: 'June 24, 2026 · 1:50–2:10 PM ET',
     format: 'Virtual',
     description:
-      'Invited speaker for the EDUCAUSE Symposium on cybersecurity and privacy in higher education — covering risk identification frameworks, threat modeling for institutional systems, and practical mitigation strategies for protecting student data and research environments.',
+      'Invited speaker at the EDUCAUSE Symposium on Risk Management in higher education. Session focuses on confidence-aware design patterns for AI systems deployed on campus — covering uncertainty quantification, human-in-the-loop guardrails, and failure-mode mitigation strategies to keep student-facing and administrative AI systems safe when models are wrong.',
     url: 'https://events.educause.edu/',
     upcoming: true,
   },
