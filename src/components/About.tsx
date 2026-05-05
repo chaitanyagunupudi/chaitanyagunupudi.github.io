@@ -1,10 +1,14 @@
-import { GraduationCap, Award, Briefcase, Cloud, Sparkles } from 'lucide-react';
+import { GraduationCap, Award, Briefcase, Cloud, Sparkles, BookText, Mic, FileCheck, Users } from 'lucide-react';
 
 const stats = [
   { icon: GraduationCap, value: '3', label: "Master's Degrees" },
   { icon: Award, value: '5+', label: 'Certifications' },
   { icon: Briefcase, value: '7+', label: 'Years Experience' },
   { icon: Cloud, value: '3', label: 'Cloud Platforms' },
+  { icon: BookText, value: '7+', label: 'Peer-Reviewed Publications' },
+  { icon: Mic, value: '5+', label: 'Invited Talks & Sessions' },
+  { icon: FileCheck, value: '4', label: 'Books & Patents' },
+  { icon: Users, value: '6', label: 'Professional Memberships' },
 ];
 
 const certifications = [
