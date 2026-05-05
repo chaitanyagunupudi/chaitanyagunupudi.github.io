@@ -57,20 +57,20 @@ export const About = () => {
           </div>
 
           {/* Stats Grid */}
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
             {stats.map((stat, index) => (
               <div
                 key={index}
-                className="card-organic p-4 text-center group"
+                className="card-organic p-2.5 text-center group"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="w-10 h-10 bg-gradient-to-br from-primary/20 to-accent/10 rounded-xl flex items-center justify-center mx-auto mb-2 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
-                  <stat.icon className="w-5 h-5 text-primary" />
+                <div className="w-7 h-7 bg-gradient-to-br from-primary/20 to-accent/10 rounded-lg flex items-center justify-center mx-auto mb-1.5 transition-transform duration-300 group-hover:scale-110">
+                  <stat.icon className="w-3.5 h-3.5 text-primary" />
                 </div>
-                <div className="text-2xl font-display font-bold gradient-text mb-1">
+                <div className="text-base font-display font-bold gradient-text leading-none mb-1">
                   {stat.value}
                 </div>
-                <div className="text-xs text-muted-foreground font-medium leading-tight">{stat.label}</div>
+                <div className="text-[10px] text-muted-foreground font-medium leading-tight">{stat.label}</div>
               </div>
             ))}
           </div>
