@@ -54,6 +54,27 @@ export const About = () => {
             <p className="text-muted-foreground leading-relaxed">
               Through a combination of advanced cloud engineering, applied AI research, peer-reviewed publications, and leadership in international research initiatives, I am well-positioned to advance these efforts at a national scale.
             </p>
+
+            <p className="text-muted-foreground leading-relaxed">
+              Founder of{' '}
+              <a
+                href="https://sparkintelligencelab.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary font-medium hover:underline"
+              >
+                SPARK Intelligence Laboratory
+              </a>
+              {' '}— Smart Processing and Research advancing AI, Edge Computing, and Blockchain Systems. View the{' '}
+              <a
+                href="https://sparkintelligencelab.org/people"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary font-medium hover:underline"
+              >
+                team
+              </a>.
+            </p>
           </div>
 
           {/* Stats Grid */}
