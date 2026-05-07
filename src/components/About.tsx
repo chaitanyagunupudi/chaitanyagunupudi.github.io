@@ -5,7 +5,7 @@ const stats = [
   { icon: Award, value: '5+', label: 'Certifications' },
   { icon: Briefcase, value: '7+', label: 'Years Experience' },
   { icon: Cloud, value: '3', label: 'Cloud Platforms' },
-  { icon: BookText, value: '8+', label: 'Peer-Reviewed Publications' },
+  { icon: BookText, value: '9+', label: 'Peer-Reviewed Publications' },
   { icon: Mic, value: '5+', label: 'Invited Talks & Sessions' },
   { icon: FileCheck, value: '4', label: 'Books & Patents' },
   { icon: Users, value: '6', label: 'Professional Memberships' },
