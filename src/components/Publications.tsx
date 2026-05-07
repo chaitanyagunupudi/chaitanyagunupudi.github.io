@@ -61,6 +61,7 @@ const publications = [
     authors: 'Kalyana Krishna Kondapalli, Kiruthikaa Natarajan Srinivasan, Srinivasan Venkatasubramanian, Goutham Rayapati, Rishiraj Kohli, Chaitanya Gunupudi',
     keywords: ['AI-driven Healthcare', 'Blockchain', 'Bed Allocation', 'Patient Verification', 'Cybersecurity'],
     ieeeMember: true,
+    url: 'https://ieeexplore.ieee.org/document/11448383',
     orcid: '0009-0008-7931-9896',
   },
   {
