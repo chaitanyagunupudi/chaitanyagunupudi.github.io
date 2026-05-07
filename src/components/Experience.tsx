@@ -62,7 +62,7 @@ const volunteerExperiences = [
     ],
   },
   {
-    title: 'Founder & Security Risk & Compliance Analyst',
+    title: 'Founder',
     company: 'SPARK Intelligence Laboratory',
     location: 'United States',
     period: '2025 - Present',
