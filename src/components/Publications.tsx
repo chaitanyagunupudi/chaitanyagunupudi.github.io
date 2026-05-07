@@ -25,6 +25,7 @@ const publications = [
     year: '2026',
     month: 'May',
     isbn: '979-8-3315-7457-4',
+    doi: '10.1109/ICMLAS67792.2026.11483841',
     authors: 'Tirumala Ashish Kumar Manne, Chaitanya Gunupudi, Kalyana Krishna Kondapalli, Bhasker Reddy Ande, Ranjith Singhu Ganapathy',
     keywords: ['Machine Learning', 'Clinical Decision Support', 'Explainable AI', 'Healthcare', 'Predictive Analytics'],
     ieeeMember: true,
