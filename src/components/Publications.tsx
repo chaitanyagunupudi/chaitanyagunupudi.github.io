@@ -14,6 +14,7 @@ const publications = [
     authors: 'Mohit Garg, Phani Rohitha Kaza, Akash Kilaru, Syed Sadique Basha, Chaitanya Gunupudi, Kalyana Krishna Kondapalli',
     keywords: ['Adaptive AI', 'Threat Intelligence', 'Cyber Defense', 'Machine Learning', 'Deep Learning'],
     ieeeMember: true,
+    url: 'https://ieeexplore.ieee.org/document/11441080',
     orcid: '0009-0008-7931-9896',
   },
   {
