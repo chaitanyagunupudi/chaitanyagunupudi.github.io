@@ -62,6 +62,19 @@ const volunteerExperiences = [
     ],
   },
   {
+    title: 'Founder & Security Risk & Compliance Analyst',
+    company: 'SPARK Intelligence Laboratory',
+    location: 'United States',
+    period: '2025 - Present',
+    duration: 'Current',
+    link: 'https://sparkintelligencelab.org/',
+    responsibilities: [
+      'Founded SPARK Intelligence Laboratory — Smart Processing and Research advancing AI, Edge Computing, and Blockchain Systems',
+      'Lead security risk assessments and compliance reviews across the lab\'s research initiatives, ensuring trustworthy AI and secure edge/blockchain experimentation',
+      'Coordinate a multidisciplinary team of researchers and engineers; see the team at https://sparkintelligencelab.org/people',
+    ],
+  },
+  {
     title: 'Security Risk & Compliance Analyst',
     company: 'Cyber Trust Clinic',
     location: 'United States',
