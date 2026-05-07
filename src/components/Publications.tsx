@@ -28,6 +28,7 @@ const publications = [
     authors: 'Tirumala Ashish Kumar Manne, Chaitanya Gunupudi, Kalyana Krishna Kondapalli, Bhasker Reddy Ande, Ranjith Singhu Ganapathy',
     keywords: ['Machine Learning', 'Clinical Decision Support', 'Explainable AI', 'Healthcare', 'Predictive Analytics'],
     ieeeMember: true,
+    url: 'https://ieeexplore.ieee.org/document/11483841',
     orcid: '0009-0008-7931-9896',
   },
   {
