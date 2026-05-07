@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf, Eye } from 'lucide-react';
+import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf, Eye, MessageCircle } from 'lucide-react';
 import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const Hero = () => {
@@ -124,12 +124,20 @@ export const Hero = () => {
 
               {/* CTA Buttons */}
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-                <Button variant="hero" size="lg" className="shadow-glow">
-                  <Download className="w-4 h-4 mr-2" />
-                  Download CV
+                <Button variant="hero" size="lg" className="shadow-glow" asChild>
+                  <a href="/cv.pdf" download="Chaitanya_Gunupudi_CV.pdf">
+                    <Download className="w-4 h-4 mr-2" />
+                    Download CV
+                  </a>
                 </Button>
                 <Button variant="outline" size="lg" asChild>
                   <a href="#publications">View Publications</a>
+                </Button>
+                <Button variant="accent" size="lg" asChild>
+                  <a href="https://topmate.io/chaitanya_gunupudi" target="_blank" rel="noopener noreferrer">
+                    <MessageCircle className="w-4 h-4 mr-2" />
+                    Book an Appointment
+                  </a>
                 </Button>
               </div>
             </div>
