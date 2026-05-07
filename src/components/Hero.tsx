@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf, Eye } from 'lucide-react';
+import { Mail, Linkedin, BookOpen, MapPin, Download, GraduationCap, Leaf, Eye, MessageCircle } from 'lucide-react';
 import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const Hero = () => {
