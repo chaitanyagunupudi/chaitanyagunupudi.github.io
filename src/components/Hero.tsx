@@ -131,6 +131,12 @@ export const Hero = () => {
                 <Button variant="outline" size="lg" asChild>
                   <a href="#publications">View Publications</a>
                 </Button>
+                <Button variant="accent" size="lg" asChild>
+                  <a href="https://topmate.io/chaitanya_gunupudi" target="_blank" rel="noopener noreferrer">
+                    <MessageCircle className="w-4 h-4 mr-2" />
+                    Book an Appointment
+                  </a>
+                </Button>
               </div>
             </div>
           </div>
