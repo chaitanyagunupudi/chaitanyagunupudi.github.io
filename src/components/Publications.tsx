@@ -3,6 +3,22 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'Real-Time Explainable Multimodal ML for Clinical Decision Intelligence: A Hybrid Supervised–Unsupervised CDSS Framework',
+    journal: 'International Journal of Drug Delivery Technology (IJDDT), Vol. 16, Issue 16s, 2026',
+    publisher: 'IJDDT',
+    type: 'Research Paper',
+    description: 'Presents a multimodal ML framework for real-time clinical decision support that integrates structured EHR data, lab results, and imaging-derived features. Combines supervised models (Random Forest, Gradient Boosting, SVM, Logistic Regression) with unsupervised techniques (k-means, PCA), and uses SHAP for global and patient-level explanations to support diagnosis, risk prediction, and personalized treatment planning.',
+    year: '2026',
+    month: 'January',
+    volume: 'Volume 16, Issue 16s',
+    pages: 'pp. 803-813',
+    doi: '10.25258/ijddt.16.16s.87',
+    authors: 'Kalyana Krishna Kondapalli, Chaitanya Gunupudi',
+    keywords: ['Machine Learning', 'Clinical Decision Support', 'Supervised Learning', 'Unsupervised Learning', 'SHAP', 'Explainable AI', 'Healthcare'],
+    url: 'https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue16s,Article87.pdf',
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'Adaptive AI-Driven Threat Intelligence Framework for Proactive Cyber Defense in Dynamic Network Environments',
     journal: 'International Conference on AI-Driven Smart Systems and Ubiquitous Computing (ICAUC-2026)',
     publisher: 'IEEE',
@@ -128,6 +144,8 @@ const getPublisherStyle = (publisher: string) => {
       return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
     case 'IAEME':
       return 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30';
+    case 'IJDDT':
+      return 'bg-amber-500/20 text-amber-400 border-amber-500/30';
     default:
       return 'bg-secondary text-muted-foreground border-border';
   }
