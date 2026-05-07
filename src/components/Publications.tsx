@@ -144,6 +144,8 @@ const getPublisherStyle = (publisher: string) => {
       return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
     case 'IAEME':
       return 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30';
+    case 'IJDDT':
+      return 'bg-amber-500/20 text-amber-400 border-amber-500/30';
     default:
       return 'bg-secondary text-muted-foreground border-border';
   }
