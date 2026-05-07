@@ -133,6 +133,14 @@ const judgingActivities: Array<{
     website: 'https://2026.ieeeicassp.org/',
   },
   {
+    type: 'Conference Reviewer',
+    organization: 'RSAA 2026',
+    description: 'Invited reviewer for the Research Software Asia Australia Conference 2026 (RSAA26), evaluating submissions through the Microsoft CMT platform across research software engineering, computational science, and open research infrastructure.',
+    icon: BookOpen,
+    category: 'review',
+    website: 'https://rseaa.org',
+  },
+  {
     type: 'Proposal Reviewer',
     organization: 'EDUCAUSE Annual Conference 2026',
     description: 'Proposal reviewer for the 2026 EDUCAUSE Annual Conference, evaluating session submissions on higher education IT, digital transformation, and emerging technologies.',
