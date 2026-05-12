@@ -9,13 +9,6 @@ const bookChapters = [
     coverColor: 'from-blue-600 to-indigo-600',
   },
   {
-    title: 'Chapter 1: Sintering Technologies in Materials Design and Processing',
-    publisher: 'IntechOpen Journal',
-    status: 'Under Review',
-    description: 'Comprehensive analysis of sintering technologies and their role in advanced materials engineering.',
-    coverColor: 'from-emerald-600 to-teal-600',
-  },
-  {
     title: 'Chapter 6: Managing AI Hallucinations in Enterprise Metaverse Platforms',
     publisher: 'IGI Global Scientific Publishing',
     status: 'Yet to be Published',
@@ -38,7 +31,7 @@ export const Books = () => {
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {bookChapters.map((book, index) => (
             <div
               key={index}

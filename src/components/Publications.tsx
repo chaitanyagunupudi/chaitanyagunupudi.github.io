@@ -96,6 +96,20 @@ const publications = [
     orcid: '0009-0008-7931-9896',
   },
   {
+    title: 'The Application of Artificial Intelligence (AI) in Sintering Technology',
+    journal: 'IntechOpen',
+    publisher: 'IntechOpen',
+    type: 'Book Chapter',
+    description: 'Investigates the integration of artificial intelligence methodologies into sintering technology processes for advanced materials engineering. Covers AI-driven optimization of sintering parameters, predictive modeling of material properties, and intelligent quality control systems in materials design and processing.',
+    year: '2025',
+    month: 'January',
+    doi: '10.5772/intechopen.1015341',
+    authors: 'Chaitanya Gunupudi',
+    keywords: ['Artificial Intelligence', 'Sintering Technology', 'Materials Engineering', 'Predictive Modeling', 'Smart Manufacturing'],
+    url: 'https://www.intechopen.com/online-first/1237939',
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'A Hybrid Zero-Trust–Driven Cloud Architecture for Securing Distributed Electronic Health Records in AI-Enabled Healthcare Ecosystems',
     journal: 'International Journal of Advanced Research in Engineering and Technology (IJARET)',
     publisher: 'IAEME',
@@ -141,6 +155,8 @@ const getPublisherStyle = (publisher: string) => {
   switch (publisher) {
     case 'IEEE':
       return 'bg-blue-600/20 text-blue-400 border-blue-500/30';
+    case 'IntechOpen':
+      return 'bg-orange-500/20 text-orange-400 border-orange-500/30';
     case 'UIJMR':
       return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
     case 'IAEME':
