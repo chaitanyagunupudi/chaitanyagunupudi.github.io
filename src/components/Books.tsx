@@ -9,13 +9,6 @@ const bookChapters = [
     coverColor: 'from-blue-600 to-indigo-600',
   },
   {
-    title: 'Chapter 1: Sintering Technologies in Materials Design and Processing',
-    publisher: 'IntechOpen Journal',
-    status: 'Under Review',
-    description: 'Comprehensive analysis of sintering technologies and their role in advanced materials engineering.',
-    coverColor: 'from-emerald-600 to-teal-600',
-  },
-  {
     title: 'Chapter 6: Managing AI Hallucinations in Enterprise Metaverse Platforms',
     publisher: 'IGI Global Scientific Publishing',
     status: 'Yet to be Published',
