@@ -155,6 +155,8 @@ const getPublisherStyle = (publisher: string) => {
   switch (publisher) {
     case 'IEEE':
       return 'bg-blue-600/20 text-blue-400 border-blue-500/30';
+    case 'IntechOpen':
+      return 'bg-orange-500/20 text-orange-400 border-orange-500/30';
     case 'UIJMR':
       return 'bg-purple-500/20 text-purple-400 border-purple-500/30';
     case 'IAEME':
