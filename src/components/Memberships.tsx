@@ -85,6 +85,14 @@ const judgingActivities: Array<{
     website: 'https://ewh.ieee.org/conf/stem/committee.html',
   },
   {
+    type: 'Technical Program Committee Member',
+    organization: 'IEEE Cluster 2026',
+    description: 'Applications, Algorithms, and Libraries Papers Committee Member for the IEEE International Conference on Cluster Computing 2026. Reviewing submissions on parallel and distributed computing, scalable algorithms, and HPC applications.',
+    icon: Presentation,
+    category: 'review',
+    website: 'https://clustercomp.org/2026/',
+  },
+  {
     type: 'Organizer & Program Committee Member',
     organization: 'ICEB 2026',
     description: 'Organizer and Technical Program Committee Member for the International Conference on Edge Computing & Blockchain (ICEB 2026). Listed on the official organizing committee roster.',
