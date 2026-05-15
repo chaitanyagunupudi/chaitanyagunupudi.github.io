@@ -61,6 +61,42 @@ const talks = [
     url: 'https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-secure-devsecops-architectures-for-ai-and-llm-workloads/cohost-gdg-hudson/',
     upcoming: true,
   },
+  {
+    title: 'AI That Supports Research, Not Just Administration',
+    event: 'Internet2 Technology Exchange 2026 (TechEX26)',
+    organization: 'Internet2',
+    role: 'Presenter',
+    date: 'December 2026',
+    format: 'In-Person',
+    description:
+      'Session on applying AI to directly support the research mission in higher education — beyond administrative automation — covering research data workflows, secure compute, identity for researchers, and AI tooling that augments scholarly productivity rather than just operational efficiency.',
+    url: 'https://internet2.edu/technology-exchange/',
+    upcoming: true,
+  },
+  {
+    title: 'Next Gen Environmental Regulatory Coordination Systems',
+    event: 'Smallest AI 2025',
+    organization: 'Society for Cyber-Physical & Robotic Systems (SCRS)',
+    role: 'Speaker',
+    date: '2025',
+    format: 'Virtual',
+    description:
+      'Talk on next-generation environmental regulatory coordination systems — leveraging AI, data interoperability, and cloud-native architectures to streamline cross-agency environmental compliance, monitoring, and reporting.',
+    url: 'https://smallestai.thescrs.org/smallest-ai-2025-program-schedule/',
+    upcoming: false,
+  },
+  {
+    title: 'Responsible Adoption of AI Within Academic Institutions',
+    event: 'TerrapinSTRONG Symposium — University of Maryland',
+    organization: 'University of Maryland',
+    role: 'Speaker',
+    date: '2026',
+    format: 'In-Person · College Park, MD',
+    description:
+      'Talk on the responsible adoption of artificial intelligence within academic institutions, with particular emphasis on the intersection of automation, institutional culture, and human connection — examining how universities can deploy AI in ways that strengthen rather than erode community, trust, and the human experience of higher education.',
+    url: 'https://terrapinstrong.umd.edu/overview/ts-symposium',
+    upcoming: false,
+  },
 ];
 
 export const Speaking = () => {
