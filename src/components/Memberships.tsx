@@ -254,6 +254,14 @@ const judgingActivities: Array<{
   },
   {
     type: 'Hackathon Judge',
+    organization: 'HackBI 2026',
+    description: 'Invited Judge for HackBI, a student-organized hackathon hosted by BASIS Independent Silicon Valley, evaluating high school student projects on technical execution, creativity, and impact.',
+    icon: Trophy,
+    category: 'hackathon',
+    website: 'https://hackbi.org/',
+  },
+  {
+    type: 'Hackathon Judge',
     organization: 'Tech Competitions',
     description: 'Judge for hackathons and coding competitions, evaluating innovation, technical implementation, and presentation.',
     icon: Trophy,
