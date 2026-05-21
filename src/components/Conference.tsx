@@ -2,6 +2,17 @@ import { Presentation, MapPin, Calendar, Award, Building, ExternalLink } from 'l
 
 const conferences = [
   {
+    title: 'IoMT-Centric Threat Detection: Modeling Connected Medical Devices as Cyber Attack Surfaces',
+    conference: 'ICCBI 2026',
+    fullName: '9th International Conference on Communication and Business Intelligence',
+    organization: 'ICCBI',
+    location: 'Hybrid',
+    date: 'June 18–20, 2026',
+    year: '2026',
+    type: 'Full Paper',
+    award: null,
+  },
+  {
     title: 'AI-Driven Secure Bed Allocation Ecosystem for Multi-Hospital Networks',
     conference: 'IEEE GCWCN 2025',
     fullName: 'IEEE 3rd Global Conference on Wireless Computing and Networking',
