@@ -101,6 +101,14 @@ const judgingActivities: Array<{
     website: 'https://icebumd-conf.com/committee',
   },
   {
+    type: 'Poster Chair',
+    organization: 'IEEE Baltimore Technical Colloquium 2026',
+    description: 'Poster Chair and Organizing Committee Member for the 2026 IEEE Baltimore Section Technical Colloquium, coordinating the poster track, reviewing submissions, and supporting on-site presentation logistics. Listed on the official colloquium committee page.',
+    icon: Users,
+    category: 'review',
+    website: 'https://site.ieee.org/baltimore/technical-colloquium-landing-page/colloquium-committee/',
+  },
+  {
     type: 'Ambassador',
     organization: 'IEEE YESIST12 2026',
     description: 'Selected Ambassador promoting IEEE YESIST12 at regional and global levels, creating awareness among students and institutions, and encouraging project submissions.',
