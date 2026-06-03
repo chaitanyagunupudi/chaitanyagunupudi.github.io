@@ -163,6 +163,7 @@ const judgingActivities: Array<{
     icon: Presentation,
     category: 'review',
     website: 'https://gaiss.info/',
+  },
   {
     type: 'Technical Committee Reviewer',
     organization: 'RSAfrica 2026',
