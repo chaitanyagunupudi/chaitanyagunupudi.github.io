@@ -157,6 +157,13 @@ const judgingActivities: Array<{
     website: 'https://rseaa.org',
   },
   {
+    type: 'TPC Reviewer',
+    organization: 'IEEE GAISS 2026',
+    description: 'Technical Program Committee Reviewer for the IEEE Conference on Generative AI for Secure Systems (GAISS 2026), evaluating double-blind submissions across adversarial robustness, secure generative models, DevSecOps, agentic AI security, and trustworthy AI for critical infrastructure.',
+    icon: Presentation,
+    category: 'review',
+    website: 'https://gaiss.info/',
+  {
     type: 'Technical Committee Reviewer',
     organization: 'RSAfrica 2026',
     description: 'Technical Committee Reviewer for the Research Software Africa Conference (RSAfrica 2026), evaluating submissions on research software engineering, computational science, and open research infrastructure across the African research community.',
