@@ -456,6 +456,9 @@ export const Memberships = () => {
             <h3 className="text-xl font-semibold text-foreground flex items-center gap-2">
               <Code2 className="w-5 h-5 text-primary" />
               Hackathons
+              <span className="ml-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-primary/10 text-primary border border-primary/30">
+                {hackathonActivities.length}
+              </span>
             </h3>
             <div
               role="tablist"
