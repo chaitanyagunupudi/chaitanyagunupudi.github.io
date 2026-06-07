@@ -133,9 +133,9 @@ const judgingActivities: Array<{
     website: 'https://ieeecsusf.com/mentorship/',
   },
   {
-    type: 'Awards Judge',
-    organization: 'IEEE Computer Society — Merwin Scholarship',
-    description: 'Judge on the Orange Team for the IEEE Computer Society Volunteer Recognition & Merit (VRM) Richard E. Merwin Student Scholarship review, evaluating student leadership, academic achievement, and IEEE-CS chapter contributions.',
+    type: 'Reviewer & Judge — 2026 Annual Awards Cycle',
+    organization: 'IEEE Computer Society — Awards & Recognitions Committee',
+    description: 'Invited by Andrew Seely (Vice President, Membership and Geographic Activities) to serve as a reviewer and judge for the IEEE Computer Society 2026 Annual Awards Cycle. Selected from a pool of over 150 members and assigned to the Richard E. Merwin Student Scholarship program (Orange Team) as an expert judge to review and score nominations from around the world, evaluating student leadership, academic achievement, and IEEE-CS chapter contributions.',
     icon: Trophy,
     category: 'review',
     website: 'https://ieee.secure-platform.com/a/page/society_awards/computersocietyawards',
