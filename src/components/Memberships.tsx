@@ -93,6 +93,14 @@ const judgingActivities: Array<{
     website: 'https://clustercomp.org/2026/',
   },
   {
+    type: 'Poster Committee Member',
+    organization: 'IEEE Cluster 2026',
+    description: 'Invited by Arnab K. Paul to serve on the Poster Review Committee for the IEEE International Conference on Cluster Computing 2026, reviewing poster submissions and helping curate the poster track for the conference program.',
+    icon: Users,
+    category: 'review',
+    website: 'https://clustercomp.org/2026/posters/',
+  },
+  {
     type: 'Organizer & Program Committee Member',
     organization: 'ICEB 2026',
     description: 'Organizer and Technical Program Committee Member for the International Conference on Edge Computing & Blockchain (ICEB 2026). Listed on the official organizing committee roster.',
