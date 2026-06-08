@@ -2,6 +2,17 @@ import { Presentation, MapPin, Calendar, Award, Building, ExternalLink } from 'l
 
 const conferences = [
   {
+    title: 'Medication-Aware Financial Exploitation Detection for Alzheimer\'s Patients Using Edge-Aware Interaction Risk Modeling',
+    conference: 'ICEB 2026',
+    fullName: 'International Conference on Edge Computing & Blockchain',
+    organization: 'ICEB',
+    location: 'University of Maryland, College Park, USA',
+    date: 'May 20, 2026',
+    year: '2026',
+    type: 'Accepted — Full Paper',
+    award: null,
+  },
+  {
     title: 'IoMT-Centric Threat Detection: Modeling Connected Medical Devices as Cyber Attack Surfaces',
     conference: 'ICCBI 2026',
     fullName: '9th International Conference on Communication and Business Intelligence',
