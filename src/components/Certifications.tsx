@@ -2,6 +2,15 @@ import { Award, Calendar, ShieldCheck, Building2, ExternalLink } from 'lucide-re
 
 const certifications = [
   {
+    title: 'Proposal Reviewer 2026',
+    issuer: 'EDUCAUSE',
+    issuerType: 'workshop',
+    date: 'June 2026',
+    description: 'Credly badge issued by EDUCAUSE for completing a minimum of ten conference session proposal reviews supporting EDUCAUSE professional learning programs in 2026.',
+    certificateId: '666bd5ff-7c31-4a38-812b-4fcc69591746',
+    verifyUrl: 'https://www.credly.com/badges/666bd5ff-7c31-4a38-812b-4fcc69591746/public_url',
+  },
+  {
     title: 'Familiarisation Workshop on Quantum Computing',
     issuer: 'Foundation for QC Innovation (FQCI), Indian Institute of Science, Bengaluru',
     issuerType: 'workshop',
