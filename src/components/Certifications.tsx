@@ -182,6 +182,16 @@ export const Certifications = () => {
                       ID: {cert.certificateId}
                     </p>
                   )}
+                  {'verifyUrl' in cert && cert.verifyUrl && (
+                    <a
+                      href={cert.verifyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs text-primary hover:underline font-medium"
+                    >
+                      Verify badge <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
                 </div>
               </div>
             </article>
