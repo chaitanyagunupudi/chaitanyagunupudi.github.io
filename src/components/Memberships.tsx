@@ -5,8 +5,8 @@ const memberships = [
   {
     organization: 'IEEE',
     fullName: 'Institute of Electrical and Electronics Engineers',
-    role: 'Member',
-    description: 'The world\'s largest technical professional organization dedicated to advancing technology for the benefit of humanity.',
+    role: 'Senior Member',
+    description: 'Elevated to IEEE Senior Member grade on 30 May 2026 by 2026 IEEE President & CEO Mary Ellen Randall — a distinction held by only ~10% of IEEE\'s nearly half a million members, recognizing extensive experience, professional maturity, and documented achievements of significance.',
     memberSince: '2023',
     website: 'https://www.ieee.org',
   },
