@@ -62,6 +62,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'From Overwhelmed to Optimized: AI & Digital Tools for Everyday Higher Ed Work',
+    event: 'USM Professional Development Week 2026 — Fall into Success: Learning, Leading, and Thriving Together',
+    organization: 'University System of Maryland (USM)',
+    role: 'Presenter',
+    date: 'September 15, 2026 · 11:00–11:30 AM ET',
+    format: 'Virtual · Zoom',
+    description:
+      'Selected session for the USM Professional Development Week 2026 Workplace Effectiveness and Innovation track. Covers practical AI and digital tools that reduce cognitive load and streamline daily workflows for higher education staff and faculty — from intelligent scheduling and automated documentation to AI-assisted communication and decision support, with emphasis on broadly applicable strategies across the USM system.',
+    url: 'https://www.usmd.edu/learning-and-talent/about-us',
+    upcoming: true,
+  },
+  {
     title: 'AI That Supports Research, Not Just Administration',
     event: 'Internet2 Technology Exchange 2026 (TechEX26)',
     organization: 'Internet2',
