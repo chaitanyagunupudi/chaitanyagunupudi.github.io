@@ -98,6 +98,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: '11th Workshop on Computational Archival Science (CAS)',
+    event: 'IEEE Big Data 2026',
+    organization: 'IEEE / AI Collaboratory',
+    role: 'Program Committee',
+    date: 'December 2026',
+    format: 'In-Person · Phoenix, AZ',
+    description:
+      'Serving on the Program Committee for the 11th Workshop on Computational Archival Science at IEEE Big Data 2026. The workshop addresses computational methods applied to archival science, including AI, machine learning, and data science in digital preservation, records management, and archival informatics.',
+    url: 'https://ai-collaboratory.net/ieee-big-data-2026-cas-11/',
+    upcoming: true,
+  },
+  {
     title: 'Next Gen Environmental Regulatory Coordination Systems',
     event: 'Smallest AI 2025',
     organization: 'Society for Cyber-Physical & Robotic Systems (SCRS)',
