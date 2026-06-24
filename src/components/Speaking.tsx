@@ -74,6 +74,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'AI-Assisted Certificate and Identity Operations: A Production Case Study',
+    event: 'BrainStorm Poconos 2026',
+    organization: 'BrainStorm K-20',
+    role: 'Presenter',
+    date: 'November 16, 2026 · 1:15–2:15 PM',
+    format: 'In-Person · Poconos, PA',
+    description:
+      'Selected session at BrainStorm Poconos 2026. A production case study on AI-assisted certificate and identity operations, sharing real-world implementation patterns for automated certificate lifecycle management and identity federation at scale within higher education.',
+    url: 'https://brainstormk20.com/',
+    upcoming: true,
+  },
+  {
     title: 'AI That Supports Research, Not Just Administration',
     event: 'Internet2 Technology Exchange 2026 (TechEX26)',
     organization: 'Internet2',
