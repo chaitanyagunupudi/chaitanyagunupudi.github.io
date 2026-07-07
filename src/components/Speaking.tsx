@@ -153,19 +153,53 @@ export const Speaking = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-14">
           <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
-            Talks &amp; <span className="gradient-text">Speaking</span>
+            Sessions &amp; <span className="gradient-text">Speaking</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Invited talks and community sessions on cloud security, DevSecOps, and AI systems engineering.
+            Invited sessions and community talks on cloud security, DevSecOps, and AI systems engineering.
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full mt-4" />
+        </div>
+
+        {/* Upcoming 2026 quick list */}
+        <div className="max-w-3xl mx-auto mb-10">
+          <div className="p-6 md:p-8 bg-card rounded-xl border border-accent/40">
+            <div className="flex items-center gap-2 mb-4">
+              <Calendar className="w-5 h-5 text-accent" />
+              <h3 className="text-lg font-semibold text-foreground">Upcoming 2026 Sessions</h3>
+              <span className="px-2 py-0.5 bg-accent text-accent-foreground rounded-full text-xs font-semibold">
+                {talks.filter((t) => t.upcoming).length}
+              </span>
+            </div>
+            <ul className="space-y-3">
+              {talks
+                .filter((t) => t.upcoming)
+                .map((talk) => (
+                  <li key={talk.title} className="flex items-start gap-3 text-sm">
+                    <Mic className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                    <div className="flex-1 min-w-0">
+                      <a
+                        href={`#session-${talks.indexOf(talk)}`}
+                        className="font-medium text-foreground hover:text-primary transition-colors"
+                      >
+                        {talk.title}
+                      </a>
+                      <div className="text-xs text-muted-foreground mt-0.5">
+                        {talk.event} · {talk.date} · {talk.format}
+                      </div>
+                    </div>
+                  </li>
+                ))}
+            </ul>
+          </div>
         </div>
 
         <div className="max-w-3xl mx-auto space-y-6">
           {talks.map((talk, i) => (
             <article
+              id={`session-${i}`}
               key={i}
-              className="p-6 md:p-8 bg-card rounded-xl border border-border card-hover"
+              className="p-6 md:p-8 bg-card rounded-xl border border-border card-hover scroll-mt-24"
             >
               <div className="flex items-start gap-4">
                 <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center shrink-0 border border-primary/20">
