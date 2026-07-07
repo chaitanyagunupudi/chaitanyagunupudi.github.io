@@ -1,0 +1,8 @@
+# Chaitanya Gunupudi
+
+> Portfolio of Chaitanya Gunupudi — Senior Cloud Platform Engineer & AI Research Practitioner at the University of Maryland. Work spans cloud infrastructure (AWS, Azure, Kubernetes), AI/ML systems, cybersecurity, and applied research.
+
+## Pages
+
+- [Portfolio](/): Bio, experience, publications, patents, open-source work, certifications, speaking engagements, and contact information.
+- [Activity Calendar](/calendar): Timeline of talks, publications, milestones, and speaking engagements.

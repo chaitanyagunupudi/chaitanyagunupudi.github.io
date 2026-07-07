@@ -206,6 +206,7 @@ export const News = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="shrink-0 w-12 h-12 rounded-xl bg-card border border-border flex items-center justify-center hover:bg-primary hover:text-primary-foreground hover:border-primary hover:shadow-warm transition-all duration-300 hover:-translate-y-1"
+                    aria-label={`Open article: ${article.title ?? 'external link'} (opens in new tab)`}
                   >
                     <ExternalLink className="w-5 h-5" />
                   </a>

@@ -191,6 +191,7 @@ export const Experience = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-primary hover:text-accent transition-colors"
+                        aria-label={`Visit ${exp.company} website (opens in new tab)`}
                       >
                         <ExternalLink className="w-4 h-4" />
                       </a>
