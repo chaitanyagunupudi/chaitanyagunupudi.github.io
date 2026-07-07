@@ -67,6 +67,7 @@ export const Hero = () => {
                 <span className="text-foreground">Chaitanya</span>
                 <br />
                 <span className="gradient-text">Gunupudi</span>
+                <span className="sr-only"> — Senior Cloud Platform Engineer & AI Research Practitioner</span>
               </h1>
               
               {/* Title & Tagline */}
@@ -74,7 +75,7 @@ export const Hero = () => {
                 <p className="text-xl md:text-2xl text-muted-foreground font-display italic">
                   Senior Cloud Platform Engineer & AI Research Practitioner
                 </p>
-                <p className="text-xs md:text-sm text-muted-foreground/70 max-w-lg">
+                <p className="text-xs md:text-sm text-muted-foreground max-w-lg">
                   Contributions spanning AI-driven cybersecurity, Education Sector, healthcare cloud systems, and applied research with national and global relevance
                 </p>
               </div>

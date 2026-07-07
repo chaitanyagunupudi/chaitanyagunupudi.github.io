@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { ChevronLeft, ChevronRight, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -127,6 +128,16 @@ const CalendarPage = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Activity Calendar | Chaitanya Gunupudi</title>
+        <meta name="description" content="Activity calendar of Chaitanya Gunupudi — talks, peer reviews, papers, research milestones, and speaking engagements across cloud engineering and AI research." />
+        <link rel="canonical" href="https://chaitanyagunupudi.xyz/calendar" />
+        <meta property="og:title" content="Activity Calendar | Chaitanya Gunupudi" />
+        <meta property="og:description" content="Talks, peer reviews, papers, and research milestones from Chaitanya Gunupudi." />
+        <meta property="og:url" content="https://chaitanyagunupudi.xyz/calendar" />
+        <meta name="twitter:title" content="Activity Calendar | Chaitanya Gunupudi" />
+        <meta name="twitter:description" content="Talks, peer reviews, papers, and research milestones from Chaitanya Gunupudi." />
+      </Helmet>
       {/* Header */}
       <header className="bg-background/95 backdrop-blur-md border-b border-border shadow-warm sticky top-0 z-50">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
@@ -180,10 +191,10 @@ const CalendarPage = () => {
         {/* Events This Month — Quick View */}
         {monthEvents.length > 0 && (
           <div className="card-organic p-5 rounded-2xl mb-8">
-            <h3 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
+            <h2 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
               <Clock className="w-4 h-4 text-primary" />
               Events in {MONTHS[currentMonth]}
-            </h3>
+            </h2>
             <div className="flex flex-wrap gap-3">
               {monthEvents.map((ev, idx) => {
                 const cfg = categoryConfig[ev.category];
@@ -215,6 +226,7 @@ const CalendarPage = () => {
                       onClick={(e) => { e.stopPropagation(); removeEvent(eventKey); }}
                       className="ml-2 w-6 h-6 rounded-full bg-destructive/15 text-destructive hover:bg-destructive hover:text-destructive-foreground flex items-center justify-center flex-shrink-0 transition-colors duration-200"
                       title="Remove event"
+                      aria-label={`Remove event: ${ev.title}`}
                     >
                       <X className="w-3.5 h-3.5" />
                     </button>
@@ -230,13 +242,13 @@ const CalendarPage = () => {
           <div className="card-organic p-6 rounded-2xl">
             {/* Month Navigation */}
             <div className="flex items-center justify-between mb-6">
-              <Button variant="ghost" size="icon" onClick={prevMonth} className="hover:bg-primary/10">
+              <Button variant="ghost" size="icon" onClick={prevMonth} className="hover:bg-primary/10" aria-label="Previous month">
                 <ChevronLeft className="w-5 h-5" />
               </Button>
               <h2 className="font-display text-2xl font-bold text-foreground">
                 {MONTHS[currentMonth]} {currentYear}
               </h2>
-              <Button variant="ghost" size="icon" onClick={nextMonth} className="hover:bg-primary/10">
+              <Button variant="ghost" size="icon" onClick={nextMonth} className="hover:bg-primary/10" aria-label="Next month">
                 <ChevronRight className="w-5 h-5" />
               </Button>
             </div>

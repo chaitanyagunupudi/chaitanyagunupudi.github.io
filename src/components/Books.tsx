@@ -42,9 +42,9 @@ export const Books = () => {
                 <div className={`w-full aspect-[3/4] bg-gradient-to-br ${book.coverColor} rounded-lg shadow-xl group-hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-2 group-hover:rotate-1 flex flex-col justify-between p-6`}>
                   <div>
                     <div className="w-8 h-1 bg-white/30 rounded-full mb-4" />
-                    <h4 className="text-white font-display text-lg font-bold leading-tight">
+                    <h3 className="text-white font-display text-lg font-bold leading-tight">
                       {book.title}
-                    </h4>
+                    </h3>
                   </div>
                   <div className="flex items-center justify-between">
                     <BookOpen className="w-8 h-8 text-white/50" />
