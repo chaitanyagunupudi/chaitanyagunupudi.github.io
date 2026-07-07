@@ -110,6 +110,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'State of Vulnerability Management Virtual Summit',
+    event: 'Vulnerability 2026',
+    organization: 'CyberRisk Alliance',
+    role: 'Speaker',
+    date: 'July 29, 2026 · 11:00 AM – 4:00 PM EST',
+    format: 'Virtual Summit',
+    description:
+      'Invited speaker at the State of Vulnerability Management Virtual Summit, the official CyberRisk Alliance cybersecurity summit. Joining industry leaders to discuss vulnerability management strategies, risk reduction, and practical approaches for CISOs and security leaders.',
+    url: 'https://cyberriskalliance.swoogo.com/vulnerability-2026',
+    upcoming: true,
+  },
+  {
     title: 'Next Gen Environmental Regulatory Coordination Systems',
     event: 'Smallest AI 2025',
     organization: 'Society for Cyber-Physical & Robotic Systems (SCRS)',
