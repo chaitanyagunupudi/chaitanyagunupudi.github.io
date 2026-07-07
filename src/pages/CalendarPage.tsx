@@ -128,6 +128,16 @@ const CalendarPage = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Activity Calendar | Chaitanya Gunupudi</title>
+        <meta name="description" content="Activity calendar of Chaitanya Gunupudi — talks, peer reviews, papers, research milestones, and speaking engagements across cloud engineering and AI research." />
+        <link rel="canonical" href="https://chaitanyagunupudi.xyz/calendar" />
+        <meta property="og:title" content="Activity Calendar | Chaitanya Gunupudi" />
+        <meta property="og:description" content="Talks, peer reviews, papers, and research milestones from Chaitanya Gunupudi." />
+        <meta property="og:url" content="https://chaitanyagunupudi.xyz/calendar" />
+        <meta name="twitter:title" content="Activity Calendar | Chaitanya Gunupudi" />
+        <meta name="twitter:description" content="Talks, peer reviews, papers, and research milestones from Chaitanya Gunupudi." />
+      </Helmet>
       {/* Header */}
       <header className="bg-background/95 backdrop-blur-md border-b border-border shadow-warm sticky top-0 z-50">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
