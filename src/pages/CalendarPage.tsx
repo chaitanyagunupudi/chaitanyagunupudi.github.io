@@ -57,6 +57,7 @@ const events: CalendarEvent[] = [
 
   // Upcoming 2026 engagements
   { date: '2026-07-29', title: 'Vulnerability 2026 Virtual Summit — Speaker', category: 'talk', description: 'Invited speaker for the Vulnerability 2026 virtual summit by Cyber Risk Alliance', time: 'Virtual' },
+  { date: '2026-10-16', title: 'AI and the Liberal Arts Symposium — Speaker', category: 'talk', description: 'Speaker at the AI and the Liberal Arts Symposium (Oct 16–17, 2026) hosted by Connecticut College', time: 'Connecticut College, New London, CT' },
   { date: '2026-11-16', title: 'BrainStorm Poconos 2026 — Speaker', category: 'talk', description: 'Session: "AI-Assisted Certificate and Identity Operations: A Production Case Study" at BrainStorm K-20 Poconos 2026', time: 'Kalahari Resorts, Pocono Manor, PA' },
 ];
 
