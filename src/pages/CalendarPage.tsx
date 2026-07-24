@@ -54,7 +54,12 @@ const events: CalendarEvent[] = [
   // Availability
   { date: '2026-04-05', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
   { date: '2026-04-19', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
+
+  // Upcoming 2026 engagements
+  { date: '2026-07-29', title: 'Vulnerability 2026 Virtual Summit — Speaker', category: 'talk', description: 'Invited speaker for the Vulnerability 2026 virtual summit by Cyber Risk Alliance', time: 'Virtual' },
+  { date: '2026-11-16', title: 'BrainStorm Poconos 2026 — Speaker', category: 'talk', description: 'Session: "AI-Assisted Certificate and Identity Operations: A Production Case Study" at BrainStorm K-20 Poconos 2026', time: 'Kalahari Resorts, Pocono Manor, PA' },
 ];
+
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
