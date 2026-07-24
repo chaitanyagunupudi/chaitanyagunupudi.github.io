@@ -56,6 +56,7 @@ const events: CalendarEvent[] = [
   { date: '2026-04-19', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
 
   // Upcoming 2026 engagements
+  { date: '2026-08-19', title: 'CyberRisk Alliance — The Official Cybersecurity Summit: Portland', category: 'talk', description: 'Featured speaker at The Official Cybersecurity Summit: Portland by CyberRisk Alliance', time: 'In-Person · Portland, OR' },
   { date: '2026-07-29', title: 'Vulnerability 2026 Virtual Summit — Speaker', category: 'talk', description: 'Invited speaker for the Vulnerability 2026 virtual summit by Cyber Risk Alliance', time: 'Virtual' },
   { date: '2026-09-15', title: 'USM Professional Development Week 2026 — Presenter', category: 'talk', description: '"From Overwhelmed to Optimized: AI & Digital Tools for Everyday Higher Ed Work" — Workplace Effectiveness and Innovation track', time: '11:00–11:30 AM ET · Virtual' },
   { date: '2026-09-30', title: 'EDUCAUSE Annual Conference 2026 — Breakout Session', category: 'talk', description: 'Presenting "Securing Artificial Intelligence Infrastructure in the Era of Autonomous Systems" at EDUCAUSE Annual Conference 2026', time: '10:45–11:30 AM MT · Colorado Convention Center, Denver, CO' },

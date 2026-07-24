@@ -146,6 +146,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'Featured Speaker — The Official Cybersecurity Summit: Portland',
+    event: 'The Official Cybersecurity Summit: Portland',
+    organization: 'CyberRisk Alliance',
+    role: 'Featured Speaker',
+    date: 'August 19, 2026',
+    format: 'In-Person · Portland, OR',
+    description:
+      'Featured speaker at The Official Cybersecurity Summit: Portland, a CyberRisk Alliance event connecting C-suite and senior cybersecurity leaders. Joining a lineup of industry and government speakers to discuss critical infrastructure protection, cyber risk, and security leadership.',
+    url: 'https://cyberriskalliance.swoogo.com/portland-august-2026',
+    upcoming: true,
+  },
+  {
     title: 'State of Vulnerability Management Virtual Summit',
     event: 'Vulnerability 2026',
     organization: 'CyberRisk Alliance',
