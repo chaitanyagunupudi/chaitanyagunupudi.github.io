@@ -61,6 +61,7 @@ const events: CalendarEvent[] = [
   { date: '2026-09-30', title: 'EDUCAUSE Annual Conference 2026 — Breakout Session', category: 'talk', description: 'Presenting "Securing Artificial Intelligence Infrastructure in the Era of Autonomous Systems" at EDUCAUSE Annual Conference 2026', time: '10:45–11:30 AM MT · Colorado Convention Center, Denver, CO' },
   { date: '2026-10-16', title: 'AI and the Liberal Arts Symposium — Speaker', category: 'talk', description: 'Speaker at the AI and the Liberal Arts Symposium (Oct 16–17, 2026) hosted by Connecticut College', time: 'Connecticut College, New London, CT' },
   { date: '2026-10-26', title: 'Internet2 TechEX26 — Presenter', category: 'talk', description: 'Presenting "AI That Supports Research, Not Just Administration" at Internet2 Technology Exchange 2026', time: 'Oct 26–30 · Minneapolis, MN' },
+  { date: '2026-10-28', title: 'Internet2 TechEX26 — Poster Social', category: 'talk', description: 'Poster accepted for the 2026 Internet2 Technology Exchange; featured during the Poster Social event at the meeting venue', time: '5:00–6:00 PM · Minneapolis, MN' },
   { date: '2026-11-16', title: 'BrainStorm Poconos 2026 — Speaker', category: 'talk', description: 'Session: "AI-Assisted Certificate and Identity Operations: A Production Case Study" at BrainStorm K-20 Poconos 2026', time: 'Kalahari Resorts, Pocono Manor, PA' },
 ];
 
