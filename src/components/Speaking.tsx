@@ -2,6 +2,18 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
+    title: "Securing Artificial Intelligence Infrastructure in the Era of Autonomous Systems",
+    event: 'EDUCAUSE Annual Conference 2026',
+    organization: 'EDUCAUSE',
+    role: 'Breakout Session Presenter',
+    date: 'September 30, 2026 · 10:45–11:30 AM MT',
+    format: 'In-Person · Colorado Convention Center, Denver, CO',
+    description:
+      'Accepted breakout session at the EDUCAUSE Annual Conference 2026 in Denver. The session examines how higher education institutions can secure AI infrastructure as autonomous systems become embedded across campus operations — covering threat modeling, governance, identity and access controls for AI workloads, and risk-aware deployment patterns for autonomous agents in academic environments.',
+    url: 'https://events.educause.edu/annual-conference/attend/in-person-conference-registration',
+    upcoming: true,
+  },
+  {
     title: 'AI and the Liberal Arts Symposium 2026',
     event: 'AI and the Liberal Arts Symposium',
     organization: 'Connecticut College',
