@@ -245,9 +245,19 @@ const CalendarPage = () => {
               <Button variant="ghost" size="icon" onClick={prevMonth} className="hover:bg-primary/10" aria-label="Previous month">
                 <ChevronLeft className="w-5 h-5" />
               </Button>
-              <h2 className="font-display text-2xl font-bold text-foreground">
-                {MONTHS[currentMonth]} {currentYear}
-              </h2>
+              <div className="relative">
+                <select
+                  aria-label="Select month"
+                  value={currentMonth}
+                  onChange={(e) => { setCurrentMonth(Number(e.target.value)); setSelectedDate(null); }}
+                  className="appearance-none bg-transparent font-display text-2xl font-bold text-foreground text-center pr-8 pl-3 py-1 rounded-lg hover:bg-primary/10 focus:outline-none focus:ring-2 focus:ring-primary/50 cursor-pointer"
+                >
+                  {MONTHS.map((m, i) => (
+                    <option key={m} value={i}>{m} {currentYear}</option>
+                  ))}
+                </select>
+                <ChevronDown className="w-4 h-4 text-muted-foreground absolute right-1 top-1/2 -translate-y-1/2 pointer-events-none" />
+              </div>
               <Button variant="ghost" size="icon" onClick={nextMonth} className="hover:bg-primary/10" aria-label="Next month">
                 <ChevronRight className="w-5 h-5" />
               </Button>
