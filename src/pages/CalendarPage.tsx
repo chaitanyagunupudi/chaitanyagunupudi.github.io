@@ -189,12 +189,12 @@ const CalendarPage = () => {
         </div>
 
         {/* Events This Month — Quick View */}
-        {monthEvents.length > 0 && (
-          <div className="card-organic p-5 rounded-2xl mb-8">
-            <h2 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-              <Clock className="w-4 h-4 text-primary" />
-              Events in {MONTHS[currentMonth]}
-            </h2>
+        <div className="card-organic p-5 rounded-2xl mb-8">
+          <h2 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
+            <Clock className="w-4 h-4 text-primary" />
+            Events in {MONTHS[currentMonth]}
+          </h2>
+          {monthEvents.length > 0 ? (
             <div className="flex flex-wrap gap-3">
               {monthEvents.map((ev, idx) => {
                 const cfg = categoryConfig[ev.category];
@@ -234,8 +234,10 @@ const CalendarPage = () => {
                 );
               })}
             </div>
-          </div>
-        )}
+          ) : (
+            <p className="text-sm text-muted-foreground">No events scheduled for {MONTHS[currentMonth]} {currentYear}.</p>
+          )}
+        </div>
 
         <div className="grid lg:grid-cols-[1fr_360px] gap-8">
           {/* Calendar Grid */}
