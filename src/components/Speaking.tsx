@@ -122,6 +122,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'Poster Social — Internet2 Technology Exchange 2026',
+    event: '2026 Internet2 Technology Exchange (TechEX26)',
+    organization: 'Internet2',
+    role: 'Poster Presenter',
+    date: 'October 28, 2026 · 5:00–6:00 PM',
+    format: 'In-Person · Minneapolis, MN',
+    description:
+      'Poster accepted for the 2026 Internet2 Technology Exchange in Minneapolis. Featured during the Poster Social event, showcasing research and practice at the intersection of AI, security, and higher education infrastructure.',
+    url: 'https://events.internet2.edu/website/93141/program/',
+    upcoming: true,
+  },
+  {
     title: '11th Workshop on Computational Archival Science (CAS)',
     event: 'IEEE Big Data 2026',
     organization: 'IEEE / AI Collaboratory',
