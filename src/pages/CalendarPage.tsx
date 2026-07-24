@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { ChevronLeft, ChevronRight, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronDown, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
