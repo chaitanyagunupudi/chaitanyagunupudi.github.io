@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { ChevronLeft, ChevronRight, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronDown, Leaf, BookOpen, FileText, Search, Clock, Users, ArrowLeft, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
@@ -189,12 +189,12 @@ const CalendarPage = () => {
         </div>
 
         {/* Events This Month — Quick View */}
-        {monthEvents.length > 0 && (
-          <div className="card-organic p-5 rounded-2xl mb-8">
-            <h2 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-              <Clock className="w-4 h-4 text-primary" />
-              Events in {MONTHS[currentMonth]}
-            </h2>
+        <div className="card-organic p-5 rounded-2xl mb-8">
+          <h2 className="font-display text-lg font-bold text-foreground mb-3 flex items-center gap-2">
+            <Clock className="w-4 h-4 text-primary" />
+            Events in {MONTHS[currentMonth]}
+          </h2>
+          {monthEvents.length > 0 ? (
             <div className="flex flex-wrap gap-3">
               {monthEvents.map((ev, idx) => {
                 const cfg = categoryConfig[ev.category];
@@ -234,8 +234,10 @@ const CalendarPage = () => {
                 );
               })}
             </div>
-          </div>
-        )}
+          ) : (
+            <p className="text-sm text-muted-foreground">No events scheduled for {MONTHS[currentMonth]} {currentYear}.</p>
+          )}
+        </div>
 
         <div className="grid lg:grid-cols-[1fr_360px] gap-8">
           {/* Calendar Grid */}
@@ -245,9 +247,19 @@ const CalendarPage = () => {
               <Button variant="ghost" size="icon" onClick={prevMonth} className="hover:bg-primary/10" aria-label="Previous month">
                 <ChevronLeft className="w-5 h-5" />
               </Button>
-              <h2 className="font-display text-2xl font-bold text-foreground">
-                {MONTHS[currentMonth]} {currentYear}
-              </h2>
+              <div className="relative">
+                <select
+                  aria-label="Select month"
+                  value={currentMonth}
+                  onChange={(e) => { setCurrentMonth(Number(e.target.value)); setSelectedDate(null); }}
+                  className="appearance-none bg-transparent font-display text-2xl font-bold text-foreground text-center pr-8 pl-3 py-1 rounded-lg hover:bg-primary/10 focus:outline-none focus:ring-2 focus:ring-primary/50 cursor-pointer"
+                >
+                  {MONTHS.map((m, i) => (
+                    <option key={m} value={i}>{m} {currentYear}</option>
+                  ))}
+                </select>
+                <ChevronDown className="w-4 h-4 text-muted-foreground absolute right-1 top-1/2 -translate-y-1/2 pointer-events-none" />
+              </div>
               <Button variant="ghost" size="icon" onClick={nextMonth} className="hover:bg-primary/10" aria-label="Next month">
                 <ChevronRight className="w-5 h-5" />
               </Button>
