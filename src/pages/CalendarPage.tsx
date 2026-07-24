@@ -126,6 +126,13 @@ const CalendarPage = () => {
     })
     .sort((a, b) => a.date.localeCompare(b.date));
 
+  // Upcoming events from today onward
+  const upcomingEvents = visibleEvents
+    .filter(e => e.date >= todayStr && (filterCategory === 'all' || e.category === filterCategory))
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(0, 8);
+
+
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
