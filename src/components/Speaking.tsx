@@ -2,6 +2,18 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
+    title: 'AI and the Liberal Arts Symposium 2026',
+    event: 'AI and the Liberal Arts Symposium',
+    organization: 'Connecticut College',
+    role: 'Speaker/Presenter',
+    date: 'October 16–17, 2026',
+    format: 'In-Person · Connecticut College, New London, CT',
+    description:
+      'Invited speaker at the 2026 AI and the Liberal Arts Symposium hosted by Connecticut College, exploring the intersection of artificial intelligence with liberal arts scholarship, teaching, and research across disciplines.',
+    url: 'https://ailiberalarts.digital.conncoll.edu/',
+    upcoming: true,
+  },
+  {
     title: 'From Manual to Automated: Security and Identity Workflows in Higher Ed',
     event: 'Internet2 Community Exchange 2026 (CommEX26)',
     organization: 'Internet2',
