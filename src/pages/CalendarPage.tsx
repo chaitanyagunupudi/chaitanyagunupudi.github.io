@@ -54,7 +54,12 @@ const events: CalendarEvent[] = [
   // Availability
   { date: '2026-04-05', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
   { date: '2026-04-19', title: 'Available for Consultation', category: 'availability', time: '10:00 AM - 4:00 PM' },
+
+  // Upcoming 2026 engagements
+  { date: '2026-07-29', title: 'Vulnerability 2026 Virtual Summit — Speaker', category: 'talk', description: 'Invited speaker for the Vulnerability 2026 virtual summit by Cyber Risk Alliance', time: 'Virtual' },
+  { date: '2026-11-16', title: 'BrainStorm Poconos 2026 — Speaker', category: 'talk', description: 'Session: "AI-Assisted Certificate and Identity Operations: A Production Case Study" at BrainStorm K-20 Poconos 2026', time: 'Kalahari Resorts, Pocono Manor, PA' },
 ];
+
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -125,6 +130,13 @@ const CalendarPage = () => {
       return y === currentYear && m - 1 === currentMonth && (filterCategory === 'all' || e.category === filterCategory);
     })
     .sort((a, b) => a.date.localeCompare(b.date));
+
+  // Upcoming events from today onward
+  const upcomingEvents = visibleEvents
+    .filter(e => e.date >= todayStr && (filterCategory === 'all' || e.category === filterCategory))
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(0, 8);
+
 
   return (
     <div className="min-h-screen bg-background">
@@ -313,57 +325,101 @@ const CalendarPage = () => {
             </div>
           </div>
 
-          {/* Event Details Sidebar */}
-          <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-28">
-            <h3 className="font-display text-xl font-bold mb-4 text-foreground">
-              {selectedDate
-                ? new Date(selectedDate + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })
-                : 'Select a date'}
-            </h3>
+          {/* Sidebar: Upcoming + Selected Date Details */}
+          <div className="space-y-6">
+            {/* Upcoming Events */}
+            <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-28">
+              <h3 className="font-display text-xl font-bold mb-4 text-foreground flex items-center gap-2">
+                <Clock className="w-5 h-5 text-primary" />
+                Upcoming
+              </h3>
 
-            {!selectedDate && (
-              <p className="text-muted-foreground text-sm">Click on a date to see scheduled activities.</p>
-            )}
-
-            {selectedDate && selectedEvents.length === 0 && (
-              <p className="text-muted-foreground text-sm">No events scheduled for this day.</p>
-            )}
-
-            <div className="space-y-3 mt-2">
-              {selectedEvents.map((ev, idx) => {
-                const cfg = categoryConfig[ev.category];
-                const Icon = cfg.icon;
-                return (
-                  <div key={idx} className={`p-4 rounded-xl border ${cfg.bgClass} transition-all duration-200`}>
-                    <div className="flex items-start gap-3">
-                      <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
-                        <Icon className="w-4 h-4" />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="font-semibold text-sm text-foreground leading-tight">{ev.title}</p>
-                        {ev.time && <p className="text-xs text-muted-foreground mt-1">{ev.time}</p>}
-                        {ev.description && <p className="text-xs text-muted-foreground mt-1">{ev.description}</p>}
-                        <Badge className={`mt-2 text-[10px] ${cfg.color}`}>{cfg.label}</Badge>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
+              {upcomingEvents.length === 0 ? (
+                <p className="text-muted-foreground text-sm">No upcoming events scheduled.</p>
+              ) : (
+                <div className="space-y-3">
+                  {upcomingEvents.map((ev, idx) => {
+                    const cfg = categoryConfig[ev.category];
+                    const Icon = cfg.icon;
+                    const [y, m, d] = ev.date.split('-').map(Number);
+                    return (
+                      <button
+                        key={idx}
+                        onClick={() => { setCurrentMonth(m - 1); setCurrentYear(y); setSelectedDate(ev.date); }}
+                        className={`w-full text-left p-3 rounded-xl border ${cfg.bgClass} hover:shadow-md transition-all duration-200`}
+                      >
+                        <div className="flex items-start gap-3">
+                          <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
+                            <Icon className="w-4 h-4" />
+                          </div>
+                          <div className="flex-1 min-w-0">
+                            <p className="font-semibold text-sm text-foreground leading-tight">{ev.title}</p>
+                            <p className="text-xs text-muted-foreground mt-0.5">
+                              {MONTHS[m - 1]} {d}, {y}{ev.time ? ` · ${ev.time}` : ''}
+                            </p>
+                            <Badge className={`mt-2 text-[10px] ${cfg.color}`}>{cfg.label}</Badge>
+                          </div>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </div>
 
-            {/* Legend */}
-            <div className="mt-8 pt-4 border-t border-border">
-              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-3">Legend</p>
-              <div className="grid grid-cols-2 gap-2">
-                {Object.entries(categoryConfig).map(([, cfg]) => (
-                  <div key={cfg.label} className="flex items-center gap-2">
-                    <span className={`w-2.5 h-2.5 rounded-full ${cfg.color.split(' ')[0]}`} />
-                    <span className="text-xs text-muted-foreground">{cfg.label}</span>
-                  </div>
-                ))}
+            {/* Selected Date Details */}
+            <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-[28rem]">
+              <h3 className="font-display text-xl font-bold mb-4 text-foreground">
+                {selectedDate
+                  ? new Date(selectedDate + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })
+                  : 'Select a date'}
+              </h3>
+
+              {!selectedDate && (
+                <p className="text-muted-foreground text-sm">Click on a date to see scheduled activities.</p>
+              )}
+
+              {selectedDate && selectedEvents.length === 0 && (
+                <p className="text-muted-foreground text-sm">No events scheduled for this day.</p>
+              )}
+
+              <div className="space-y-3 mt-2">
+                {selectedEvents.map((ev, idx) => {
+                  const cfg = categoryConfig[ev.category];
+                  const Icon = cfg.icon;
+                  return (
+                    <div key={idx} className={`p-4 rounded-xl border ${cfg.bgClass} transition-all duration-200`}>
+                      <div className="flex items-start gap-3">
+                        <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
+                          <Icon className="w-4 h-4" />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <p className="font-semibold text-sm text-foreground leading-tight">{ev.title}</p>
+                          {ev.time && <p className="text-xs text-muted-foreground mt-1">{ev.time}</p>}
+                          {ev.description && <p className="text-xs text-muted-foreground mt-1">{ev.description}</p>}
+                          <Badge className={`mt-2 text-[10px] ${cfg.color}`}>{cfg.label}</Badge>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Legend */}
+              <div className="mt-8 pt-4 border-t border-border">
+                <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-3">Legend</p>
+                <div className="grid grid-cols-2 gap-2">
+                  {Object.entries(categoryConfig).map(([, cfg]) => (
+                    <div key={cfg.label} className="flex items-center gap-2">
+                      <span className={`w-2.5 h-2.5 rounded-full ${cfg.color.split(' ')[0]}`} />
+                      <span className="text-xs text-muted-foreground">{cfg.label}</span>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
+
         </div>
       </main>
     </div>
