@@ -102,11 +102,11 @@ const talks = [
     event: 'Internet2 Technology Exchange 2026 (TechEX26)',
     organization: 'Internet2',
     role: 'Presenter',
-    date: 'December 2026',
-    format: 'In-Person',
+    date: 'October 26–30, 2026',
+    format: 'In-Person · Minneapolis, MN',
     description:
       'Session on applying AI to directly support the research mission in higher education — beyond administrative automation — covering research data workflows, secure compute, identity for researchers, and AI tooling that augments scholarly productivity rather than just operational efficiency.',
-    url: 'https://internet2.edu/technology-exchange/',
+    url: 'https://events.internet2.edu/website/93141/program/',
     upcoming: true,
   },
   {
