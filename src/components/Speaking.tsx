@@ -103,10 +103,10 @@ const talks = [
     organization: 'BrainStorm K-20',
     role: 'Presenter',
     date: 'November 16, 2026 · 1:15–2:15 PM',
-    format: 'In-Person · Poconos, PA',
+    format: 'In-Person · Kalahari Resort & Convention Center, Pocono Manor, PA',
     description:
-      'Selected session at BrainStorm Poconos 2026. A production case study on AI-assisted certificate and identity operations, sharing real-world implementation patterns for automated certificate lifecycle management and identity federation at scale within higher education.',
-    url: 'https://brainstormk20.com/',
+      'Selected session at BrainStorm Poconos 2026, taking place November 15–17, 2026 at the Kalahari Resort & Convention Center in Pocono Manor, Pennsylvania. A production case study on AI-assisted certificate and identity operations, sharing real-world implementation patterns for automated certificate lifecycle management and identity federation at scale within higher education.',
+    url: 'https://brainstormk20.com/poconos',
     upcoming: true,
   },
   {
