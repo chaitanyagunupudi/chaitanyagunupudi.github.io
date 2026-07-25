@@ -137,11 +137,10 @@ const CalendarPage = () => {
     })
     .sort((a, b) => a.date.localeCompare(b.date));
 
-  // Upcoming events from today onward
+  // Upcoming events from today onward (show all)
   const upcomingEvents = visibleEvents
     .filter(e => e.date >= todayStr && (filterCategory === 'all' || e.category === filterCategory))
-    .sort((a, b) => a.date.localeCompare(b.date))
-    .slice(0, 8);
+    .sort((a, b) => a.date.localeCompare(b.date));
 
 
   return (
@@ -331,50 +330,11 @@ const CalendarPage = () => {
             </div>
           </div>
 
-          {/* Sidebar: Upcoming + Selected Date Details */}
+          {/* Sidebar: Selected Date Details */}
           <div className="space-y-6">
-            {/* Upcoming Events */}
-            <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-28">
-              <h3 className="font-display text-xl font-bold mb-4 text-foreground flex items-center gap-2">
-                <Clock className="w-5 h-5 text-primary" />
-                Upcoming
-              </h3>
-
-              {upcomingEvents.length === 0 ? (
-                <p className="text-muted-foreground text-sm">No upcoming events scheduled.</p>
-              ) : (
-                <div className="space-y-3">
-                  {upcomingEvents.map((ev, idx) => {
-                    const cfg = categoryConfig[ev.category];
-                    const Icon = cfg.icon;
-                    const [y, m, d] = ev.date.split('-').map(Number);
-                    return (
-                      <button
-                        key={idx}
-                        onClick={() => { setCurrentMonth(m - 1); setCurrentYear(y); setSelectedDate(ev.date); }}
-                        className={`w-full text-left p-3 rounded-xl border ${cfg.bgClass} hover:shadow-md transition-all duration-200`}
-                      >
-                        <div className="flex items-start gap-3">
-                          <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
-                            <Icon className="w-4 h-4" />
-                          </div>
-                          <div className="flex-1 min-w-0">
-                            <p className="font-semibold text-sm text-foreground leading-tight">{ev.title}</p>
-                            <p className="text-xs text-muted-foreground mt-0.5">
-                              {MONTHS[m - 1]} {d}, {y}{ev.time ? ` · ${ev.time}` : ''}
-                            </p>
-                            <Badge className={`mt-2 text-[10px] ${cfg.color}`}>{cfg.label}</Badge>
-                          </div>
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-
             {/* Selected Date Details */}
-            <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-[28rem]">
+            <div className="card-organic p-6 rounded-2xl h-fit lg:sticky lg:top-28">
+
               <h3 className="font-display text-xl font-bold mb-4 text-foreground">
                 {selectedDate
                   ? new Date(selectedDate + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })
@@ -426,6 +386,47 @@ const CalendarPage = () => {
             </div>
           </div>
 
+        </div>
+
+        {/* Upcoming Events — full width, responsive multi-column so nothing gets cut off */}
+        <div className="card-organic p-6 rounded-2xl mt-8">
+          <h3 className="font-display text-xl font-bold mb-4 text-foreground flex items-center gap-2">
+            <Clock className="w-5 h-5 text-primary" />
+            Upcoming
+            <span className="text-sm font-normal text-muted-foreground">({upcomingEvents.length})</span>
+          </h3>
+
+          {upcomingEvents.length === 0 ? (
+            <p className="text-muted-foreground text-sm">No upcoming events scheduled.</p>
+          ) : (
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              {upcomingEvents.map((ev, idx) => {
+                const cfg = categoryConfig[ev.category];
+                const Icon = cfg.icon;
+                const [y, m, d] = ev.date.split('-').map(Number);
+                return (
+                  <button
+                    key={idx}
+                    onClick={() => { setCurrentMonth(m - 1); setCurrentYear(y); setSelectedDate(ev.date); }}
+                    className={`w-full text-left p-3 rounded-xl border ${cfg.bgClass} hover:shadow-md transition-all duration-200`}
+                  >
+                    <div className="flex items-start gap-3">
+                      <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${cfg.color}`}>
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <p className="font-semibold text-sm text-foreground leading-tight">{ev.title}</p>
+                        <p className="text-xs text-muted-foreground mt-0.5">
+                          {MONTHS[m - 1]} {d}, {y}{ev.time ? ` · ${ev.time}` : ''}
+                        </p>
+                        <Badge className={`mt-2 text-[10px] ${cfg.color}`}>{cfg.label}</Badge>
+                      </div>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       </main>
     </div>
