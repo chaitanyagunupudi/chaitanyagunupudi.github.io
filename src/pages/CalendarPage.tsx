@@ -137,11 +137,10 @@ const CalendarPage = () => {
     })
     .sort((a, b) => a.date.localeCompare(b.date));
 
-  // Upcoming events from today onward
+  // Upcoming events from today onward (show all)
   const upcomingEvents = visibleEvents
     .filter(e => e.date >= todayStr && (filterCategory === 'all' || e.category === filterCategory))
-    .sort((a, b) => a.date.localeCompare(b.date))
-    .slice(0, 8);
+    .sort((a, b) => a.date.localeCompare(b.date));
 
 
   return (
