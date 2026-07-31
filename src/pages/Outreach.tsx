@@ -8,7 +8,7 @@ interface ContactEntry {
   label?: string;
 }
 
-const contacts: ContactEntry[] = [
+const swampHacksContacts: ContactEntry[] = [
   { email: 'cgunupud@umd.edu', label: 'University of Maryland' },
   { email: 'ramsamoojm@ufl.edu', label: 'University of Florida' },
   { email: 'Kashif.saleem@subscriptionflow.com', label: 'SubscriptionFlow' },
@@ -71,10 +71,16 @@ const Outreach = () => {
           <div className="w-24 h-1 bg-gradient-to-r from-primary via-accent to-primary mx-auto rounded-full mt-6" />
         </div>
 
-        {/* Contacts List */}
+        {/* SwampHacks XII Mentor Applications */}
         <div className="card-organic p-6 md:p-8">
+          <h2 className="font-display text-xl font-bold text-foreground mb-2">
+            SwampHacks XII Mentor Applications
+          </h2>
+          <p className="text-sm text-muted-foreground mb-6">
+            Contact list for mentor applications and coordination.
+          </p>
           <ul className="divide-y divide-border">
-            {contacts.map((contact) => (
+            {swampHacksContacts.map((contact) => (
               <li key={contact.email} className="py-4 first:pt-0 last:pb-0">
                 <a
                   href={`mailto:${contact.email}`}
