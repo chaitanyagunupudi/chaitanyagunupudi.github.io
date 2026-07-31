@@ -20,6 +20,7 @@ const outreachAreas = [
     items: [
       { label: 'Bitcamp 2026 — Mentor', detail: 'University of Maryland' },
       { label: 'Social Impact BuildFest 2026 — Mentor', detail: 'Volunteering / technical mentorship' },
+      { label: 'SwampHacks XII — Mentor', detail: 'University of Florida hackathon mentorship' },
       { label: 'HackDavis 2026 — Judge', detail: 'University of California, Davis' },
       { label: 'HackBI 2026 — Judge', detail: 'Student hackathon' },
       { label: 'Mouse Emoti-Con 2026 — Judge', detail: 'Youth tech and design challenge' },
