@@ -55,44 +55,37 @@ const Outreach = () => {
         </div>
       </header>
 
-      <main className="container mx-auto px-6 py-12 max-w-3xl">
+      <main className="container mx-auto px-4 py-6 max-w-4xl">
         {/* Title */}
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-6">
-            <Contact2 className="w-4 h-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Outreach</span>
+        <div className="text-center mb-6">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 rounded-full mb-3">
+            <Contact2 className="w-3.5 h-3.5 text-primary" />
+            <span className="text-xs font-medium text-primary">Outreach</span>
           </div>
-          <h1 className="font-display text-4xl md:text-5xl font-bold mb-4">
-            Outreach <span className="gradient-text">Contacts</span>
-          </h1>
-          <p className="text-muted-foreground font-body text-lg max-w-xl mx-auto">
-            A directory of professional contacts and collaborators.
-          </p>
-          <div className="w-24 h-1 bg-gradient-to-r from-primary via-accent to-primary mx-auto rounded-full mt-6" />
-        </div>
-
-        {/* SwampHacks XII Mentor Applications */}
-        <div className="card-organic p-6 md:p-8">
-          <h2 className="font-display text-xl font-bold text-foreground mb-2">
+          <h1 className="font-display text-2xl md:text-3xl font-bold mb-2">
             SwampHacks XII Mentor Applications
-          </h2>
-          <p className="text-sm text-muted-foreground mb-6">
+          </h1>
+          <p className="text-muted-foreground font-body text-sm max-w-xl mx-auto">
             Contact list for mentor applications and coordination.
           </p>
-          <ul className="divide-y divide-border">
+        </div>
+
+        {/* Contacts */}
+        <div className="card-organic p-4">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
             {swampHacksContacts.map((contact) => (
-              <li key={contact.email} className="py-4 first:pt-0 last:pb-0">
+              <li key={contact.email}>
                 <a
                   href={`mailto:${contact.email}`}
-                  className="group flex items-start gap-4 hover:bg-primary/5 rounded-xl p-3 -mx-3 transition-colors duration-200"
+                  className="group flex items-center gap-2.5 hover:bg-primary/5 rounded-lg p-2 -mx-2 transition-colors duration-200"
                 >
-                  <div className="w-10 h-10 bg-gradient-to-br from-primary/20 to-accent/10 rounded-xl flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-110">
-                    <Mail className="w-5 h-5 text-primary" />
+                  <div className="w-7 h-7 bg-gradient-to-br from-primary/20 to-accent/10 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-110">
+                    <Mail className="w-3.5 h-3.5 text-primary" />
                   </div>
                   <div className="min-w-0">
-                    <p className="text-foreground font-medium truncate">{contact.email}</p>
+                    <p className="text-foreground text-sm font-medium truncate">{contact.email}</p>
                     {contact.label && (
-                      <p className="text-sm text-muted-foreground mt-0.5">{contact.label}</p>
+                      <p className="text-xs text-muted-foreground">{contact.label}</p>
                     )}
                   </div>
                 </a>
