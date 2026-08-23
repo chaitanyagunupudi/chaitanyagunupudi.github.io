@@ -2,6 +2,18 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
+    title: 'URI Tech Day 2026',
+    event: 'URI Tech Day 2026',
+    organization: 'University of Rhode Island',
+    role: 'Speaker',
+    date: 'August 27, 2026',
+    format: 'Virtual / Hybrid · URI Tech Day Platform',
+    description:
+      'Selected presenter at URI Tech Day 2026. Final speaker setup includes the Tech Day app (access code TECHDAY2026), Zoom session hosting, moderator support, and recording release coordination. Session will cover AI, security, and cloud infrastructure topics for the URI technology community.',
+    url: 'https://web.uri.edu/techday/',
+    upcoming: true,
+  },
+  {
     title: "Securing Artificial Intelligence Infrastructure in the Era of Autonomous Systems",
     event: 'EDUCAUSE Annual Conference 2026',
     organization: 'EDUCAUSE',
