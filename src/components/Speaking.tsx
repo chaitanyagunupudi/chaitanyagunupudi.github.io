@@ -2,15 +2,15 @@ import { Mic, Calendar, ExternalLink, Building, Video } from 'lucide-react';
 
 const talks = [
   {
-    title: 'URI Tech Day 2026',
+    title: 'Confidence-Aware AI in Higher Ed: Practical Design for Trustworthy Campus Systems',
     event: 'URI Tech Day 2026',
     organization: 'University of Rhode Island',
     role: 'Speaker',
-    date: 'August 27, 2026',
+    date: 'August 27, 2026 · 10:30–10:55 AM EDT',
     format: 'Virtual / Hybrid · URI Tech Day Platform',
     description:
-      'Selected presenter at URI Tech Day 2026. Final speaker setup includes the Tech Day app (access code TECHDAY2026), Zoom session hosting, moderator support, and recording release coordination. Session will cover AI, security, and cloud infrastructure topics for the URI technology community.',
-    url: 'https://web.uri.edu/techday/',
+      'Selected presenter at URI Tech Day 2026. Session covers confidence-aware design patterns for AI systems deployed in higher education — including uncertainty quantification, human-in-the-loop guardrails, and failure-mode mitigation strategies to keep student-facing and administrative AI systems safe when models are wrong. Final speaker setup includes the Tech Day app (access code TECHDAY2026), Zoom session hosting, moderator support, and recording release coordination.',
+    url: 'https://its.uri.edu/tls/tech-day/',
     upcoming: true,
   },
   {
