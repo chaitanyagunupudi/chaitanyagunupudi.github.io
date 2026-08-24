@@ -5,4 +5,3 @@
 ## Pages
 
 - [Portfolio](/): Bio, experience, publications, patents, open-source work, certifications, speaking engagements, and contact information.
-- [Activity Calendar](/calendar): Timeline of talks, publications, milestones, and speaking engagements.
