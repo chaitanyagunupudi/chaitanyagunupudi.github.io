@@ -14,6 +14,18 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'From Manual Chaos to Autonomous Identity: AI-Driven Certificate Lifecycle Management at Scale and the Post-Quantum Deadline Every IAM Team Is Already Behind On',
+    event: 'Identity Week America 2026',
+    organization: 'Terrapinn',
+    role: 'Speaker',
+    date: 'September 3, 2026 · 3:00–3:20 PM',
+    format: 'In-Person · Walter E. Washington Convention Center, Hall D, Washington, D.C.',
+    description:
+      'A practitioner\'s account of deploying AI-driven certificate lifecycle automation across 8,707 TLS certificates, 153 domains, and 39 departments serving 40,000+ users — achieving a 64% reduction in helpdesk tickets and zero certificate-related outages since deployment. The session also addresses the post-quantum cryptography mandate under Executive Order 14412 and the NIST FIPS 203/204/205 transition, covering crypto-agile architecture and why AI-driven certificate management is the only operationally realistic path to post-quantum migration at scale.',
+    url: 'https://www.terrapinn.com/exhibition/identity-week-america/speaker-chaitanya-GUNUPUDI.stm',
+    upcoming: true,
+  },
+  {
     title: "Securing Artificial Intelligence Infrastructure in the Era of Autonomous Systems",
     event: 'EDUCAUSE Annual Conference 2026',
     organization: 'EDUCAUSE',
