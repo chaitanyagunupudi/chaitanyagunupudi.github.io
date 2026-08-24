@@ -13,8 +13,6 @@ const navLinks = [
   { name: 'Open Source', href: '#opensource' },
   { name: 'Certifications', href: '#certifications' },
   { name: 'News/Talks', href: '#news' },
-  { name: 'Calendar', href: '/calendar' },
-  { name: 'Outreach', href: '/outreach' },
   { name: 'Contact', href: '#contact' },
 ];
 
