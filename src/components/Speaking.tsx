@@ -37,16 +37,16 @@ const talks = [
     url: 'https://events.educause.edu/annual-conference/attend/in-person-conference-registration',
     upcoming: true,
   },
-  {
-    title: 'AI and the Liberal Arts Symposium 2026',
+{
+    title: "The Engineer's Paradox: Why Building AI Systems Made Me Argue Harder for the Liberal Arts",
     event: 'AI and the Liberal Arts Symposium',
     organization: 'Connecticut College',
-    role: 'Speaker/Presenter',
-    date: 'October 16–17, 2026',
-    format: 'In-Person · Connecticut College, New London, CT',
+    role: 'Speaker',
+    date: 'October 17, 2026 · 10:20–11:20 AM EDT',
+    format: 'In-Person · Blaustein 208, Connecticut College, New London, CT',
     description:
-      'Invited speaker at the 2026 AI and the Liberal Arts Symposium hosted by Connecticut College, exploring the intersection of artificial intelligence with liberal arts scholarship, teaching, and research across disciplines.',
-    url: 'https://ailiberalarts.digital.conncoll.edu/',
+      'Seven years of designing enterprise cloud and AI platforms for higher education and healthcare has produced an unexpected conviction: the more capable these systems become, the more indispensable the liberal arts skills they cannot replicate. This session names the paradox directly — the tools that automate writing also raise the bar on judgment about what should be written, and the models that summarize at scale make source criticism a survival skill, not a humanities luxury. Drawing on three production case studies — advising, hiring, and public communication — the talk traces where AI fails, why it fails in those specific places, and how that maps onto the disciplinary strengths of a liberal arts curriculum. Participants leave with a shared vocabulary for talking to students and employers about the work AI cannot do and the work it makes more valuable.',
+    url: 'https://aiandtheliberalarts.sched.com/list/simple',
     upcoming: true,
   },
   {
