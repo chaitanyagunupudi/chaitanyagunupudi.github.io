@@ -8,7 +8,7 @@ const stats = [
   { icon: BookText, value: '9+', label: 'Peer-Reviewed Publications' },
   { icon: Mic, value: '5+', label: 'Invited Talks & Sessions' },
   { icon: FileCheck, value: '4', label: 'Books & Patents' },
-  { icon: Users, value: '6', label: 'Professional Memberships' },
+  { icon: Users, value: '7', label: 'Professional Memberships' },
 ];
 
 const certifications = [
@@ -72,8 +72,21 @@ export const About = () => {
                 rel="noopener noreferrer"
                 className="text-primary font-medium hover:underline"
               >
-                team
+              team
               </a>.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed">
+              Currently a Research Group Member in the{' '}
+              <a
+                href="https://www.caidp.org/global-academic-network/ai-policy-clinic/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary font-medium hover:underline"
+              >
+                CAIDP Fall 2026 AI Policy Clinic
+              </a>
+              {' '}— working at the intersection of AI governance, digital policy, and responsible innovation with the Center for AI and Digital Policy.
             </p>
           </div>
 
