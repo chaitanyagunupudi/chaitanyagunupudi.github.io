@@ -67,6 +67,8 @@ const events: CalendarEvent[] = [
   { date: '2026-10-26', title: 'Internet2 TechEX26 — Presenter', category: 'talk', description: 'Presenting "AI That Supports Research, Not Just Administration" at Internet2 Technology Exchange 2026', time: 'Oct 26–30 · Minneapolis, MN' },
   { date: '2026-10-28', title: 'Internet2 TechEX26 — Poster Social', category: 'talk', description: 'Poster accepted for the 2026 Internet2 Technology Exchange; featured during the Poster Social event at the meeting venue', time: '5:00–6:00 PM · Minneapolis, MN' },
   { date: '2026-11-16', title: 'BrainStorm Poconos 2026 — Speaker', category: 'talk', description: 'Session: "AI-Assisted Certificate and Identity Operations: A Production Case Study" at BrainStorm K-20 Poconos 2026 (Nov 15–17, 2026)', time: '1:15–2:15 PM · Kalahari Resort & Convention Center, Pocono Manor, PA' },
+  { date: '2026-09-07', title: 'CAIDP Fall 2026 AI Policy Clinic — Semester Start', category: 'research', description: 'Research Group Member in the Center for AI and Digital Policy Fall 2026 AI Policy Clinic cohort (Sept 7 – Nov 27, 2026).' },
+  { date: '2026-11-27', title: 'CAIDP Fall 2026 AI Policy Clinic — Semester End', category: 'research', description: 'Final day of the CAIDP Fall 2026 AI Policy Clinic Research Group semester.' },
 ];
 
 
