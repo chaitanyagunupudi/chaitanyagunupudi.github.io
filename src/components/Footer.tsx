@@ -22,6 +22,13 @@ export const Footer = () => {
             </span>
           </div>
           
+          {/* Quick links */}
+          <nav aria-label="Footer" className="flex items-center gap-4 text-sm text-muted-foreground">
+            <Link to="/calendar" className="hover:text-primary transition-colors">Calendar</Link>
+            <span className="w-1 h-1 rounded-full bg-muted-foreground/50" />
+            <Link to="/outreach" className="hover:text-primary transition-colors">Outreach</Link>
+          </nav>
+
           {/* Copyright */}
           <p className="text-sm text-muted-foreground text-center">
             © {currentYear} Chaitanya Gunupudi. All rights reserved.
