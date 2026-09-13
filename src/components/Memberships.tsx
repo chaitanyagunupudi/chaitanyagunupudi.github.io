@@ -50,6 +50,14 @@ const memberships = [
     memberSince: '2026',
     website: 'https://www.aicollective.com/chapters/silverspring-md',
   },
+  {
+    organization: 'CAIDP',
+    fullName: 'Center for AI and Digital Policy',
+    role: 'Research Group Member — Fall 2026 AI Policy Clinic',
+    description: 'Admitted to the Fall 2026 AI Policy Clinic Research Group, joining a global network of more than 2,000 policy advocates across 130 countries. The program focuses on AI governance, the EU AI Act, democratic values, data protection, fairness, and human-rights-centered technology policy.',
+    memberSince: '2026',
+    website: 'https://www.caidp.org',
+  },
 ];
 
 type ActivityCategory = 'review' | 'hackathon';
