@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Leaf, Heart } from 'lucide-react';
 
 export const Footer = () => {
