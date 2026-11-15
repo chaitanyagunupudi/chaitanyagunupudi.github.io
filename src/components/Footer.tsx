@@ -24,6 +24,8 @@ export const Footer = () => {
           
           {/* Quick links */}
           <nav aria-label="Footer" className="flex items-center gap-4 text-sm text-muted-foreground">
+            <Link to="/blog" className="hover:text-primary transition-colors">Blog</Link>
+            <span className="w-1 h-1 rounded-full bg-muted-foreground/50" />
             <Link to="/calendar" className="hover:text-primary transition-colors">Calendar</Link>
             <span className="w-1 h-1 rounded-full bg-muted-foreground/50" />
             <Link to="/outreach" className="hover:text-primary transition-colors">Outreach</Link>

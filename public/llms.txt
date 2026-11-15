@@ -5,3 +5,4 @@
 ## Pages
 
 - [Portfolio](/): Bio, experience, publications, patents, open-source work, certifications, speaking engagements, and contact information.
+- [Blog](/blog): Writing on AI, cloud engineering, research, and community events.
