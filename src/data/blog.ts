@@ -96,6 +96,8 @@ export const blogPosts: BlogPost[] = [
       where: 'Suite 3, Kalahari Resort & Convention Center, Pocono Manor, PA',
       organizer: 'BrainStorm Poconos 2026 · Educational Technology Conference',
       kind: 'talk',
+      rsvpUrl: 'https://web.cvent.com/event/fdf8b126-c699-40aa-bc28-01d590ea5fa8/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce',
+      rsvpLabel: 'View conference agenda',
       badge: { label: 'Speaker', logo: '/logos/brainstorm-color.png', logoAlt: 'BrainStorm' },
     },
     content: [
