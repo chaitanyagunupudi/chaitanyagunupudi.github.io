@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowDownUp, CalendarDays, PenLine } from 'lucide-react';
 import { SubpageHeader } from '@/components/SubpageHeader';
 import { Footer } from '@/components/Footer';
-import { blogPosts, formatPostDate, isUpcoming, parsePostDate, readingMinutes } from '@/data/blog';
+import { blogPosts, formatPostDate, isUpcoming, postsInOrder, readingMinutes } from '@/data/blog';
 
 const Blog = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -18,11 +18,8 @@ const Blog = () => {
   }, []);
 
   const posts = useMemo(() => {
-    const filtered = activeTag ? blogPosts.filter((post) => post.tags.includes(activeTag)) : blogPosts;
-    return [...filtered].sort((a, b) => {
-      const diff = parsePostDate(a.date).getTime() - parsePostDate(b.date).getTime();
-      return oldestFirst ? diff : -diff;
-    });
+    const filtered = activeTag ? postsInOrder.filter((post) => post.tags.includes(activeTag)) : postsInOrder;
+    return oldestFirst ? filtered : [...filtered].reverse();
   }, [activeTag, oldestFirst]);
 
   const updateParam = (key: string, value: string | null) => {
@@ -105,9 +102,15 @@ const Blog = () => {
                   <time dateTime={post.date}>{formatPostDate(post.date)}</time>
                   <span aria-hidden>·</span>
                   <span>{readingMinutes(post)} min read</span>
+                  {post.event?.badge && (
+                    <span className="inline-flex items-center gap-2 pl-2.5 pr-3 py-1 rounded-full bg-white border border-border text-foreground font-semibold uppercase tracking-wider text-[10px]">
+                      <img src={post.event.badge.logo} alt={post.event.badge.logoAlt} width={160} height={41} className="h-5 w-auto" />
+                      {post.event.badge.label}
+                    </span>
+                  )}
                   {post.event && isUpcoming(post.event) && (
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-accent/15 text-accent font-medium">
-                      <CalendarDays className="w-3 h-3" /> Upcoming event
+                      <CalendarDays className="w-3 h-3" /> Upcoming {post.event.kind ?? 'event'}
                     </span>
                   )}
                 </div>

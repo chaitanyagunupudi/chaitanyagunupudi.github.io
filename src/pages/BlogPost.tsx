@@ -1,17 +1,21 @@
 import { Helmet } from 'react-helmet-async';
 import { Link, useParams } from 'react-router-dom';
-import { CalendarDays, ExternalLink, MapPin, Users } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CalendarDays, ExternalLink, MapPin, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SubpageHeader } from '@/components/SubpageHeader';
 import { Footer } from '@/components/Footer';
-import { blogPosts, formatPostDate, isUpcoming, readingMinutes } from '@/data/blog';
+import { AUTHOR, formatPostDate, isUpcoming, postsInOrder, readingMinutes } from '@/data/blog';
 import NotFound from './NotFound';
 
 const BlogPost = () => {
   const { slug } = useParams();
-  const post = blogPosts.find((p) => p.slug === slug);
+  const index = postsInOrder.findIndex((p) => p.slug === slug);
+  const post = postsInOrder[index];
 
   if (!post) return <NotFound />;
+
+  const prev = postsInOrder[index - 1];
+  const next = postsInOrder[index + 1];
 
   const url = `https://chaitanyagunupudi.xyz/blog/${post.slug}`;
   const upcoming = post.event ? isUpcoming(post.event) : false;
@@ -34,6 +38,8 @@ const BlogPost = () => {
         <article>
           <header className="mb-8">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground mb-3">
+              <span>By {AUTHOR}</span>
+              <span aria-hidden>·</span>
               <time dateTime={post.date}>{formatPostDate(post.date)}</time>
               <span aria-hidden>·</span>
               <span>{readingMinutes(post)} min read</span>
@@ -54,8 +60,22 @@ const BlogPost = () => {
 
           {post.event && (
             <aside className="card-organic p-5 mb-8" aria-label="Event details">
+              {post.event.badge && (
+                <div className="flex items-center justify-between gap-4 rounded-xl bg-white border border-border px-5 py-4 mb-5">
+                  <img
+                    src={post.event.badge.logo}
+                    alt={post.event.badge.logoAlt}
+                    width={160}
+                    height={41}
+                    className="h-10 w-auto"
+                  />
+                  <span className="px-3 py-1 rounded-full bg-foreground text-background text-xs font-semibold uppercase tracking-[0.2em]">
+                    {post.event.badge.label}
+                  </span>
+                </div>
+              )}
               <p className="text-xs font-medium uppercase tracking-wide text-accent mb-3">
-                {upcoming ? 'Upcoming event' : 'Past event'}
+                {upcoming ? 'Upcoming' : 'Past'} {post.event.kind ?? 'event'}
               </p>
               <ul className="space-y-2 text-sm mb-4">
                 <li className="flex gap-2.5">
@@ -68,14 +88,14 @@ const BlogPost = () => {
                 </li>
                 <li className="flex gap-2.5">
                   <Users className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                  <span>Hosted by {post.event.host}</span>
+                  <span>{post.event.organizer}</span>
                 </li>
               </ul>
-              {upcoming && (
+              {upcoming && post.event.rsvpUrl && (
                 <>
                   <Button asChild className="gap-2">
                     <a href={post.event.rsvpUrl} target="_blank" rel="noopener noreferrer">
-                      Request to join on Luma <ExternalLink className="w-4 h-4" />
+                      {post.event.rsvpLabel ?? 'Register'} <ExternalLink className="w-4 h-4" />
                     </a>
                   </Button>
                   {post.event.rsvpNote && (
@@ -106,6 +126,29 @@ const BlogPost = () => {
             })}
           </div>
         </article>
+
+        {(prev || next) && (
+          <nav aria-label="More posts" className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-14 pt-8 border-t border-border">
+            {prev ? (
+              <Link to={`/blog/${prev.slug}`} className="group block">
+                <span className="flex items-center gap-1 text-xs text-muted-foreground mb-1">
+                  <ArrowLeft className="w-3 h-3" /> Previous
+                </span>
+                <span className="font-display font-semibold group-hover:text-primary transition-colors">{prev.title}</span>
+              </Link>
+            ) : (
+              <span />
+            )}
+            {next && (
+              <Link to={`/blog/${next.slug}`} className="group block sm:text-right">
+                <span className="flex items-center sm:justify-end gap-1 text-xs text-muted-foreground mb-1">
+                  Next <ArrowRight className="w-3 h-3" />
+                </span>
+                <span className="font-display font-semibold group-hover:text-primary transition-colors">{next.title}</span>
+              </Link>
+            )}
+          </nav>
+        )}
       </main>
 
       <Footer />
