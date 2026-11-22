@@ -4,8 +4,17 @@ import { ArrowLeft, ArrowRight, CalendarDays, ExternalLink, MapPin, Users } from
 import { Button } from '@/components/ui/button';
 import { SubpageHeader } from '@/components/SubpageHeader';
 import { Footer } from '@/components/Footer';
-import { AUTHOR, formatPostDate, isUpcoming, postsInOrder, readingMinutes } from '@/data/blog';
+import { AUTHOR, type BlogBadge, formatPostDate, isUpcoming, postsInOrder, readingMinutes } from '@/data/blog';
 import NotFound from './NotFound';
+
+const RoleBadge = ({ badge, className = '' }: { badge: BlogBadge; className?: string }) => (
+  <div className={`flex items-center justify-between gap-4 rounded-xl bg-white border border-border px-5 py-4 ${className}`}>
+    <img src={badge.logo} alt={badge.logoAlt} width={badge.logoWidth} height={badge.logoHeight} className="h-10 w-auto min-w-0" />
+    <span className="px-3 py-1 rounded-full bg-foreground text-background text-xs font-semibold uppercase tracking-[0.2em] text-center">
+      {badge.label}
+    </span>
+  </div>
+);
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -58,22 +67,20 @@ const BlogPost = () => {
             </div>
           </header>
 
+          {!post.event && post.badge && (
+            <aside className="card-organic p-5 mb-8" aria-label="Role">
+              <RoleBadge badge={post.badge} />
+              {post.badge.details?.map((line, i) => (
+                <p key={line} className={i === 0 ? 'text-sm font-medium mt-4' : 'text-sm text-muted-foreground mt-2'}>
+                  {line}
+                </p>
+              ))}
+            </aside>
+          )}
+
           {post.event && (
             <aside className="card-organic p-5 mb-8" aria-label="Event details">
-              {post.event.badge && (
-                <div className="flex items-center justify-between gap-4 rounded-xl bg-white border border-border px-5 py-4 mb-5">
-                  <img
-                    src={post.event.badge.logo}
-                    alt={post.event.badge.logoAlt}
-                    width={160}
-                    height={41}
-                    className="h-10 w-auto"
-                  />
-                  <span className="px-3 py-1 rounded-full bg-foreground text-background text-xs font-semibold uppercase tracking-[0.2em]">
-                    {post.event.badge.label}
-                  </span>
-                </div>
-              )}
+              {post.badge && <RoleBadge badge={post.badge} className="mb-5" />}
               <p className="text-xs font-medium uppercase tracking-wide text-accent mb-3">
                 {upcoming ? 'Upcoming' : 'Past'} {post.event.kind ?? 'event'}
               </p>

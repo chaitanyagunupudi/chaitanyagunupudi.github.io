@@ -16,8 +16,18 @@ export interface BlogEvent {
   rsvpUrl?: string;
   rsvpLabel?: string;
   rsvpNote?: string;
-  /** Role badge with the event's official logo (color version, for light backgrounds). */
-  badge?: { label: string; logo: string; logoAlt: string };
+}
+
+/** Role badge with an organization's official logo (color version, for light backgrounds). */
+export interface BlogBadge {
+  label: string;
+  logo: string;
+  logoAlt: string;
+  /** Intrinsic logo size, used for width/height attributes. */
+  logoWidth: number;
+  logoHeight: number;
+  /** Optional context lines shown under the badge on the post page (non-event posts only). */
+  details?: string[];
 }
 
 export interface BlogPost {
@@ -27,6 +37,7 @@ export interface BlogPost {
   date: string;
   tags: string[];
   excerpt: string;
+  badge?: BlogBadge;
   event?: BlogEvent;
   content: BlogBlock[];
 }
@@ -97,9 +108,9 @@ export const blogPosts: BlogPost[] = [
       organizer: 'BrainStorm Poconos 2026 · Educational Technology Conference',
       kind: 'talk',
       rsvpUrl: 'https://web.cvent.com/event/fdf8b126-c699-40aa-bc28-01d590ea5fa8/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce',
-      rsvpLabel: 'View conference agenda',
-      badge: { label: 'Speaker', logo: '/logos/brainstorm-color.png', logoAlt: 'BrainStorm' },
+      rsvpLabel: 'View session agenda',
     },
+    badge: { label: 'Speaker', logo: '/logos/brainstorm-color.png', logoAlt: 'BrainStorm', logoWidth: 160, logoHeight: 41 },
     content: [
       {
         type: 'p',
@@ -137,6 +148,133 @@ export const blogPosts: BlogPost[] = [
         type: 'p',
         text: 'If your week has a long tail of certificate and identity tickets that all look the same, come find us in Suite 3. I\'d like to hear how other teams are drawing the line between what an assistant can safely own and what still needs a person.',
       },
+    ],
+  },
+  {
+    slug: 'caidp-ai-policy-clinic',
+    title: 'Twelve Weeks, One Country, and a Lot of Wednesday Nights: My CAIDP AI Policy Clinic Story',
+    date: '2026-11-21',
+    tags: ['AI policy', 'learning', 'personal'],
+    excerpt:
+      'A cloud engineer\'s personal account of the Fall 2026 CAIDP AI Policy Clinic: Subgroup 02, the Brazil country report, and what changed along the way.',
+    badge: {
+      label: 'Research Group Member',
+      logo: '/logos/caidp-color.png',
+      logoAlt: 'Center for AI and Digital Policy',
+      logoWidth: 560,
+      logoHeight: 161,
+      details: [
+        'Center for AI and Digital Policy · AI Policy Clinic · Aug 2026 – Present',
+        'The CAIDP AI Policy Clinic is an intensive, interdisciplinary, semester-long course established to teach future leaders AI policy analysis, research, and evaluation.',
+      ],
+    },
+    content: [
+      {
+        type: 'p',
+        text: 'It\'s Saturday night. The final exam window closes tomorrow at noon, and my Statement of Professional Ethics for AI Policy is already signed and uploaded. Before the semester officially ends, I want to write down how it actually went.',
+      },
+      { type: 'h2', text: '"We are happy to inform you…"' },
+      {
+        type: 'p',
+        text: 'The acceptance email came in late on a Saturday in July. I\'m an IT platform engineer. My normal week is cloud infrastructure, Kubernetes, security controls and keeping research systems running. I applied to the CAIDP AI Policy Clinic because I kept seeing AI rules come up in my work and realized I didn\'t actually understand where they came from.',
+      },
+      {
+        type: 'p',
+        text: 'I saved the email as a PDF the next day. It\'s still in my Drive, which tells you how much it meant to me.',
+      },
+      { type: 'h2', text: 'Subgroup 02' },
+      {
+        type: 'p',
+        text: 'On September 1 the onboarding pack arrived: a Welcome Pack, a 12-week syllabus, and one line that would shape my whole semester: "You have been assigned to Subgroup #02."',
+      },
+      {
+        type: 'p',
+        text: 'That Saturday, September 5, we had our subgroup onboarding call. Two days later, on Monday, September 7 at 10 a.m., the first lecture started.',
+      },
+      {
+        type: 'p',
+        text: 'My first assignment was to read and sign CAIDP\'s LLM Best Practices. Starting a policy course by agreeing to rules about how I\'d use AI tools felt fitting.',
+      },
+      { type: 'h2', text: 'The Wednesday-night rule' },
+      {
+        type: 'p',
+        text: 'Two live sessions a week (Monday lectures and Friday breakouts) were manageable. Everything else had to fit around a full-time job.',
+      },
+      {
+        type: 'p',
+        text: 'So I made myself a rule and put it on my calendar: "CAIDP – Assignment [Mandatory]," every Wednesday, 9:30 to 11 p.m. It repeated all semester, from September through November. Some weeks that slot covered most of the work. Other weeks it was where I started something I finished on Thursday morning before the noon deadline.',
+      },
+      {
+        type: 'p',
+        text: 'If I had one piece of advice for anyone working full-time and taking the clinic, it would be this: schedule your study time in advance, and treat it like an on-call shift.',
+      },
+      { type: 'h2', text: 'Learning who makes policy' },
+      {
+        type: 'p',
+        text: 'Around week six, our assignment was about AI policymakers, both individuals and institutions. This was the point where policy stopped feeling abstract to me.',
+      },
+      {
+        type: 'p',
+        text: 'As engineers we usually picture "regulation" as a single requirements document. In reality it\'s courts, ministries, data protection authorities, legislators and international bodies, each with its own mandate and each moving at its own speed. Once I could name who did what, the readings started to connect.',
+      },
+      { type: 'h2', text: 'Team Brazil' },
+      {
+        type: 'p',
+        text: 'The second half of the semester was all about the country report, our team\'s update to Brazil\'s entry in the CAIDP AI Index. I worked on it with Laura, Jill and Chebet.',
+      },
+      {
+        type: 'p',
+        text: 'Our job was to find the five most significant AI policy developments in Brazil between March and November 2026 and work out what they meant for Brazil\'s twelve Index metrics. The deadlines came quickly:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Oct 29: Draft 1, the five key points',
+          'Nov 5: In-line edits',
+          'Nov 14: Final country report signed off and uploaded',
+        ],
+      },
+      { type: 'p', text: 'I took on three of the five key points:' },
+      {
+        type: 'ul',
+        items: [
+          'Law 15.487 (August 6). Brazil extended child sexual abuse offences to AI-generated material, including images of fictional children. It\'s a clear example of a law closing a gap that only exists because of generative AI.',
+          'The Electoral Court\'s deepfake clarification (September 1). This one taught me the most about policy analysis. It\'s easy to treat it as a new ban, but it\'s really an interpretation of an existing rule. Our first key point (Laura\'s) covered Resolution 23.755, the actual prohibition on new AI-generated candidate content around elections. Mine clarified how far that rule reaches. I had to be precise about what had changed and what hadn\'t, and engineers know how much that matters.',
+          'REDATA (September 15). This is the closest to my own work: a tax-incentive regime for datacentre services, including AI training and inference, with conditions on renewable or low-emission power and water efficiency. I\'ve spent years building and running infrastructure, and seeing a government turn datacentre sustainability into policy made the connection between my job and AI governance very concrete.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Then came the scoring. As a team, we argued that Brazil\'s national AI strategy (EBIA) clearly commits to the rule of law, fairness, accountability, transparency and human rights, so Q8 should move from "P" to "Y". That would bring Brazil to 9 out of 12 and move it from Tier III to Tier II. We kept the other scores where they were. Brazil has made real progress, but enforceable safeguards, a general right to algorithmic transparency and a national AI regulatory framework are all still missing.',
+      },
+      {
+        type: 'p',
+        text: 'That restraint was the most important lesson for me. It would have been easy to reward every new law with a higher score. Being disciplined about it, and only upgrading where the evidence actually supported it, is what makes an index credible.',
+      },
+      { type: 'h2', text: 'What I\'m taking back to my day job' },
+      {
+        type: 'ul',
+        items: [
+          '"Partial" is an honest answer. Some of our Brazil scores stayed at P for good reasons. I want to use the same honesty when we assess our own systems\' security or compliance.',
+          'Definitions matter. "Deepfake," "electoral propaganda," "independent oversight." Changing one word can change the scope of a rule. It\'s the same as a badly scoped IAM policy.',
+          'Infrastructure is policy. REDATA showed me that the datacentres and compute people like me run are now governed directly.',
+          'Engineers belong in these conversations. Not to take them over, but to explain how things actually work before rules get written around assumptions.',
+        ],
+      },
+      { type: 'h2', text: 'Where things stand' },
+      {
+        type: 'p',
+        text: 'On November 19 I received the email confirming I\'d met the coursework requirements to sit the final certification exam. The exam window runs until tomorrow at noon. The last session is next Friday, and graduation is Monday, November 30.',
+      },
+      {
+        type: 'p',
+        text: 'Whatever the result, I\'ve done the work: Subgroup 02, three key points on Brazil, a signed-off country report, a signed ethics statement, and a lot of Wednesday nights.',
+      },
+      {
+        type: 'p',
+        text: 'Thank you to the CAIDP Teaching Fellows, our Team Leaders, everyone in Subgroup 02, and Team Brazil: Laura, Jill and Chebet. It was a privilege to work with you.',
+      },
+      { type: 'p', text: '— Chaitanya' },
     ],
   },
 ];

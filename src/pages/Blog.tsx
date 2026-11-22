@@ -102,10 +102,10 @@ const Blog = () => {
                   <time dateTime={post.date}>{formatPostDate(post.date)}</time>
                   <span aria-hidden>·</span>
                   <span>{readingMinutes(post)} min read</span>
-                  {post.event?.badge && (
+                  {post.badge && (
                     <span className="inline-flex items-center gap-2 pl-2.5 pr-3 py-1 rounded-full bg-white border border-border text-foreground font-semibold uppercase tracking-wider text-[10px]">
-                      <img src={post.event.badge.logo} alt={post.event.badge.logoAlt} width={160} height={41} className="h-5 w-auto" />
-                      {post.event.badge.label}
+                      <img src={post.badge.logo} alt={post.badge.logoAlt} width={post.badge.logoWidth} height={post.badge.logoHeight} className="h-5 w-auto" />
+                      {post.badge.label}
                     </span>
                   )}
                   {post.event && isUpcoming(post.event) && (
