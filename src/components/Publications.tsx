@@ -3,6 +3,22 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'AI-Driven Student Services Chatbot with Adaptive Learning',
+    journal: 'Journal of Current Research in Engineering and Science (JCRES), Volume 9, Issue 1, January 2026, Paper Number 21',
+    publisher: 'JCRES',
+    type: 'Research Paper',
+    description: 'Presents an intelligent student services chatbot that combines rule-based precision with a BERT model fine-tuned for educational queries, unifying information retrieval, a professor directory, student–faculty communication, and feedback collection behind FERPA-aligned security (OAuth 2.0, encryption, attribute-based access control, audit logging). A six-month pilot across three departments with 1,500 students and 200 faculty reached a 92% query resolution rate, 95% intent classification accuracy, and 88% user satisfaction, and cut administrative email volume by 67%.',
+    year: '2026',
+    month: 'January',
+    volume: 'Volume 9, Issue 1',
+    pages: 'Paper No. 21',
+    authors: 'Chaitanya Gunupudi, Prem Suhas Tamanna',
+    issn: '2581-611X',
+    keywords: ['Chatbot Systems', 'AI', 'Machine Learning', 'Educational Technology'],
+    url: 'https://www.psvpec.in/jcres/2026_1/A21.pdf',
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'Real-Time Explainable Multimodal ML for Clinical Decision Intelligence: A Hybrid Supervised–Unsupervised CDSS Framework',
     journal: 'International Journal of Drug Delivery Technology (IJDDT), Vol. 16, Issue 16s, 2026',
     publisher: 'IJDDT',

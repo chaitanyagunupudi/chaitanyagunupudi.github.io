@@ -9,7 +9,7 @@ import NotFound from './NotFound';
 
 const RoleBadge = ({ badge, className = '' }: { badge: BlogBadge; className?: string }) => (
   <div className={`flex items-center justify-between gap-4 rounded-xl bg-white border border-border px-5 py-4 ${className}`}>
-    <img src={badge.logo} alt={badge.logoAlt} width={badge.logoWidth} height={badge.logoHeight} className="h-10 w-auto min-w-0" />
+    <img src={badge.logo} alt={badge.logoAlt} width={badge.logoWidth} height={badge.logoHeight} className="h-10 w-auto min-w-0 object-contain object-left" />
     <span className="px-3 py-1 rounded-full bg-foreground text-background text-xs font-semibold uppercase tracking-[0.2em] text-center">
       {badge.label}
     </span>
@@ -67,7 +67,7 @@ const BlogPost = () => {
             </div>
           </header>
 
-          {!post.event && post.badge && (
+          {!post.event && !post.publication && post.badge && (
             <aside className="card-organic p-5 mb-8" aria-label="Role">
               <RoleBadge badge={post.badge} />
               {post.badge.details?.map((line, i) => (
@@ -75,6 +75,24 @@ const BlogPost = () => {
                   {line}
                 </p>
               ))}
+            </aside>
+          )}
+
+          {post.publication && (
+            <aside className="card-organic p-5 mb-8" aria-label="Publication details">
+              {post.badge && <RoleBadge badge={post.badge} className="mb-5" />}
+              <p className="text-xs font-medium uppercase tracking-wide text-accent mb-3">Published paper</p>
+              <p className="text-sm font-medium mb-2">{post.publication.venue}</p>
+              <ul className="space-y-1 text-sm text-muted-foreground mb-4">
+                {post.publication.authors.map((author) => (
+                  <li key={author}>{author}</li>
+                ))}
+              </ul>
+              <Button asChild className="gap-2">
+                <a href={post.publication.url} target="_blank" rel="noopener noreferrer">
+                  {post.publication.urlLabel ?? 'Read the paper'} <ExternalLink className="w-4 h-4" />
+                </a>
+              </Button>
             </aside>
           )}
 

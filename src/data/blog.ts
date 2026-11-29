@@ -30,6 +30,16 @@ export interface BlogBadge {
   details?: string[];
 }
 
+/** Citation card for posts about a published paper. */
+export interface BlogPublication {
+  /** Journal or venue, e.g. "Journal name · Vol. 9, Issue 1, January 2026 · Paper No. 21". */
+  venue: string;
+  /** One line per author, with affiliation. */
+  authors: string[];
+  url: string;
+  urlLabel?: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -39,6 +49,7 @@ export interface BlogPost {
   excerpt: string;
   badge?: BlogBadge;
   event?: BlogEvent;
+  publication?: BlogPublication;
   content: BlogBlock[];
 }
 
@@ -275,6 +286,96 @@ export const blogPosts: BlogPost[] = [
         text: 'Thank you to the CAIDP Teaching Fellows, our Team Leaders, everyone in Subgroup 02, and Team Brazil: Laura, Jill and Chebet. It was a privilege to work with you.',
       },
       { type: 'p', text: '— Chaitanya' },
+    ],
+  },
+  {
+    slug: 'ai-driven-student-services-chatbot-jcres',
+    title: 'New Paper: An AI-Driven Student Services Chatbot with Adaptive Learning',
+    date: '2026-11-29',
+    tags: ['research', 'AI', 'higher education'],
+    excerpt:
+      'Our paper in JCRES (Vol. 9, Issue 1) describes a student services chatbot piloted across three departments with 1,500 students and 200 faculty over six months, and what changed as it learned from use.',
+    badge: {
+      label: 'Author',
+      logo: '/logos/jcres-banner.png',
+      logoAlt: 'Journal of Current Research in Engineering and Science (JCRES)',
+      logoWidth: 1128,
+      logoHeight: 153,
+    },
+    publication: {
+      venue: 'Journal of Current Research in Engineering and Science (JCRES) · ISSN 2581-611X · Volume 9, Issue 1, January 2026 · Paper Number 21',
+      authors: [
+        'Chaitanya Gunupudi · University of Maryland, College Park, USA',
+        'Prem Suhas Tamanna · Brukes America, Chicago, USA',
+      ],
+      url: 'https://www.psvpec.in/jcres/2026_1/A21.pdf',
+      urlLabel: 'Read the paper (PDF)',
+    },
+    content: [
+      {
+        type: 'p',
+        text: 'My paper with Prem Suhas Tamanna, "AI-Driven Student Services Chatbot with Adaptive Learning," is published in JCRES, Volume 9, Issue 1 (January 2026), as Paper Number 21.',
+      },
+      {
+        type: 'p',
+        text: 'The starting point is a problem anyone who has worked at a university will recognize. Students expect instant answers, the way they get them from commercial apps. But the answers they need sit in student information systems, learning management systems, faculty directories and people\'s inboxes, and most of it is only reachable during office hours. The same questions arrive again and again, and staff spend their days answering them by email.',
+      },
+      { type: 'h2', text: 'What we built' },
+      {
+        type: 'p',
+        text: 'Rather than another FAQ bot, we wanted one assistant that handles the four things students most often need help with:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Information retrieval: records, academic progress, course schedules and enrollment.',
+          'A professor directory: profiles, office hours, research interests and contact details.',
+          'Student–faculty communication: routing routine messages and handing complex issues to a person.',
+          'Feedback collection: gathering and automatically categorizing feedback so it can drive improvements.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Under the hood it\'s a hybrid design: rule-based handling where precision matters and a BERT model fine-tuned for educational queries for understanding intent and context across a multi-turn conversation. The stack is a Flask REST backend, Hugging Face Transformers, PostgreSQL and Redis, Kafka for message processing and a React front end, running on auto-scaling AWS EC2. It connects to university systems through SIS and LMS APIs, email and single sign-on.',
+      },
+      { type: 'h2', text: 'Security first' },
+      {
+        type: 'p',
+        text: 'A chatbot that can read student records is only useful if it is safe. The system uses a three-tier security architecture designed around FERPA and institutional policy: OAuth 2.0, end-to-end encryption, attribute-based access control for sensitive data, sessions that time out automatically, and an audit trail of every access for compliance review.',
+      },
+      { type: 'h2', text: 'The pilot' },
+      {
+        type: 'p',
+        text: 'We piloted the assistant in three departments, Computer Science, Business Administration and Engineering, with 1,500 students and 200 faculty over six months. The rollout was staged: a four-week beta with 50 students and 10 faculty, a department-wide rollout in weeks 5–12, then all three departments in weeks 13–24.',
+      },
+      {
+        type: 'p',
+        text: 'The "adaptive learning" in the title is what happened over those six months. As the system learned from real interactions and we refined the model, the numbers kept improving:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Query resolution rate rose from a 45% manual baseline to 92%.',
+          'Intent classification accuracy rose from 72% to 95%.',
+          'Average response time fell from 3.2 to 1.8 seconds.',
+          'User satisfaction rose from 65% to 88%.',
+          'Daily query volume grew from 200 to 800.',
+          'Administrative email volume dropped by 67%.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Faculty participation in the pilot departments reached 73%. The professor directory (96% resolution) and feedback submission (97%) performed best. Communication facilitation was lowest at 88%, which makes sense: interpersonal requests are where context matters most, and where the right answer is often to escalate to a human.',
+      },
+      { type: 'h2', text: 'What it can\'t do yet' },
+      {
+        type: 'p',
+        text: 'About 8% of queries still go unresolved. They are usually exceptional cases or situations the system never saw in training, the kind of question that needs human judgment or interpretation of policy. Keeping data in sync with legacy university systems in real time is still hard, too. The more than 3,000 pieces of feedback we collected point to what\'s next: multilingual support, a voice interface for accessibility, a mobile app, and proactive reminders tied to the academic calendar, so the assistant can step in before a student has to ask.',
+      },
+      {
+        type: 'p',
+        text: 'Thank you to the University of Maryland Division of IT Research Center for computational resources and research support, and to the students, faculty and staff whose feedback during the pilot shaped this work. The full paper is linked above.',
+      },
     ],
   },
 ];
