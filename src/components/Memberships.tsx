@@ -53,8 +53,8 @@ const memberships = [
   {
     organization: 'CAIDP',
     fullName: 'Center for AI and Digital Policy',
-    role: 'Research Group Member — Fall 2026 AI Policy Clinic',
-    description: 'Admitted to the Fall 2026 AI Policy Clinic Research Group, joining a global network of more than 2,000 policy advocates across 130 countries. The program focuses on AI governance, the EU AI Act, democratic values, data protection, fairness, and human-rights-centered technology policy.',
+    role: 'Research Group Member & AI Policy Certificate Graduate — Fall 2026',
+    description: 'Research Group Member in the Fall 2026 AI Policy Clinic, graduating with the CAIDP AI Policy Certificate on 30 November 2026. Part of a global network of more than 2,000 policy advocates across 130 countries. The program focuses on AI governance, the EU AI Act, democratic values, data protection, fairness, and human-rights-centered technology policy.',
     memberSince: '2026',
     website: 'https://www.caidp.org',
   },

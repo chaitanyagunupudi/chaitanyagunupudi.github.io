@@ -2,6 +2,16 @@ import { Award, Calendar, ShieldCheck, Building2, ExternalLink } from 'lucide-re
 
 const certifications = [
   {
+    title: 'AI Policy Certificate — Artificial Intelligence Policy',
+    issuer: 'Center for AI and Digital Policy (CAIDP)',
+    issuerType: 'workshop',
+    date: 'November 2026',
+    description: 'Completed the Fall 2026 CAIDP AI Policy Clinic, an intensive, interdisciplinary, semester-long course teaching policy analysis, research, evaluation, and teamwork. Topics covered AI History, AI Issues and Institutions, AI Regulation and Policy Frameworks, and Research Methods. As a Research Group Member, contributed to updates to the Artificial Intelligence and Democratic Values (AIDV) index.',
+    certificateId: '0200ffd5-42ea-4055-92bc-c1a967ec120e',
+    verifyUrl: '/certificates/caidp-ai-policy-certificate-fall-2026.pdf',
+    verifyLabel: 'View certificate',
+  },
+  {
     title: 'Proposal Reviewer 2026',
     issuer: 'EDUCAUSE',
     issuerType: 'workshop',
@@ -189,7 +199,7 @@ export const Certifications = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs text-primary hover:underline font-medium"
                     >
-                      Verify badge <ExternalLink className="w-3 h-3" />
+                      {('verifyLabel' in cert && cert.verifyLabel) || 'Verify badge'} <ExternalLink className="w-3 h-3" />
                     </a>
                   )}
                 </div>

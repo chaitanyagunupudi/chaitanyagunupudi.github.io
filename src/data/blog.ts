@@ -1,7 +1,8 @@
 export type BlogBlock =
   | { type: 'p'; text: string }
   | { type: 'h2'; text: string }
-  | { type: 'ul'; items: string[] };
+  | { type: 'ul'; items: string[] }
+  | { type: 'img'; src: string; alt: string; width: number; height: number; caption?: string; href?: string };
 
 export interface BlogEvent {
   /** ISO start time, used to decide whether the event is upcoming. */
@@ -286,6 +287,76 @@ export const blogPosts: BlogPost[] = [
         text: 'Thank you to the CAIDP Teaching Fellows, our Team Leaders, everyone in Subgroup 02, and Team Brazil: Laura, Jill and Chebet. It was a privilege to work with you.',
       },
       { type: 'p', text: '— Chaitanya' },
+      {
+        type: 'p',
+        text: 'Update, November 30: I passed, and graduated today. The follow-up post is "Graduation Day: CAIDP AI Policy Certificate, Fall 2026."',
+      },
+    ],
+  },
+  {
+    slug: 'caidp-graduation-day',
+    title: 'Graduation Day: CAIDP AI Policy Certificate, Fall 2026',
+    date: '2026-11-30',
+    tags: ['AI policy', 'learning', 'personal'],
+    excerpt:
+      'The Fall 2026 CAIDP AI Policy Clinic ended with a graduation ceremony on November 30. I received the AI Policy Certificate as one of 28 graduates from Subgroups 01 and 02.',
+    badge: {
+      label: 'Graduate',
+      logo: '/logos/caidp-color.png',
+      logoAlt: 'Center for AI and Digital Policy',
+      logoWidth: 560,
+      logoHeight: 161,
+      details: [
+        'Center for AI and Digital Policy · AI Policy Certificate · Fall 2026',
+        'The CAIDP AI Policy clinics are intensive, interdisciplinary, semester-long courses that teach future leaders in the AI policy field skills in policy analysis, research, evaluation, and teamwork.',
+      ],
+    },
+    content: [
+      {
+        type: 'p',
+        text: 'Nine days ago I wrote about my semester in the CAIDP AI Policy Clinic, a week before the final exam window closed. Today was graduation.',
+      },
+      { type: 'h2', text: 'The ceremony' },
+      {
+        type: 'p',
+        text: 'The Fall 2026 cohort graduated on a call this morning. When the slide for Subgroups 01 and 02 came up, there were 28 names on it: 13 from Subgroup 01 and 15 from Subgroup 02. Mine was number six in Subgroup 02.',
+      },
+      {
+        type: 'img',
+        src: '/blog/caidp-graduation-subgroups.jpg',
+        alt: 'Graduation slide titled "CAIDP AI Policy Certificate, Fall 2026, Subgroups 01–02, 28 graduates", listing the graduates of Subgroup 01 and Subgroup 02, with Chaitanya Gunupudi circled in Subgroup 02.',
+        width: 1600,
+        height: 920,
+        caption: 'The graduation slide for Subgroups 01 and 02.',
+      },
+      { type: 'h2', text: 'The certificate' },
+      {
+        type: 'p',
+        text: 'The certificate says I "successfully completed a comprehensive program, including research, writing, and policy analysis, in Artificial Intelligence Policy." It is signed by Marc Rotenberg, Executive Director and Founder; Merve Hickok, President and Policy Director; and Dr. Grace S. Thomson, AI Policy Clinic Director.',
+      },
+      {
+        type: 'img',
+        src: '/blog/caidp-certificate-fall-2026.jpg',
+        alt: 'CAIDP certificate awarded to Chaitanya Gunupudi for completing a comprehensive program in Artificial Intelligence Policy, dated 2026-11-30.',
+        width: 1600,
+        height: 1131,
+        caption: 'CAIDP AI Policy Certificate, dated November 30, 2026. Select the image to open the PDF.',
+        href: '/certificates/caidp-ai-policy-certificate-fall-2026.pdf',
+      },
+      { type: 'h2', text: 'What the semester covered' },
+      {
+        type: 'ul',
+        items: [
+          'AI History, AI Issues and Institutions, AI Regulation and Policy Frameworks, and Research Methods.',
+          'Research Group work on the Artificial Intelligence and Democratic Values (AIDV) index. For our team, that was the update to Brazil\'s country report.',
+          'A final certification exam and a signed Statement of Professional Ethics for AI Policy.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Thank you again to the CAIDP Teaching Fellows, our Team Leaders, Subgroup 02, and Team Brazil: Laura, Jill and Chebet. Congratulations to everyone graduating this fall.',
+      },
+      { type: 'p', text: '— Chaitanya' },
     ],
   },
   {
@@ -398,7 +469,7 @@ export const formatPostDate = (date: string) =>
 
 export const readingMinutes = (post: BlogPost) => {
   const words = post.content
-    .flatMap((block) => (block.type === 'ul' ? block.items : [block.text]))
+    .flatMap((block) => (block.type === 'ul' ? block.items : block.type === 'img' ? [] : [block.text]))
     .join(' ')
     .split(/\s+/).length;
   return Math.max(1, Math.round(words / 220));

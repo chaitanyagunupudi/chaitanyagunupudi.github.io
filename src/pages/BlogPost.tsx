@@ -147,6 +147,32 @@ const BlogPost = () => {
                     ))}
                   </ul>
                 );
+              if (block.type === 'img') {
+                const img = (
+                  <img
+                    src={block.src}
+                    alt={block.alt}
+                    width={block.width}
+                    height={block.height}
+                    loading="lazy"
+                    className="w-full h-auto rounded-lg border border-border"
+                  />
+                );
+                return (
+                  <figure key={i} className="pt-2">
+                    {block.href ? (
+                      <a href={block.href} target="_blank" rel="noopener noreferrer">
+                        {img}
+                      </a>
+                    ) : (
+                      img
+                    )}
+                    {block.caption && (
+                      <figcaption className="text-xs text-muted-foreground mt-2 text-center">{block.caption}</figcaption>
+                    )}
+                  </figure>
+                );
+              }
               return <p key={i}>{block.text}</p>;
             })}
           </div>
