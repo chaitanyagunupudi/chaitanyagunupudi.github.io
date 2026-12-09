@@ -449,6 +449,54 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'ai-wrap-up-demos-and-networking',
+    title: 'The AI Wrap-Up: Demos & Networking with SPARK Intelligence Lab and The AI Collective',
+    date: '2026-12-09',
+    tags: ['events', 'AI', 'community'],
+    excerpt:
+      'On Saturday, December 12, SPARK Intelligence Lab and AI Collective Maryland close out 2026 with a morning of AI demos and networking at McKeldin Library in College Park. Four demos are lined up, and there is room for more.',
+    event: {
+      start: '2026-12-12T10:00:00-05:00',
+      when: 'Saturday, December 12, 2026 · 10:00 AM ET',
+      where: 'McKeldin Library, College Park, MD',
+      organizer: 'Hosted by AI Collective Maryland and SPARK Intelligence Lab',
+      rsvpUrl: 'https://luma.com/aic-si-12-12',
+      rsvpLabel: 'Request to join on Luma',
+      rsvpNote: 'Registration requires host approval.',
+    },
+    content: [
+      {
+        type: 'p',
+        text: 'This Saturday, December 12, SPARK Intelligence Lab is teaming up with AI Collective Maryland for our final meetup of 2026: "The AI Wrap-Up: Demos & Networking." I\'m co-hosting with Meheret Egzerab.',
+      },
+      { type: 'h2', text: 'What to expect' },
+      {
+        type: 'ul',
+        items: [
+          'Live AI demos. Four are already lined up.',
+          'Conversations about what people built and learned this year',
+          'Networking with the local AI community in College Park',
+        ],
+      },
+      { type: 'h2', text: 'Bring a demo' },
+      {
+        type: 'p',
+        text: 'If you built something with AI this year, come show us. It doesn\'t need to be polished: a side project, a work tool or something you learned along the way all count. You don\'t need a demo to come, though. No technical background is required, and everyone is welcome to watch, learn and connect.',
+      },
+      { type: 'h2', text: 'About SPARK Intelligence Lab' },
+      {
+        type: 'p',
+        text: 'SPARK Intelligence Lab is an AI readiness nonprofit, and I serve on its board as a director. Its mission is to help the people and small organizations affected by AI understand it, adapt and use it well, through free education, practical guidance and open research. Learn more at sparkintelligencelab.org.',
+      },
+      { type: 'h2', text: 'How to join' },
+      {
+        type: 'p',
+        text: 'Registration is on Luma and requires host approval, so please request a spot early. If you\'re in the DC–Maryland area, I\'d love to see you there.',
+      },
+      { type: 'p', text: '— Chaitanya' },
+    ],
+  },
 ];
 
 /** All posts, oldest first. Posts with the same date keep their order in the array. */
