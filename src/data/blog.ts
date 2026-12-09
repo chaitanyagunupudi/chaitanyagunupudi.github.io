@@ -29,6 +29,8 @@ export interface BlogBadge {
   logoHeight: number;
   /** Optional context lines shown under the badge on the post page (non-event posts only). */
   details?: string[];
+  /** Extra organization logos shown after the main logo, e.g. event co-hosts. */
+  partners?: { logo: string; logoAlt: string; logoWidth: number; logoHeight: number; name?: string }[];
 }
 
 /** Citation card for posts about a published paper. */
@@ -454,6 +456,16 @@ export const blogPosts: BlogPost[] = [
     title: 'Hosting The AI Wrap-Up: Two Nonprofits, One Room, and the Best AI Work of 2026',
     date: '2026-12-09',
     tags: ['events', 'AI', 'community', 'nonprofit'],
+    badge: {
+      label: 'Host',
+      logo: '/logos/spark-color.png',
+      logoAlt: 'SPARK Intelligence Lab',
+      logoWidth: 400,
+      logoHeight: 70,
+      partners: [
+        { logo: '/logos/aic-icon.png', logoAlt: '', logoWidth: 160, logoHeight: 160, name: 'The AI Collective' },
+      ],
+    },
     excerpt:
       'This Saturday I\'m hosting The AI Wrap-Up at McKeldin Library in College Park, our final meetup of 2026. It brings together AI Collective Maryland and SPARK Intelligence Lab, two nonprofits with the same belief: AI is better understood together.',
     event: {

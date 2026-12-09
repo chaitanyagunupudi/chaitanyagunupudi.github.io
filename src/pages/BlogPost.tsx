@@ -9,7 +9,18 @@ import NotFound from './NotFound';
 
 const RoleBadge = ({ badge, className = '' }: { badge: BlogBadge; className?: string }) => (
   <div className={`flex items-center justify-between gap-4 rounded-xl bg-white border border-border px-5 py-4 ${className}`}>
-    <img src={badge.logo} alt={badge.logoAlt} width={badge.logoWidth} height={badge.logoHeight} className="h-10 w-auto min-w-0 object-contain object-left" />
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-3 min-w-0">
+      <img src={badge.logo} alt={badge.logoAlt} width={badge.logoWidth} height={badge.logoHeight} className="h-10 w-auto min-w-0 object-contain object-left" />
+      {badge.partners?.map((partner) => (
+        <span key={partner.logo} className="flex items-center gap-x-4">
+          <span aria-hidden className="text-muted-foreground">×</span>
+          <span className="flex items-center gap-2">
+            <img src={partner.logo} alt={partner.logoAlt} width={partner.logoWidth} height={partner.logoHeight} className="h-10 w-auto object-contain rounded-lg" />
+            {partner.name && <span className="font-semibold text-sm text-neutral-900 whitespace-nowrap">{partner.name}</span>}
+          </span>
+        </span>
+      ))}
+    </div>
     <span className="px-3 py-1 rounded-full bg-foreground text-background text-xs font-semibold uppercase tracking-[0.2em] text-center">
       {badge.label}
     </span>
