@@ -28,10 +28,10 @@ const Outreach = () => {
       <Helmet>
         <title>Outreach Contacts | Chaitanya Gunupudi</title>
         <meta name="description" content="Professional outreach contacts and network directory for Chaitanya Gunupudi." />
-        <link rel="canonical" href="https://chaitanyagunupudi.xyz/outreach" />
+        <link rel="canonical" href="https://chaitanyagunupudi.github.io/outreach" />
         <meta property="og:title" content="Outreach Contacts | Chaitanya Gunupudi" />
         <meta property="og:description" content="Professional outreach contacts and network directory." />
-        <meta property="og:url" content="https://chaitanyagunupudi.xyz/outreach" />
+        <meta property="og:url" content="https://chaitanyagunupudi.github.io/outreach" />
         <meta name="twitter:title" content="Outreach Contacts | Chaitanya Gunupudi" />
         <meta name="twitter:description" content="Professional outreach contacts and network directory." />
       </Helmet>

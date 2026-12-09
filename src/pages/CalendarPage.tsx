@@ -154,10 +154,10 @@ const CalendarPage = () => {
       <Helmet>
         <title>Activity Calendar | Chaitanya Gunupudi</title>
         <meta name="description" content="Activity calendar of Chaitanya Gunupudi — talks, peer reviews, papers, research milestones, and speaking engagements across cloud engineering and AI research." />
-        <link rel="canonical" href="https://chaitanyagunupudi.xyz/calendar" />
+        <link rel="canonical" href="https://chaitanyagunupudi.github.io/calendar" />
         <meta property="og:title" content="Activity Calendar | Chaitanya Gunupudi" />
         <meta property="og:description" content="Talks, peer reviews, papers, and research milestones from Chaitanya Gunupudi." />
-        <meta property="og:url" content="https://chaitanyagunupudi.xyz/calendar" />
+        <meta property="og:url" content="https://chaitanyagunupudi.github.io/calendar" />
         <meta name="twitter:title" content="Activity Calendar | Chaitanya Gunupudi" />
         <meta name="twitter:description" content="Talks, peer reviews, papers, and research milestones from Chaitanya Gunupudi." />
       </Helmet>

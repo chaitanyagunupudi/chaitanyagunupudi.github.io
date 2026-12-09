@@ -44,10 +44,10 @@ const Blog = () => {
           name="description"
           content="Writing by Chaitanya Gunupudi on AI, cloud engineering, research, and the community events he hosts."
         />
-        <link rel="canonical" href="https://chaitanyagunupudi.xyz/blog" />
+        <link rel="canonical" href="https://chaitanyagunupudi.github.io/blog" />
         <meta property="og:title" content="Blog | Chaitanya Gunupudi" />
         <meta property="og:description" content="Writing on AI, cloud engineering, research, and community events." />
-        <meta property="og:url" content="https://chaitanyagunupudi.xyz/blog" />
+        <meta property="og:url" content="https://chaitanyagunupudi.github.io/blog" />
       </Helmet>
 
       <SubpageHeader />

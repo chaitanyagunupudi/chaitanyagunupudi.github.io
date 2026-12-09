@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://chaitanyagunupudi.xyz/sitemap.xml
+Sitemap: https://chaitanyagunupudi.github.io/sitemap.xml

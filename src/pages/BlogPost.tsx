@@ -26,7 +26,7 @@ const BlogPost = () => {
   const prev = postsInOrder[index - 1];
   const next = postsInOrder[index + 1];
 
-  const url = `https://chaitanyagunupudi.xyz/blog/${post.slug}`;
+  const url = `https://chaitanyagunupudi.github.io/blog/${post.slug}`;
   const upcoming = post.event ? isUpcoming(post.event) : false;
 
   return (
