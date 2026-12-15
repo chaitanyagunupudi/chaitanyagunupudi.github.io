@@ -560,6 +560,13 @@ export const blogPosts: BlogPost[] = [
       rsvpUrl: 'https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/',
       rsvpLabel: 'View workshop program',
     },
+    badge: {
+      label: 'Presenter',
+      logo: '/logos/ai-collaboratory-color.png',
+      logoAlt: 'Advanced Information Collaboratory (AI-Collaboratory)',
+      logoWidth: 250,
+      logoHeight: 137,
+    },
     publication: {
       venue: '11th Workshop on Computational Archival Science (CAS) · 2026 IEEE International Conference on Big Data (IEEE BigData 2026) · Phoenix, AZ',
       authors: [
@@ -626,6 +633,13 @@ export const blogPosts: BlogPost[] = [
     tags: ['research', 'AI', 'community'],
     excerpt:
       'In September 2026, Professor Richard Marciano invited me to join the Program Committee for CAS #11 at IEEE Big Data 2026. Here is why this workshop, and this committee, matter to me.',
+    badge: {
+      label: 'Program Committee',
+      logo: '/logos/ai-collaboratory-color.png',
+      logoAlt: 'Advanced Information Collaboratory (AI-Collaboratory)',
+      logoWidth: 250,
+      logoHeight: 137,
+    },
     content: [
       {
         type: 'p',
