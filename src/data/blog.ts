@@ -544,6 +544,81 @@ export const blogPosts: BlogPost[] = [
       { type: 'p', text: '— Chaitanya' },
     ],
   },
+  {
+    slug: 'guardrails-archivist-oversight-ieee-bigdata-cas',
+    title: 'Guardrails and Archivist Oversight for AI-Assisted Access to Digital Archives',
+    date: '2026-12-15',
+    tags: ['talks', 'research', 'AI'],
+    excerpt:
+      'Today at the 11th Computational Archival Science (CAS) Workshop at IEEE Big Data 2026, Rajesh Kumar Gnanasekaran and I are presenting a design for keeping generative AI assistants inside an archive\'s access rules, with archivists in charge of those rules.',
+    event: {
+      start: '2026-12-15T09:20:00-07:00',
+      when: 'Tuesday, December 15, 2026 · 9:20 – 9:40 AM MST',
+      where: 'Phoenix, AZ · Session 1: Access and Visualization (in person and remote)',
+      organizer: '11th Computational Archival Science (CAS) Workshop · IEEE Big Data 2026',
+      kind: 'talk',
+      rsvpUrl: 'https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/',
+      rsvpLabel: 'View workshop program',
+    },
+    publication: {
+      venue: '11th Workshop on Computational Archival Science (CAS) · 2026 IEEE International Conference on Big Data (IEEE BigData 2026) · Phoenix, AZ',
+      authors: [
+        'Rajesh Kumar Gnanasekaran · College of Information, University of Maryland, College Park, USA',
+        'Chaitanya Gunupudi · University of Maryland, College Park, USA',
+      ],
+      url: 'https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/',
+      urlLabel: 'Workshop page',
+    },
+    content: [
+      {
+        type: 'p',
+        text: 'This morning in Phoenix, Rajesh Kumar Gnanasekaran and I are presenting our paper, "Guardrails and Archivist Oversight for AI-Assisted Access to Digital Archives," at the 11th Computational Archival Science (CAS) Workshop, part of IEEE Big Data 2026. We are the second talk in Session 1, "Access and Visualization."',
+      },
+      {
+        type: 'p',
+        text: 'Generative AI assistants are quickly becoming part of how people find, read and make sense of digital archives. That is useful for researchers, but it puts archivists in a difficult position. Their collections were never all open: some records are open, some are limited and some are restricted, often for good reasons involving privacy, rights or donor agreements. An assistant that answers questions over the whole collection can undo those decisions without anyone noticing.',
+      },
+      {
+        type: 'p',
+        text: 'Our paper asks a practical question: what guardrails would let an institution offer an AI assistant to researchers while archivists stay in charge of what it can reveal?',
+      },
+      { type: 'h2', text: 'Start from what archives already have' },
+      {
+        type: 'p',
+        text: 'Most institutions already label their material with access tags such as open, limited or restricted. The design builds on those tags instead of replacing them, and adds lightweight digital tags only where the existing ones aren\'t enough. That keeps the archivist\'s existing judgment at the center of the system.',
+      },
+      { type: 'h2', text: 'The guardrails' },
+      {
+        type: 'ul',
+        items: [
+          'Access is enforced inside the retrieval query. Each person\'s role and each item\'s tags are applied when records are retrieved, so material a person may not see never reaches the AI model at all. We don\'t rely on asking the model to keep a secret.',
+          'Record text is treated as untrusted data. Archival documents can contain anything, including text that reads like instructions, so the model handles their content as material to work with, not commands to follow.',
+          'Filters catch personal information, rights-restricted material and attempts to get around the rules.',
+          'The system tracks what a conversation has already disclosed, so a string of individually harmless answers can\'t add up to something that shouldn\'t be revealed.',
+          'Each claim in an answer is checked against a cited record, so researchers can see where a statement comes from and unsupported claims are caught.',
+        ],
+      },
+      { type: 'h2', text: 'Archivists set the rules, not the review queue' },
+      {
+        type: 'p',
+        text: 'Human oversight only works if it is sustainable. In this design, archivists set the rules ahead of time and review only the cases the system flags, rather than approving every answer. Alongside that, the system keeps a provenance record of what the AI showed, to whom and why, so that any disclosure can be traced and explained later.',
+      },
+      { type: 'h2', text: 'What the paper is, and isn\'t' },
+      {
+        type: 'p',
+        text: 'This is a design paper. We lay out a threat model, the guardrails and how they fit together, and close with a pilot evaluation plan with concrete measures. We don\'t report an implementation or measured results yet; that is the next step, and the evaluation plan is there to make it testable.',
+      },
+      {
+        type: 'p',
+        text: 'Keywords: digital archives, generative AI, guardrails, access control, retrieval-augmented generation, prompt injection, human oversight, provenance.',
+      },
+      {
+        type: 'p',
+        text: 'Thank you to the workshop chairs, Mark Hedges, Victoria Lemieux and Richard Marciano, and to the CAS program committee. If you work with archives and are thinking about AI assistants, I\'d like to hear how your institution is drawing the line between what an assistant can show and what still needs an archivist.',
+      },
+      { type: 'p', text: '— Chaitanya' },
+    ],
+  },
 ];
 
 /** All posts, oldest first. Posts with the same date keep their order in the array. */
