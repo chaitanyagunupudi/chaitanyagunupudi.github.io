@@ -542,6 +542,10 @@ export const blogPosts: BlogPost[] = [
         text: 'Thank you to the members of AI Collective Maryland, to Meheret, and to the SPARK Intelligence Lab volunteers for making this happen. See you Saturday.',
       },
       { type: 'p', text: '— Chaitanya' },
+      {
+        type: 'p',
+        text: 'Update, December 15: The AI Wrap-Up happened on Saturday. The recap post is "That\'s a Wrap: Demos, Coffee and What\'s Next After The AI Wrap-Up."',
+      },
     ],
   },
   {
@@ -705,6 +709,80 @@ export const blogPosts: BlogPost[] = [
       {
         type: 'p',
         text: 'Thank you to Professor Richard Marciano for the invitation and for the trust it represents, to the workshop chairs Mark Hedges and Victoria Lemieux, and to my fellow committee members. I\'m grateful to be part of this community and look forward to contributing to the workshops ahead.',
+      },
+      { type: 'p', text: '— Chaitanya' },
+    ],
+  },
+  {
+    slug: 'ai-wrap-up-recap-2026',
+    title: 'That\'s a Wrap: Demos, Coffee and What\'s Next After The AI Wrap-Up',
+    date: '2026-12-15',
+    tags: ['events', 'AI', 'community', 'nonprofit'],
+    badge: {
+      label: 'Host',
+      logo: '/logos/spark-color.png',
+      logoAlt: 'SPARK Intelligence Lab',
+      logoWidth: 400,
+      logoHeight: 70,
+      partners: [
+        { logo: '/logos/aic-icon.png', logoAlt: '', logoWidth: 160, logoHeight: 160, name: 'The AI Collective' },
+      ],
+    },
+    excerpt:
+      'On Saturday, AI Collective Maryland and SPARK Intelligence Lab closed out 2026 with a morning of coffee, live demos and good conversations in College Park. Here\'s what was shown, and what SPARK has planned next.',
+    content: [
+      {
+        type: 'p',
+        text: 'What a way to close out 2026. On Saturday, December 12, we held The AI Wrap-Up in College Park, Maryland, the final AI Collective Maryland chapter meetup of the year, organized together with SPARK Intelligence Lab. It was a morning of coffee, live demos, interesting ideas and great conversations with fellow builders.',
+      },
+      {
+        type: 'p',
+        text: 'Last week I wrote about why I wanted to bring these two nonprofits into one room. Seeing it actually happen was the best part of my year in community work.',
+      },
+      { type: 'h2', text: 'The demos' },
+      {
+        type: 'p',
+        text: 'The heart of the morning was people showing what they built. The projects showcased included:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Klew, by Laxmi Reddy (klew.dev).',
+          'Fraud Triage, by Abraham Shibesh.',
+          'SPARK Intelligence Lab, which I presented.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Congratulations to Laxmi and Abraham on great demos. Watching someone walk a room through something they built, and then field questions from people seeing it for the first time, is exactly the kind of moment I hoped this event would create.',
+      },
+      { type: 'h2', text: 'What\'s ahead for SPARK' },
+      {
+        type: 'p',
+        text: 'I used my time to showcase SPARK Intelligence Lab and share what we\'re working on next:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Upcoming open-source projects.',
+          'Our Research Affiliate program.',
+          'An IEEE conference.',
+          'A hackathon.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'If any of those interest you, whether you want to contribute code, do research with us or help organize, I\'d love to hear from you. Follow SPARK Intelligence Lab to learn more and get involved.',
+      },
+      { type: 'h2', text: 'AI Collective Maryland × SPARK' },
+      {
+        type: 'p',
+        text: 'Working with AI Collective Maryland through the SPARK Intelligence Lab Maryland chapter has been a great collaboration, and Saturday is not the end of it. There\'s more to come as we launch new initiatives together in 2027.',
+      },
+      { type: 'h2', text: 'Thank you' },
+      {
+        type: 'p',
+        text: 'Thank you to my co-host Meheret Egzerab, to everyone who demoed and shared what they\'re building, and to everyone who came out on a Saturday morning and made the meetup so engaging. Here\'s to building more together in 2027.',
       },
       { type: 'p', text: '— Chaitanya' },
     ],
