@@ -3,6 +3,20 @@ import { Button } from '@/components/ui/button';
 
 const publications = [
   {
+    title: 'Guardrails and Archivist Oversight for AI-Assisted Access to Digital Archives',
+    journal: '11th Workshop on Computational Archival Science (CAS), 2026 IEEE International Conference on Big Data (IEEE BigData 2026)',
+    publisher: 'IEEE',
+    type: 'Conference',
+    description: 'Proposes guardrails that support archivists when researchers use generative AI assistants with digital archives. Builds on existing institutional access tags (open, limited, restricted) and enforces role and item tags inside the retrieval query so restricted material never reaches the model. Treats record text as untrusted data, filters personal information, rights-restricted material and bypass attempts, tracks what a conversation has already disclosed, and verifies each claim against a cited record. Archivists set rules ahead of time and review only flagged cases; a provenance record captures what the AI showed, to whom and why. A design proposal with a pilot evaluation plan; no implementation or measured results are reported.',
+    year: '2026',
+    month: 'December',
+    authors: 'Rajesh Kumar Gnanasekaran, Chaitanya Gunupudi',
+    keywords: ['Digital Archives', 'Generative AI', 'Guardrails', 'Access Control', 'Retrieval-Augmented Generation', 'Prompt Injection', 'Human Oversight', 'Provenance'],
+    ieeeMember: true,
+    url: 'https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/',
+    orcid: '0009-0008-7931-9896',
+  },
+  {
     title: 'AI-Driven Student Services Chatbot with Adaptive Learning',
     journal: 'Journal of Current Research in Engineering and Science (JCRES), Volume 9, Issue 1, January 2026, Paper Number 21',
     publisher: 'JCRES',

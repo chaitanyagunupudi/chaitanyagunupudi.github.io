@@ -158,15 +158,27 @@ const talks = [
     upcoming: true,
   },
   {
+    title: 'Guardrails and Archivist Oversight for AI-Assisted Access to Digital Archives',
+    event: '11th Computational Archival Science (CAS) Workshop · IEEE Big Data 2026',
+    organization: 'IEEE / AI Collaboratory',
+    role: 'Presenter',
+    date: 'December 15, 2026 · 9:20–9:40 AM MST',
+    format: 'In-Person & Remote · Phoenix, AZ · Session 1: Access and Visualization',
+    description:
+      'Paper presentation with Rajesh Kumar Gnanasekaran (University of Maryland). The paper proposes guardrails that support archivists when researchers use generative AI assistants to explore digital archives. Building on the access tags institutions already keep (open, limited, restricted), the design enforces each person’s role and each item’s tags inside the retrieval query so restricted material never reaches the model, treats record text as untrusted, filters personal and rights-restricted information and bypass attempts, tracks cumulative disclosure across a conversation, and checks each claim against a cited record. Archivists set rules ahead of time and review only flagged cases, with a provenance record of what the AI showed, to whom and why. Closes with a pilot evaluation plan.',
+    url: 'https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/',
+    upcoming: true,
+  },
+  {
     title: '11th Workshop on Computational Archival Science (CAS)',
     event: 'IEEE Big Data 2026',
     organization: 'IEEE / AI Collaboratory',
     role: 'Program Committee',
-    date: 'December 2026',
+    date: 'December 15, 2026',
     format: 'In-Person · Phoenix, AZ',
     description:
       'Serving on the Program Committee for the 11th Workshop on Computational Archival Science at IEEE Big Data 2026. The workshop addresses computational methods applied to archival science, including AI, machine learning, and data science in digital preservation, records management, and archival informatics.',
-    url: 'https://ai-collaboratory.net/ieee-big-data-2026-cas-11/',
+    url: 'https://ai-collaboratory.net/cas/cas-workshops/ieee-big-data-2026-cas-11/',
     upcoming: true,
   },
   {
