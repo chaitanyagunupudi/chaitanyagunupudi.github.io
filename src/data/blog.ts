@@ -619,6 +619,82 @@ export const blogPosts: BlogPost[] = [
       { type: 'p', text: '— Chaitanya' },
     ],
   },
+  {
+    slug: 'cas-11-program-committee-ieee-bigdata-2026',
+    title: 'Joining the Program Committee for the 11th Computational Archival Science Workshop',
+    date: '2026-12-15',
+    tags: ['research', 'AI', 'community'],
+    excerpt:
+      'In September 2026, Professor Richard Marciano invited me to join the Program Committee for CAS #11 at IEEE Big Data 2026. Here is why this workshop, and this committee, matter to me.',
+    content: [
+      {
+        type: 'p',
+        text: 'In September 2026, Professor Richard Marciano added me as a member of the Program Committee for the 11th Computational Archival Science (CAS) Workshop at IEEE Big Data 2026. The workshop runs today, December 15, in Phoenix, Arizona, and I\'m writing this on the same morning I present a paper there.',
+      },
+      {
+        type: 'p',
+        text: 'This one means a great deal to me. I\'m a cloud engineer by trade. My days are spent on infrastructure, security controls and keeping research systems running. Being asked to sit on the committee of an academic workshop with a decade of history, alongside archivists, information scientists and professors from five countries, is not something I take lightly.',
+      },
+      { type: 'h2', text: 'What CAS is' },
+      {
+        type: 'p',
+        text: 'Computational Archival Science sits where big data methods meet archival practice. The workshop asks how tools like AI, machine learning, text and data mining and network analysis can help process, describe, appraise and open up archival collections, and what that means for provenance, data quality, privacy and the legal and ethical duties archives carry. Its topics run from personal-information identification and e-discovery to web and social media archives, digital curation and preservation, crowdsourcing and linked data.',
+      },
+      {
+        type: 'p',
+        text: 'This is the 11th CAS workshop at the IEEE Big Data conference. It follows a workshop every year from 2016 through 2025, and builds on three earlier "Big Humanities Data" workshops the same chairs organized at the 2013–2015 conferences, and on a 2016 symposium at the University of Maryland. Accepted papers are published in the conference proceedings by the IEEE Computer Society Press.',
+      },
+      {
+        type: 'p',
+        text: 'The workshop is chaired by Mark Hedges (King\'s College London), Victoria Lemieux (University of British Columbia) and Richard Marciano (University of Maryland). This year\'s program has 22 papers from 63 authors in 10 countries.',
+      },
+      { type: 'h2', text: 'The committee' },
+      {
+        type: 'p',
+        text: 'Looking down the list of my fellow committee members is humbling. It brings together 12 people from Brazil, Canada, Croatia, Switzerland and the United States:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Dr. Thiago Henrique Bragato Barros, Federal University of Rio Grande do Sul, Brazil',
+          'Dr. Linde Brocato, University of Arkansas Libraries, USA',
+          'Dr. Sarah Buchanan, School of Information Science, University of Missouri, USA',
+          'Mark Conrad, Digital Archivist (former NARA), AI-Collaboratory, University of Maryland, USA',
+          'Dr. Rajesh Gnanasekaran, Assistant Director of AI Solutions, Division of IT, University of Maryland, USA',
+          'Dr. Cláudio Gottschalg-Duque, University of Brasília, Brazil',
+          'Dr. Jane Greenberg, Metadata Research Center, Drexel University, USA',
+          'Chaitanya Gunupudi, Division of Information Technology, University of Maryland, USA',
+          'Prof. Basma Makhlouf Shabou, Geneva School of Business Administration, HES-SO, Switzerland',
+          'Dr. Nathaniel Payne, Advanced Information Collaboratory (AIC), Contivos, Canada',
+          'Prof. Hrvoje Stančić, Archival & Documentation Sciences, University of Zagreb, Croatia',
+          'Dr. Bill Underwood, Research Scientist (former Georgia Tech), AI-Collaboratory, University of Maryland, USA',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'It\'s a mix I value: professors of information science, a metadata librarian, archivists who spent careers at the National Archives, research scientists, and practitioners building AI systems inside universities. Several of them are also presenting today or hosting sessions, which says a lot about how closely the people shaping this field are involved in its day-to-day work.',
+      },
+      { type: 'h2', text: 'Why it matters' },
+      {
+        type: 'p',
+        text: 'Generative AI is arriving in archives quickly. Researchers want to ask questions of collections in plain language, and institutions want to help them. But archives hold records about real people, with access restrictions, rights and privacy obligations that exist for good reasons. Getting this right takes both sides: people who understand archival principles and people who understand how these systems are built, secured and operated.',
+      },
+      {
+        type: 'p',
+        text: 'That is where I hope I can be useful. I bring an engineer\'s view of what is realistic in production: how access control actually gets enforced, where data leaks in practice, and what it takes to keep an AI system auditable. In return, this community has taught me to think about provenance, appraisal and the long life of records in ways my day job rarely asks me to.',
+      },
+      {
+        type: 'p',
+        text: 'It also connects directly to my own research. Today Rajesh Kumar Gnanasekaran and I are presenting "Guardrails and Archivist Oversight for AI-Assisted Access to Digital Archives" in Session 1. I wrote about that paper in a separate post.',
+      },
+      { type: 'h2', text: 'Thank you' },
+      {
+        type: 'p',
+        text: 'Thank you to Professor Richard Marciano for the invitation and for the trust it represents, to the workshop chairs Mark Hedges and Victoria Lemieux, and to my fellow committee members. I\'m grateful to be part of this community and look forward to contributing to the workshops ahead.',
+      },
+      { type: 'p', text: '— Chaitanya' },
+    ],
+  },
 ];
 
 /** All posts, oldest first. Posts with the same date keep their order in the array. */
